@@ -2,7 +2,7 @@
 
 ## Delivery awaiting a destination
 
-The requested push needs a repository URL. Check local `main` in `frontier-ai-research/` and use the user-specified destination once supplied. Preserve any existing history. Verify that the intended remote branch contains the committed snapshot. Keep secrets, private caches, local exports and unrelated projects out. No publication or new hosted repository was requested. Do not publish the individual experiment records.
+The requested push needs a repository URL. Check local `main` in `frontier-ai-research/` and the [bundle instructions](HANDOFF.md). Use the user-specified destination once supplied. Preserve any existing history. Compare the intended remote branch to the committed tip after pushing. Keep secrets, private caches, local exports and unrelated projects out. No publication or new hosted repository was requested. Do not publish the individual experiment records.
 
 ## Scientific work after C2
 

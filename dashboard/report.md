@@ -15,6 +15,10 @@ Source in project folder — research/curriculum-evidence.md
 
 ## Daily record
 
+### Activity · Local Git snapshot verified, remote push pending (STATUS.md)
+
+The baseline commit `e02b648` captured 209 project files. A local clone of its Git bundle reproduced all 209 files byte for byte with conversion off. Checked Windows conversion separately with Git's checkout filters. All 145 files under `experiments/` and the commercial comparison stayed byte-identical under `.gitattributes`. Other differences were limited to line endings. Verified all project Markdown links to local files, two identical dashboard builds, four matching downloadable reports and desktop and mobile navigation. The protected studies were not rerun. No gateway diagnostics, worker calls or external publication. See the [handoff](../HANDOFF.md) for the export path and [delivery queue](../TODO.md) for the missing destination.
+
 ### Activity · C2 verification and delivery (STATUS.md)
 
 Closed [C2 evidence screening](../research/curriculum-evidence.md) with 0 eligible comparisons in 20 distinct papers. The [release audit](../research/c2-release-audit.md#search-and-verification) documents 14 direct snapshots and the search limits. Version and design gaps leave the effect unknown. The [queue](../TODO.md) now requires new evidence. Preserved exposure history including incidental public result rows. No new scores, private test access, reserved holdouts, training, experimental reruns, provider calls or worker assignments.
