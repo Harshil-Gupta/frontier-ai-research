@@ -1,0 +1,162 @@
+{
+  "all": {
+    "10": {
+      "above_both": false,
+      "means": [
+        19.78551943,
+        14.79144641
+      ],
+      "probability": 0.37669704,
+      "rows": 1106,
+      "slots": 112,
+      "targets": [
+        15.70108209,
+        15.66380344
+      ]
+    },
+    "20": {
+      "above_both": true,
+      "means": [
+        24.92916042,
+        32.50040193
+      ],
+      "probability": 0.3726391,
+      "rows": 1106,
+      "slots": 223,
+      "targets": [
+        24.21361336,
+        31.20800219
+      ]
+    },
+    "40": {
+      "above_both": false,
+      "means": [
+        29.49252875,
+        67.78364708
+      ],
+      "probability": 0.0,
+      "rows": 1106,
+      "slots": 445,
+      "targets": [
+        32.0,
+        61.60527497
+      ]
+    }
+  },
+  "omit": {
+    "assistantbench": {
+      "above_both": false,
+      "means": [
+        21.92916042,
+        26.37795295
+      ],
+      "probability": 0.08274669,
+      "rows": 998,
+      "slots": 201,
+      "targets": [
+        21.21361336,
+        29.74202585
+      ]
+    },
+    "visualwebarena": {
+      "above_both": true,
+      "means": [
+        18.88755622,
+        27.07687579
+      ],
+      "probability": 0.78917325,
+      "rows": 830,
+      "slots": 167,
+      "targets": [
+        17.61846649,
+        23.29886891
+      ]
+    },
+    "webarena": {
+      "above_both": false,
+      "means": [
+        13.0416042,
+        24.83037109
+      ],
+      "probability": 0.34080598,
+      "rows": 796,
+      "slots": 161,
+      "targets": [
+        13.59514687,
+        17.28615307
+      ]
+    },
+    "workarena_l1": {
+      "above_both": true,
+      "means": [
+        24.92916042,
+        31.62540193
+      ],
+      "probability": 0.38437363,
+      "rows": 1042,
+      "slots": 210,
+      "targets": [
+        24.21361336,
+        30.09689107
+      ]
+    },
+    "workarena_l2": {
+      "above_both": false,
+      "means": [
+        20.92916042,
+        20.09100596
+      ],
+      "probability": 0.03098485,
+      "rows": 758,
+      "slots": 153,
+      "targets": [
+        20.21361336,
+        24.40806983
+      ]
+    }
+  },
+  "without_GPT": {
+    "10": {
+      "above_both": false,
+      "means": [
+        15.66245121,
+        9.60412514
+      ],
+      "probability": 0.31043843,
+      "rows": 806,
+      "slots": 84,
+      "targets": [
+        12.53179424,
+        10.03224092
+      ]
+    },
+    "20": {
+      "above_both": true,
+      "means": [
+        19.78850767,
+        21.49817222
+      ],
+      "probability": 0.45838085,
+      "rows": 806,
+      "slots": 164,
+      "targets": [
+        19.35059701,
+        19.52179387
+      ]
+    },
+    "40": {
+      "above_both": false,
+      "means": [
+        24.13181069,
+        41.30688192
+      ],
+      "probability": 0.0,
+      "rows": 806,
+      "slots": 325,
+      "targets": [
+        26.0,
+        38.27600226
+      ]
+    }
+  }
+}

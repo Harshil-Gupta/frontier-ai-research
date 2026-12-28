@@ -1,0 +1,41 @@
+{
+  "bootstrap": "10000 paired task draws, seed 9001",
+  "command": "python -B frontier-ai-research/experiments/web-audit/run.py",
+  "cost": "local CPU and public reads",
+  "cwd": "YC",
+  "dependencies": "stdlib",
+  "exclusions": "Require all agents and determinate primary labels per task",
+  "id": "2026-12-27-web-a1",
+  "infrastructure": [],
+  "initial": "add --record once",
+  "machine": "AMD64",
+  "null": "No strictly different unique leaders",
+  "os": "Windows",
+  "preparation": "python -B frontier-ai-research/experiments/web-audit/collect.py",
+  "python": "3.13.5",
+  "review_seeds": [
+    271,
+    829,
+    1297
+  ],
+  "signatures": {
+    "files": {
+      "analysis.py": "a50f5fdb99d4909e70cee0811f312c959467ea5a44d6ab614b418198c842d34b",
+      "collect.py": "9ff093f791db014204b198d238fdf0c06affc4dfb6988f2b887d2490c7189d6d",
+      "protocol.md": "acb8d156d7e164f5f3887d40c08bff2b007ea3acadf3c517570da6b99c58e678",
+      "run.py": "2e30bd9c0c879ff20076a78effb425406c9ac8ccdc5dfed6dd1bcbbeeadb8781",
+      "test_archive.py": "fdbc0dace488057603301d6d7e1137fbd4e34fe623c2193d75420cfaf746e665"
+    },
+    "judgments": "9b3dc30d9239f86cb6635cead84c6e63016d5d3e63265d06651f43317a0f541b",
+    "numeric": "bd721999ad6fa64b27920407399da4b5a6d71ad10d4caa451dfe1e26199faf8c"
+  },
+  "source": "b6d17e646009d6cb63d5dd7be78807b680693f61",
+  "spec": "protocol.md",
+  "spend": 0,
+  "started": "2026-12-26T19:57:00.095295+00:00",
+  "tables": {
+    "annotations": "155be0e6530d190c14a056f0195aaafa081c2a45a36e8f72b922c9fdc6838367",
+    "splits": "42bfeef886c1d7b216d31a6c8e9f7af58a6c4bd4d236df9f230e24c558c2499d"
+  },
+  "type": "Descriptive analysis of published outcomes. No new trials, no blind roles."
+}

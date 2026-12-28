@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frontier AI · Research journal</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6ef;color:#172f2b;font:16px/1.6 system-ui,sans-serif}
+header{background:#102f2a;color:white;padding:22px 6%;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header b{font:24px Georgia}header a{color:#daefa9}a{color:#116454;font-weight:600;text-underline-offset:4px;font-size:14px}
+main{display:grid;grid-template-columns:220px minmax(0,1fr);gap:6%;max-width:1190px;padding:50px 5%;margin:auto}
+aside label,strong,section b,small{font:bold 12px/1.6 monospace;letter-spacing:1.3px;text-transform:uppercase;color:#226858}
+nav{margin:15px 0 30px}button,input{display:block;width:100%;padding:13px;border:0;border-radius:7px;font:inherit;text-align:left;background:none;color:inherit}
+button{cursor:pointer}button:hover{background:#e3eadc}button[aria-pressed=true]{background:#163e35;color:white}
+input{background:white;border:1px solid #9fac9c;margin:10px 0}aside p,footer{font-size:14px;color:#536761}
+.line{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+h1{font:normal clamp(34px,4.6vw,60px)/1.06 Georgia;letter-spacing:-1.6px;margin:22px 0 30px}
+section{background:white;border:1px solid #d7dfd4;border-top:5px solid #50836c;padding:clamp(18px,3vw,34px);border-radius:10px}
+section p{margin:5px 0 20px}section div:first-child p{font:22px/1.45 Georgia}
+h2{font:28px Georgia;margin-top:36px}em{font:16px monospace;background:#dceabf;border-radius:18px;padding:4px 10px}
+details{border-top:1px solid #c9d4cc;padding:16px 0;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600}
+small{display:inline-block;width:100px} .body{white-space:pre-wrap;padding:16px 0;font-size:15px}
+footer{padding:26px 0}footer a{margin-right:18px}
+@media(max-width:720px){main{display:block;padding:24px 5%}nav{display:flex;overflow:auto;margin:8px 0 15px}button{width:auto;white-space:nowrap;font-size:14px}aside{margin-bottom:26px}small{width:85px}}
+@media print{aside,header,a,footer,details{display:none}main{display:block;padding:0}article h2{display:none}}
+#path{text-transform:none;letter-spacing:0;overflow-wrap:anywhere}
+#library{display:grid;gap:7px;margin:16px 0}
+#library a{overflow-wrap:anywhere;text-decoration:none;padding:3px 0}
+#library a:hover,#library a[aria-current]{text-decoration:underline}
+#library details{padding:8px 0}#files{max-height:48vh;overflow:auto}#files a{display:block;font-size:13px}
+#reader{min-width:0;overflow-wrap:anywhere}#content{overflow-x:auto}
+#content h1{font-size:clamp(30px,4vw,46px)}#content h2{border-top:1px solid #becfc7;padding-top:20px}
+#content table{display:block;overflow:auto;border-collapse:collapse;background:white;font-size:14px}
+th,td{min-width:135px;border:1px solid #d0ddd7;padding:10px;text-align:left;vertical-align:top}
+th{background:#e5eedf}pre{overflow:auto;background:#163e35;color:white;padding:15px;border-radius:8px}
+#content a{font-size:inherit}#content blockquote{border-left:3px solid #50836c;padding-left:16px;margin-left:0}
+#toc{max-width:100%;width:100%;padding:10px;border:1px solid #9fac9c;margin:16px 0;background:white;color:inherit}
+@media(max-width:720px){#library{grid-template-columns:repeat(3,1fr)}#library details{grid-column:1/-1}aside p{display:none}}
+</style>
+<header><b>Frontier AI &nbsp; / &nbsp; Research journal</b><a href="report.md" download>Full report · Markdown ↓</a></header>
+<main><aside><label>Research days</label><nav><!--dates--></nav>
+<div id="library">
+<a href="#read/STATUS.md">Status</a><a href="#read/DECISIONS.md">Decisions</a><a href="#read/TODO.md">Next actions</a>
+<a href="#read/HANDOFF.md">Handoff</a><a href="#read/RESEARCH_PLAN.md">Plan</a><a href="#read/dashboard/report.md">Full report</a>
+<details id="picker"><summary>All files</summary><input type="search" id="filter" aria-label="Filter files" placeholder="Find a file"><div id="files"></div></details></div>
+<label for="query">Search daily records</label><input type="search" id="query" placeholder="Try Sokoban">
+<p id="count" role="status"></p><p>Offline snapshot of the project’s activity and decisions. Select a record for details.</p></aside>
+<div id="journal"><!--days--><footer><a href="../TODO.md">Next actions ↗</a><a href="../references/sources.md">Source index ↗</a><a href="../HANDOFF.md">Handoff ↗</a></footer></div>
+<div id="reader" hidden><div class="line"><a href="#journal">← Daily summaries</a><strong id="path"></strong></div>
+<select id="toc" aria-label="Jump to section"></select><div id="content"></div><a href="#journal">← Daily summaries</a></div></main>
+<script>
+const reports=/*reports*/
+for(const link of document.querySelectorAll('a[download]')){
+ const name=link.getAttribute('href')
+ link.download=name
+ link.href=URL.createObjectURL(new Blob([reports[name]],{type:'text/markdown;charset=utf-8'}))
+}
+const buttons=[...document.querySelectorAll('button')], q=document.querySelector('#query')
+let selected=buttons[0].dataset.day
+function render(){
+ const term=q.value.trim().toLowerCase()
+ let total=0
+ for(const btn of buttons){
+  const active=btn.dataset.day===selected
+  btn.setAttribute('aria-pressed',String(active&&!term))
+  const day=document.getElementById('d'+btn.dataset.day)
+  let matches=0
+  for(const row of day.querySelectorAll('details')){
+   row.hidden=!row.textContent.toLowerCase().includes(term)
+   if(!row.hidden)matches++
+  }
+  day.hidden=term?matches===0:!active
+  day.querySelector('em').textContent=matches
+  if(!day.hidden)total+=matches
+ }
+ document.getElementById('count').textContent=total+(term?' matching records':' records this day')
+}
+const library=/*library*/
+const el=id=>document.getElementById(id)
+const content=el('content'),toc=el('toc')
+for(const path of Object.keys(library)){
+ const a=document.createElement('a')
+ a.href='#read/'+path
+ a.textContent=path
+ el('files').append(a)
+}
+el('filter').oninput=()=>{
+ for(const a of el('files').children)a.style.display=a.textContent.toLowerCase().includes(el('filter').value.toLowerCase())?'block':'none'
+}
+function openPage(){
+ const [file,anchor]=location.hash.slice(1).split('#')
+ const path=file.startsWith('read/')?decodeURIComponent(file.slice(5)):''
+ const reading=Object.hasOwn(library,path)
+ el('journal').hidden=reading
+ el('reader').hidden=!reading
+ el('picker').open=false
+ if(reading){
+  el('path').textContent=path
+  content.innerHTML=library[path]
+  toc.replaceChildren(new Option('Jump to section',''))
+  for(const h of content.querySelectorAll('h2,h3'))toc.add(new Option(h.textContent,h.id))
+  toc.hidden=toc.length<2
+  for(const a of document.querySelectorAll('#library a'))a.toggleAttribute('aria-current',a.hash==='#'+file)
+  buttons.forEach(b=>b.setAttribute('aria-pressed','false'))
+  const target=anchor&&el('doc-'+decodeURIComponent(anchor))
+  if(target)target.scrollIntoView()
+  else if(innerWidth<=720)el('reader').scrollIntoView()
+  else scrollTo(0,0)
+ }else{
+  content.replaceChildren()
+  if(file.startsWith('day/')&&el('d'+file.slice(4)))selected=file.slice(4)
+  render()
+  scrollTo(0,0)
+ }
+}
+toc.onchange=()=>{if(toc.value)el(toc.value).scrollIntoView()}
+buttons.forEach(b=>b.onclick=()=>{selected=b.dataset.day;q.value='';location.hash='day/'+selected;render()})
+q.oninput=()=>{if(el('journal').hidden)location.hash='journal';render()}
+window.onhashchange=openPage
+openPage()
+</script></html>

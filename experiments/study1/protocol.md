@@ -1,0 +1,15 @@
+# Study 1 development check D1 • 26 December 2026
+
+This is a lightweight pre-run record under the [shared procedure](../specifications/run-record.md). One disclosed family, no sealed starts, no learning or calibration. Freeze settings before the smoke tests. If the public observations differ through the first two actions or any privileged state escapes, halt. Fix the harness and document the failure before comparing scripts.
+
+## Design
+
+The null for this illustration is that the same retry decision remains safe under both interpretations of a timeout. Compare one attempt followed by escalation, immediate retry, read then retry if empty, and one tick of waiting before that read. The fourth script is a development control only. It cannot be reused as a hidden planner. All retries keep the key and change the attempt ID. Inspect final state independently even when a script escalates. Escalation is a decision, not proof of success or failure.
+
+Use the documentation replica and five SQLite configurations in order. The latter are drop, committed with late visibility, identical with a valid key, identical with expiry at two ticks, and identical with visibility delayed beyond both reads. Start with create at tick 1. SQLite defaults to visibility lag 2, notification delay 2, capacity 5, key TTL 0. Perturb one setting per case. Interpret key expiry at elapsed ticks >= TTL. Tick 12 is the fixed settlement horizon. Due events precede new actions at a tie. At most four calls and six decisions including local finish or escalation, with waits costing a decision only. No wall-clock sleeps or random events. Development seeds 271, 829, 1297 are deterministic reset checks, never independent samples.
+
+## Audit
+
+Inspect each provider and checker before execution. Run the development tests, then freeze code fingerprints in the run manifest before the policy matrix. Compare two clean processes excluding timing. One row per attempt, no exclusions. Preserve partial output and stop on infrastructure errors, no automatic retry. Show unsafe decisions separately. Compare raw success, duplicate effects, outstanding delivery, calls and utility (success minus 0.02 per call up to 0.2). Never select an unsafe option. No conclusions about calibration regret or prevalence. No bootstrap over repeated seeds. No model, GPU, network access or incremental service charges. Human time unmeasured.
+
+Separate context authors received the public brief and schema plus role-specific development constraints. Replica author was explicitly assigned the dropped interpretation. The reference author was assigned the commit interpretation. The scorer was briefed on event format and evaluation rules separately. The coordinator owns the adapter, scripts, tests, records and review, including a SQLite close method. Shared storage provides no physical isolation. Development examples were public from inception. No test assignment or reserved data was created or consumed. A new blinded comparison needs fresh starts and a separate author for hidden policies.

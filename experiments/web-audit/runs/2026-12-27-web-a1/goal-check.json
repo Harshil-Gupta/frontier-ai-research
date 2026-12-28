@@ -1,0 +1,36 @@
+{
+  "groups": {
+    "assistantbench": {
+      "first_equal_mask": {},
+      "mismatched": 0
+    },
+    "visualwebarena": {
+      "first_equal_mask": {
+        "temp_and_authority": 30
+      },
+      "mismatched": 30
+    },
+    "webarena": {
+      "first_equal_mask": {},
+      "mismatched": 0
+    },
+    "workarena_l1": {
+      "first_equal_mask": {
+        "full_id": 1
+      },
+      "mismatched": 1
+    },
+    "workarena_l2": {
+      "first_equal_mask": {
+        "full_id": 1,
+        "id_and_timestamp": 15,
+        "id_fragment": 11,
+        "other": 49
+      },
+      "mismatched": 76
+    }
+  },
+  "input_hash": "fb55fffbe33830be8661ba1afa9375e9612b2a3a6f4fb9693989fd8ea6507769",
+  "records": 398,
+  "source": "b6d17e646009d6cb63d5dd7be78807b680693f61"
+}

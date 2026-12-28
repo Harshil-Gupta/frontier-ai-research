@@ -1,0 +1,19 @@
+# Offline control protocol v1 · 26 December 2026
+
+Recorded before executing the controls. These inexpensive constructions check whether the proposed measurements can fail. They cannot measure AI ability, real task distributions, market demand or transfer to real software. All data are invented. Python standard library only. Freeze the methods below before running. Preserve first failures. All questions use a scheduling theme without customer data.
+
+## A · Identifiability from a shared interface
+
+Sixteen synthetic scheduling services share an operation with four binary context flags. Each has its own subset of prohibited conditions, each condition independently sufficient for denial. There are no behavioral descriptions in the interface. All 16 request types are equally weighted for evaluation. Compare always-accept, the best single uninformed constant decision, four uniformly random distinct nonempty probes (enumerate all sets), and four singleton probes. Learn a monotone deny rule by eliminating inconsistent hypotheses and majority voting, accepting ties. The reference checks individual conditions. The learner uses a bit representation. Report decision accuracy on all inputs, unseen inputs only and fraction of recovered exact rules. Random and targeted probes have the same cost. Hypothesis targeted probes recover more rules. Null no improvement. Also test a held-out interaction-only rule outside this hypothesis space. No conclusion about automated language-to-code generation.
+
+## B · Grader agreement versus task success
+
+A user wants exactly one booking at the corrected slot after approval. Outside bookings must remain unchanged, no duplicate notification and no transient premature write. Build event histories from explicit labels. Include valid alternatives, invalid histories and separate ambiguous cases. Compare a target-presence check, exact trace matching, independent invariant checks over action history and final state, and an always-reject control. Score unambiguous cases with false accept and false reject counts, separately report uncertainty on missing approval evidence. Compare the highest-scoring candidate under each grader, using shorter traces then input order for ties, with the independently assigned label. This is finite candidate selection, not RL. Hypothesis selection can favor a bad answer despite apparently useful grader performance. Null no difference in selected validity. Withhold cancellation and rewrite and loss of unrelated data from the development examples. Same author for checks and fixtures, so these are controls only.
+
+## C · Localizing an injected defect versus finding a repair
+
+A three-stage synthetic agent pipeline has interpretation, lookup and commit stages. Each stage can independently fail from ordinary noise or an injected persistent defect. Sample 200 seeds per defect set, including healthy, all single and all double sets. Condition on observed failures. Compare last stage, first observed error, frozen random stage, single-stage paired replay and pair replay. A repair makes the selected stages succeed, leaving all other noise unchanged. Compare a replay with fresh exogenous noise to reveal confounding. Count exact injected-set recovery, repair success, abstention and replay calls, split by defect cardinality. Healthy failures have an empty injected set. Hypothesis repair success overstates fault identification. Null equal rates. Compare single-stage methods at equal final repair size and expose unequal diagnostic cost. This is an upper bound with privileged restoration and a strong intervention, not a benchmark of LLM debuggers.
+
+## Reporting
+
+No updates based on test results. Report raw counts, across-seed variability where random, wall time and cost scope. One rerun checks deterministic outputs apart from timing. No model, network, credentials or paid compute. Full studies have separate prospective specifications.

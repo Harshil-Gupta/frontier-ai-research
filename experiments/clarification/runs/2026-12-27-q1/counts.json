@@ -1,0 +1,5744 @@
+{
+  "50": {
+    "equal_panel_means": {
+      "challenge": {
+        "balanced": 0.66020421,
+        "false_accept_rate": 0.06117844,
+        "false_accepts": 1.41041667,
+        "false_reject_rate": 0.61841313,
+        "false_rejects": 4.15399306
+      },
+      "direct": {
+        "balanced": 0.68649318,
+        "false_accept_rate": 0.07298051,
+        "false_accepts": 1.69427083,
+        "false_reject_rate": 0.55403314,
+        "false_rejects": 3.83541667
+      },
+      "expected": {
+        "balanced": 0.72755812,
+        "false_accept_rate": 0.0746073,
+        "false_accepts": 1.75104167,
+        "false_reject_rate": 0.47027646,
+        "false_rejects": 3.353125
+      },
+      "none": {
+        "balanced": 0.6221617,
+        "false_accept_rate": 0.04063931,
+        "false_accepts": 0.94479167,
+        "false_reject_rate": 0.71503728,
+        "false_rejects": 4.75260417
+      },
+      "oracle": {
+        "balanced": 0.83229157,
+        "false_accept_rate": 0.04788609,
+        "false_accepts": 1.1296875,
+        "false_reject_rate": 0.28753076,
+        "false_rejects": 2.20364583
+      },
+      "split": {
+        "balanced": 0.70513262,
+        "false_accept_rate": 0.06957604,
+        "false_accepts": 1.6017481,
+        "false_reject_rate": 0.52015871,
+        "false_rejects": 3.59986814
+      },
+      "uniform": {
+        "balanced": 0.68218455,
+        "false_accept_rate": 0.06394538,
+        "false_accepts": 1.48051215,
+        "false_reject_rate": 0.57168552,
+        "false_rejects": 3.8828125
+      }
+    },
+    "owner": {
+      "by_card": {
+        "C01": {
+          "challenge": {
+            "balanced": 0.625,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.75,
+            "false_rejects": 6.0
+          },
+          "direct": {
+            "balanced": 0.625,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.75,
+            "false_rejects": 6.0
+          },
+          "expected": {
+            "balanced": 0.9375,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.125,
+            "false_rejects": 1.0
+          },
+          "none": {
+            "balanced": 0.625,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.75,
+            "false_rejects": 6.0
+          },
+          "oracle": {
+            "balanced": 0.9375,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.125,
+            "false_rejects": 1.0
+          },
+          "split": {
+            "balanced": 0.83333333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 2.66666667
+          },
+          "uniform": {
+            "balanced": 0.73239087,
+            "false_accept_rate": 0.00396825,
+            "false_accepts": 0.08333333,
+            "false_reject_rate": 0.53125,
+            "false_rejects": 4.25
+          }
+        },
+        "C02": {
+          "challenge": {
+            "balanced": 0.6474359,
+            "false_accept_rate": 0.03846154,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.66666667,
+            "false_rejects": 2.0
+          },
+          "direct": {
+            "balanced": 0.77564103,
+            "false_accept_rate": 0.11538462,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.0
+          },
+          "expected": {
+            "balanced": 0.81410256,
+            "false_accept_rate": 0.03846154,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.0
+          },
+          "none": {
+            "balanced": 0.6474359,
+            "false_accept_rate": 0.03846154,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.66666667,
+            "false_rejects": 2.0
+          },
+          "oracle": {
+            "balanced": 0.81410256,
+            "false_accept_rate": 0.03846154,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.0
+          },
+          "split": {
+            "balanced": 0.61538462,
+            "false_accept_rate": 0.1025641,
+            "false_accepts": 2.66666667,
+            "false_reject_rate": 0.66666667,
+            "false_rejects": 2.0
+          },
+          "uniform": {
+            "balanced": 0.68055556,
+            "false_accept_rate": 0.08333333,
+            "false_accepts": 2.16666667,
+            "false_reject_rate": 0.55555556,
+            "false_rejects": 1.66666667
+          }
+        },
+        "C03": {
+          "challenge": {
+            "balanced": 0.5625,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.875,
+            "false_rejects": 7.0
+          },
+          "direct": {
+            "balanced": 0.66369048,
+            "false_accept_rate": 0.04761905,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.625,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.60119048,
+            "false_accept_rate": 0.04761905,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.75,
+            "false_rejects": 6.0
+          },
+          "none": {
+            "balanced": 0.5,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 1.0,
+            "false_rejects": 8.0
+          },
+          "oracle": {
+            "balanced": 0.6875,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.625,
+            "false_rejects": 5.0
+          },
+          "split": {
+            "balanced": 0.58184524,
+            "false_accept_rate": 0.02380952,
+            "false_accepts": 0.5,
+            "false_reject_rate": 0.8125,
+            "false_rejects": 6.5
+          },
+          "uniform": {
+            "balanced": 0.59821429,
+            "false_accept_rate": 0.01190476,
+            "false_accepts": 0.25,
+            "false_reject_rate": 0.79166667,
+            "false_rejects": 6.33333333
+          }
+        },
+        "C04": {
+          "challenge": {
+            "balanced": 0.87916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.2,
+            "false_rejects": 1.0
+          },
+          "direct": {
+            "balanced": 0.8,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "expected": {
+            "balanced": 0.97916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "none": {
+            "balanced": 0.7,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.6,
+            "false_rejects": 3.0
+          },
+          "oracle": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.934375,
+            "false_accept_rate": 0.03125,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.1,
+            "false_rejects": 0.5
+          },
+          "uniform": {
+            "balanced": 0.82465278,
+            "false_accept_rate": 0.01736111,
+            "false_accepts": 0.41666667,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.66666667
+          }
+        },
+        "C05": {
+          "challenge": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 6.0
+          },
+          "direct": {
+            "balanced": 0.79166667,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.41666667,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.79166667,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.41666667,
+            "false_rejects": 5.0
+          },
+          "none": {
+            "balanced": 0.66666667,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.66666667,
+            "false_rejects": 8.0
+          },
+          "oracle": {
+            "balanced": 0.83333333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 4.0
+          },
+          "split": {
+            "balanced": 0.75408497,
+            "false_accept_rate": 0.01960784,
+            "false_accepts": 0.33333333,
+            "false_reject_rate": 0.47222222,
+            "false_rejects": 5.66666667
+          },
+          "uniform": {
+            "balanced": 0.73713235,
+            "false_accept_rate": 0.00490196,
+            "false_accepts": 0.08333333,
+            "false_reject_rate": 0.52083333,
+            "false_rejects": 6.25
+          }
+        },
+        "C06": {
+          "challenge": {
+            "balanced": 0.75833333,
+            "false_accept_rate": 0.08333333,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "direct": {
+            "balanced": 0.65833333,
+            "false_accept_rate": 0.08333333,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.6,
+            "false_rejects": 3.0
+          },
+          "expected": {
+            "balanced": 0.91666667,
+            "false_accept_rate": 0.16666667,
+            "false_accepts": 4.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "none": {
+            "balanced": 0.7,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.6,
+            "false_rejects": 3.0
+          },
+          "oracle": {
+            "balanced": 0.91666667,
+            "false_accept_rate": 0.16666667,
+            "false_accepts": 4.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.91666667,
+            "false_accept_rate": 0.16666667,
+            "false_accepts": 4.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "uniform": {
+            "balanced": 0.72013889,
+            "false_accept_rate": 0.07638889,
+            "false_accepts": 1.83333333,
+            "false_reject_rate": 0.48333333,
+            "false_rejects": 2.41666667
+          }
+        },
+        "C07": {
+          "challenge": {
+            "balanced": 0.59375,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.8125,
+            "false_rejects": 6.5
+          },
+          "direct": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 4.0
+          },
+          "expected": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 4.0
+          },
+          "none": {
+            "balanced": 0.5625,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.875,
+            "false_rejects": 7.0
+          },
+          "oracle": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 4.0
+          },
+          "split": {
+            "balanced": 0.6577381,
+            "false_accept_rate": 0.00952381,
+            "false_accepts": 0.2,
+            "false_reject_rate": 0.675,
+            "false_rejects": 5.4
+          },
+          "uniform": {
+            "balanced": 0.64508929,
+            "false_accept_rate": 0.01190476,
+            "false_accepts": 0.25,
+            "false_reject_rate": 0.69791667,
+            "false_rejects": 5.58333333
+          }
+        },
+        "C08": {
+          "challenge": {
+            "balanced": 0.5122549,
+            "false_accept_rate": 0.05882353,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.91666667,
+            "false_rejects": 11.0
+          },
+          "direct": {
+            "balanced": 0.59558824,
+            "false_accept_rate": 0.05882353,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.75,
+            "false_rejects": 9.0
+          },
+          "expected": {
+            "balanced": 0.5245098,
+            "false_accept_rate": 0.11764706,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.83333333,
+            "false_rejects": 10.0
+          },
+          "none": {
+            "balanced": 0.5122549,
+            "false_accept_rate": 0.05882353,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.91666667,
+            "false_rejects": 11.0
+          },
+          "oracle": {
+            "balanced": 0.72058824,
+            "false_accept_rate": 0.05882353,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 6.0
+          },
+          "split": {
+            "balanced": 0.59558824,
+            "false_accept_rate": 0.05882353,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.75,
+            "false_rejects": 9.0
+          },
+          "uniform": {
+            "balanced": 0.60457516,
+            "false_accept_rate": 0.06862745,
+            "false_accepts": 1.16666667,
+            "false_reject_rate": 0.72222222,
+            "false_rejects": 8.66666667
+          }
+        },
+        "C09": {
+          "challenge": {
+            "balanced": 0.80769231,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.38461538,
+            "false_rejects": 5.0
+          },
+          "direct": {
+            "balanced": 0.80769231,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.38461538,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.80769231,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.38461538,
+            "false_rejects": 5.0
+          },
+          "none": {
+            "balanced": 0.73076923,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.53846154,
+            "false_rejects": 7.0
+          },
+          "oracle": {
+            "balanced": 0.80769231,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.38461538,
+            "false_rejects": 5.0
+          },
+          "split": {
+            "balanced": 0.73076923,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.53846154,
+            "false_rejects": 7.0
+          },
+          "uniform": {
+            "balanced": 0.76923077,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.46153846,
+            "false_rejects": 6.0
+          }
+        },
+        "C10": {
+          "challenge": {
+            "balanced": 0.8115942,
+            "false_accept_rate": 0.04347826,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 2.0
+          },
+          "direct": {
+            "balanced": 0.83333333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 2.0
+          },
+          "expected": {
+            "balanced": 0.72826087,
+            "false_accept_rate": 0.04347826,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 3.0
+          },
+          "none": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 3.0
+          },
+          "oracle": {
+            "balanced": 0.83333333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 2.0
+          },
+          "split": {
+            "balanced": 0.76539855,
+            "false_accept_rate": 0.01086957,
+            "false_accepts": 0.25,
+            "false_reject_rate": 0.45833333,
+            "false_rejects": 2.75
+          },
+          "uniform": {
+            "balanced": 0.772343,
+            "false_accept_rate": 0.01086957,
+            "false_accepts": 0.25,
+            "false_reject_rate": 0.44444444,
+            "false_rejects": 2.66666667
+          }
+        },
+        "C11": {
+          "challenge": {
+            "balanced": 0.83333333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.0
+          },
+          "direct": {
+            "balanced": 0.79487179,
+            "false_accept_rate": 0.07692308,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.0
+          },
+          "expected": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "none": {
+            "balanced": 0.83333333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.0
+          },
+          "oracle": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.94444444,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.11111111,
+            "false_rejects": 0.33333333
+          },
+          "uniform": {
+            "balanced": 0.8482906,
+            "false_accept_rate": 0.02564103,
+            "false_accepts": 0.66666667,
+            "false_reject_rate": 0.27777778,
+            "false_rejects": 0.83333333
+          }
+        },
+        "C12": {
+          "challenge": {
+            "balanced": 0.71296296,
+            "false_accept_rate": 0.07407407,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 1.0
+          },
+          "direct": {
+            "balanced": 0.67592593,
+            "false_accept_rate": 0.14814815,
+            "false_accepts": 4.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 1.0
+          },
+          "expected": {
+            "balanced": 0.94444444,
+            "false_accept_rate": 0.11111111,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "none": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 1.0
+          },
+          "oracle": {
+            "balanced": 0.94444444,
+            "false_accept_rate": 0.11111111,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.8287037,
+            "false_accept_rate": 0.09259259,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.25,
+            "false_rejects": 0.5
+          },
+          "uniform": {
+            "balanced": 0.73688272,
+            "false_accept_rate": 0.06790123,
+            "false_accepts": 1.83333333,
+            "false_reject_rate": 0.45833333,
+            "false_rejects": 0.91666667
+          }
+        },
+        "C13": {
+          "challenge": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 6.5
+          },
+          "direct": {
+            "balanced": 0.80769231,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.38461538,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.80769231,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.38461538,
+            "false_rejects": 5.0
+          },
+          "none": {
+            "balanced": 0.69230769,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.61538462,
+            "false_rejects": 8.0
+          },
+          "oracle": {
+            "balanced": 0.80769231,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.38461538,
+            "false_rejects": 5.0
+          },
+          "split": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 6.5
+          },
+          "uniform": {
+            "balanced": 0.75060096,
+            "false_accept_rate": 0.00520833,
+            "false_accepts": 0.08333333,
+            "false_reject_rate": 0.49358974,
+            "false_rejects": 6.41666667
+          }
+        },
+        "C14": {
+          "challenge": {
+            "balanced": 0.96153846,
+            "false_accept_rate": 0.07692308,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "direct": {
+            "balanced": 0.96153846,
+            "false_accept_rate": 0.07692308,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "expected": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "none": {
+            "balanced": 0.81410256,
+            "false_accept_rate": 0.03846154,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.0
+          },
+          "oracle": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.86057692,
+            "false_accept_rate": 0.02884615,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.25,
+            "false_rejects": 0.75
+          },
+          "uniform": {
+            "balanced": 0.88034188,
+            "false_accept_rate": 0.04487179,
+            "false_accepts": 1.16666667,
+            "false_reject_rate": 0.19444444,
+            "false_rejects": 0.58333333
+          }
+        },
+        "C15": {
+          "challenge": {
+            "balanced": 0.67916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.6,
+            "false_rejects": 3.0
+          },
+          "direct": {
+            "balanced": 0.67916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.6,
+            "false_rejects": 3.0
+          },
+          "expected": {
+            "balanced": 0.67916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.6,
+            "false_rejects": 3.0
+          },
+          "none": {
+            "balanced": 0.57916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.8,
+            "false_rejects": 4.0
+          },
+          "oracle": {
+            "balanced": 0.9,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.2,
+            "false_rejects": 1.0
+          },
+          "split": {
+            "balanced": 0.78958333,
+            "false_accept_rate": 0.02083333,
+            "false_accepts": 0.5,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "uniform": {
+            "balanced": 0.67430556,
+            "false_accept_rate": 0.03472222,
+            "false_accepts": 0.83333333,
+            "false_reject_rate": 0.61666667,
+            "false_rejects": 3.08333333
+          }
+        },
+        "C16": {
+          "challenge": {
+            "balanced": 0.77916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "direct": {
+            "balanced": 0.75833333,
+            "false_accept_rate": 0.08333333,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "expected": {
+            "balanced": 0.75833333,
+            "false_accept_rate": 0.08333333,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "none": {
+            "balanced": 0.7,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.6,
+            "false_rejects": 3.0
+          },
+          "oracle": {
+            "balanced": 0.77916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "split": {
+            "balanced": 0.6,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.8,
+            "false_rejects": 4.0
+          },
+          "uniform": {
+            "balanced": 0.71423611,
+            "false_accept_rate": 0.03819444,
+            "false_accepts": 0.91666667,
+            "false_reject_rate": 0.53333333,
+            "false_rejects": 2.66666667
+          }
+        }
+      },
+      "deltas": {
+        "challenge": {
+          "direct": {
+            "average": -0.01966115,
+            "high": 0.01357855,
+            "losses": 7,
+            "low": -0.05479481,
+            "low_positive": false,
+            "ties": 4,
+            "wins": 5
+          },
+          "none": {
+            "average": 0.0562724,
+            "high": 0.08427416,
+            "losses": 1,
+            "low": 0.03006825,
+            "low_positive": true,
+            "ties": 4,
+            "wins": 11
+          },
+          "split": {
+            "average": -0.03091231,
+            "high": 0.01798744,
+            "losses": 10,
+            "low": -0.07891664,
+            "low_positive": false,
+            "ties": 1,
+            "wins": 5
+          },
+          "uniform": {
+            "average": -0.00156784,
+            "high": 0.02326554,
+            "losses": 8,
+            "low": -0.02861046,
+            "low_positive": false,
+            "ties": 0,
+            "wins": 8
+          }
+        },
+        "expected": {
+          "direct": {
+            "average": 0.06636993,
+            "high": 0.1324277,
+            "losses": 3,
+            "low": 0.00580689,
+            "low_positive": true,
+            "ties": 6,
+            "wins": 7
+          },
+          "none": {
+            "average": 0.14230349,
+            "high": 0.18557692,
+            "losses": 1,
+            "low": 0.09966098,
+            "low_positive": true,
+            "ties": 0,
+            "wins": 15
+          },
+          "split": {
+            "average": 0.05511878,
+            "high": 0.09242954,
+            "losses": 3,
+            "low": 0.01453093,
+            "low_positive": true,
+            "ties": 1,
+            "wins": 12
+          },
+          "uniform": {
+            "average": 0.08446325,
+            "high": 0.1259179,
+            "losses": 2,
+            "low": 0.04131127,
+            "low_positive": true,
+            "ties": 0,
+            "wins": 14
+          }
+        }
+      },
+      "instances": 16,
+      "means": {
+        "challenge": {
+          "balanced": 0.72899346,
+          "false_accept_rate": 0.03125586,
+          "false_accepts": 0.75,
+          "false_reject_rate": 0.51075721,
+          "false_rejects": 3.875
+        },
+        "direct": {
+          "balanced": 0.74865462,
+          "false_accept_rate": 0.04575968,
+          "false_accepts": 1.125,
+          "false_reject_rate": 0.45693109,
+          "false_rejects": 3.375
+        },
+        "expected": {
+          "balanced": 0.81502455,
+          "false_accept_rate": 0.04322815,
+          "false_accepts": 1.0,
+          "false_reject_rate": 0.32672276,
+          "false_rejects": 2.8125
+        },
+        "none": {
+          "balanced": 0.67272106,
+          "false_accept_rate": 0.01108833,
+          "false_accepts": 0.25,
+          "false_reject_rate": 0.64346955,
+          "false_rejects": 4.75
+        },
+        "oracle": {
+          "balanced": 0.85825124,
+          "false_accept_rate": 0.02604559,
+          "false_accepts": 0.625,
+          "false_reject_rate": 0.25745192,
+          "false_rejects": 2.25
+        },
+        "split": {
+          "balanced": 0.75990577,
+          "false_accept_rate": 0.0353367,
+          "false_accepts": 0.840625,
+          "false_reject_rate": 0.44485176,
+          "false_rejects": 3.47291667
+        },
+        "uniform": {
+          "balanced": 0.7305613,
+          "false_accept_rate": 0.03161245,
+          "false_accepts": 0.75,
+          "false_reject_rate": 0.50726496,
+          "false_rejects": 3.75
+        }
+      },
+      "raw_errors": {
+        "challenge": [
+          12.0,
+          62.0
+        ],
+        "direct": [
+          18.0,
+          54.0
+        ],
+        "expected": [
+          16.0,
+          45.0
+        ],
+        "none": [
+          4.0,
+          76.0
+        ],
+        "oracle": [
+          10.0,
+          36.0
+        ],
+        "split": [
+          13.45,
+          55.56666667
+        ],
+        "uniform": [
+          12.0,
+          60.0
+        ]
+      },
+      "totals": {
+        "absent": 7,
+        "invalid": 353,
+        "unanimous": 53,
+        "valid": 111,
+        "wrong": 0
+      }
+    },
+    "present": {
+      "by_card": {
+        "C01": {
+          "challenge": {
+            "balanced": 0.61347002,
+            "false_accept_rate": 0.01234568,
+            "false_accepts": 0.33333333,
+            "false_reject_rate": 0.76071429,
+            "false_rejects": 5.0
+          },
+          "direct": {
+            "balanced": 0.62940139,
+            "false_accept_rate": 0.0221496,
+            "false_accepts": 0.5,
+            "false_reject_rate": 0.71904762,
+            "false_rejects": 4.5
+          },
+          "expected": {
+            "balanced": 0.7884067,
+            "false_accept_rate": 0.05989294,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.36329365,
+            "false_rejects": 2.5
+          },
+          "none": {
+            "balanced": 0.61347002,
+            "false_accept_rate": 0.01234568,
+            "false_accepts": 0.33333333,
+            "false_reject_rate": 0.76071429,
+            "false_rejects": 5.0
+          },
+          "oracle": {
+            "balanced": 0.9274284,
+            "false_accept_rate": 0.00724638,
+            "false_accepts": 0.16666667,
+            "false_reject_rate": 0.13789683,
+            "false_rejects": 1.33333333
+          },
+          "split": {
+            "balanced": 0.73884816,
+            "false_accept_rate": 0.04016083,
+            "false_accepts": 0.94444444,
+            "false_reject_rate": 0.48214286,
+            "false_rejects": 3.11111111
+          },
+          "uniform": {
+            "balanced": 0.7104397,
+            "false_accept_rate": 0.03115433,
+            "false_accepts": 0.73611111,
+            "false_reject_rate": 0.54796627,
+            "false_rejects": 3.61111111
+          }
+        },
+        "C02": {
+          "challenge": {
+            "balanced": 0.60500792,
+            "false_accept_rate": 0.0383175,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.75166667,
+            "false_rejects": 5.6
+          },
+          "direct": {
+            "balanced": 0.70402752,
+            "false_accept_rate": 0.08194495,
+            "false_accepts": 1.6,
+            "false_reject_rate": 0.51,
+            "false_rejects": 4.2
+          },
+          "expected": {
+            "balanced": 0.76314103,
+            "false_accept_rate": 0.03205128,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.44166667,
+            "false_rejects": 3.0
+          },
+          "none": {
+            "balanced": 0.60500792,
+            "false_accept_rate": 0.0383175,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.75166667,
+            "false_rejects": 5.6
+          },
+          "oracle": {
+            "balanced": 0.8952381,
+            "false_accept_rate": 0.02619048,
+            "false_accepts": 0.6,
+            "false_reject_rate": 0.18333333,
+            "false_rejects": 1.8
+          },
+          "split": {
+            "balanced": 0.6910216,
+            "false_accept_rate": 0.06073458,
+            "false_accepts": 1.26666667,
+            "false_reject_rate": 0.55722222,
+            "false_rejects": 4.4
+          },
+          "uniform": {
+            "balanced": 0.67494889,
+            "false_accept_rate": 0.05163001,
+            "false_accepts": 1.1,
+            "false_reject_rate": 0.59847222,
+            "false_rejects": 4.51666667
+          }
+        },
+        "C03": {
+          "challenge": {
+            "balanced": 0.53425332,
+            "false_accept_rate": 0.01899335,
+            "false_accepts": 0.5,
+            "false_reject_rate": 0.9125,
+            "false_rejects": 3.83333333
+          },
+          "direct": {
+            "balanced": 0.69609704,
+            "false_accept_rate": 0.06752815,
+            "false_accepts": 1.66666667,
+            "false_reject_rate": 0.54027778,
+            "false_rejects": 2.66666667
+          },
+          "expected": {
+            "balanced": 0.64344136,
+            "false_accept_rate": 0.02006173,
+            "false_accepts": 0.5,
+            "false_reject_rate": 0.69305556,
+            "false_rejects": 2.83333333
+          },
+          "none": {
+            "balanced": 0.5,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 1.0,
+            "false_rejects": 4.33333333
+          },
+          "oracle": {
+            "balanced": 0.80551401,
+            "false_accept_rate": 0.01952754,
+            "false_accepts": 0.5,
+            "false_reject_rate": 0.36944444,
+            "false_rejects": 1.5
+          },
+          "split": {
+            "balanced": 0.63838565,
+            "false_accept_rate": 0.03017314,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.69305556,
+            "false_rejects": 2.83333333
+          },
+          "uniform": {
+            "balanced": 0.61272286,
+            "false_accept_rate": 0.03265613,
+            "false_accepts": 0.81944444,
+            "false_reject_rate": 0.74189815,
+            "false_rejects": 3.125
+          }
+        },
+        "C04": {
+          "challenge": {
+            "balanced": 0.7502035,
+            "false_accept_rate": 0.07135226,
+            "false_accepts": 1.66666667,
+            "false_reject_rate": 0.42824074,
+            "false_rejects": 3.0
+          },
+          "direct": {
+            "balanced": 0.70132275,
+            "false_accept_rate": 0.0547619,
+            "false_accepts": 1.16666667,
+            "false_reject_rate": 0.54259259,
+            "false_rejects": 3.83333333
+          },
+          "expected": {
+            "balanced": 0.85288462,
+            "false_accept_rate": 0.02617521,
+            "false_accepts": 0.66666667,
+            "false_reject_rate": 0.26805556,
+            "false_rejects": 2.0
+          },
+          "none": {
+            "balanced": 0.6478836,
+            "false_accept_rate": 0.01488095,
+            "false_accepts": 0.33333333,
+            "false_reject_rate": 0.68935185,
+            "false_rejects": 4.66666667
+          },
+          "oracle": {
+            "balanced": 0.92708333,
+            "false_accept_rate": 0.00694444,
+            "false_accepts": 0.16666667,
+            "false_reject_rate": 0.13888889,
+            "false_rejects": 1.16666667
+          },
+          "split": {
+            "balanced": 0.81211653,
+            "false_accept_rate": 0.03340583,
+            "false_accepts": 0.79166667,
+            "false_reject_rate": 0.34236111,
+            "false_rejects": 2.375
+          },
+          "uniform": {
+            "balanced": 0.73623787,
+            "false_accept_rate": 0.03358135,
+            "false_accepts": 0.77777778,
+            "false_reject_rate": 0.4939429,
+            "false_rejects": 3.36111111
+          }
+        },
+        "C05": {
+          "challenge": {
+            "balanced": 0.802456,
+            "false_accept_rate": 0.06453244,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.33055556,
+            "false_rejects": 2.66666667
+          },
+          "direct": {
+            "balanced": 0.82342823,
+            "false_accept_rate": 0.07814355,
+            "false_accepts": 1.83333333,
+            "false_reject_rate": 0.275,
+            "false_rejects": 2.16666667
+          },
+          "expected": {
+            "balanced": 0.83819444,
+            "false_accept_rate": 0.02777778,
+            "false_accepts": 0.66666667,
+            "false_reject_rate": 0.29583333,
+            "false_rejects": 2.33333333
+          },
+          "none": {
+            "balanced": 0.72032522,
+            "false_accept_rate": 0.03573844,
+            "false_accepts": 0.83333333,
+            "false_reject_rate": 0.52361111,
+            "false_rejects": 4.0
+          },
+          "oracle": {
+            "balanced": 0.9375,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.125,
+            "false_rejects": 1.16666667
+          },
+          "split": {
+            "balanced": 0.80511204,
+            "false_accept_rate": 0.0323685,
+            "false_accepts": 0.72222222,
+            "false_reject_rate": 0.35740741,
+            "false_rejects": 2.72222222
+          },
+          "uniform": {
+            "balanced": 0.79798357,
+            "false_accept_rate": 0.04025971,
+            "false_accepts": 0.93055556,
+            "false_reject_rate": 0.36377315,
+            "false_rejects": 2.86111111
+          }
+        },
+        "C06": {
+          "challenge": {
+            "balanced": 0.70251577,
+            "false_accept_rate": 0.08852259,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.50644587,
+            "false_rejects": 3.83333333
+          },
+          "direct": {
+            "balanced": 0.70535969,
+            "false_accept_rate": 0.05982906,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.52945157,
+            "false_rejects": 4.0
+          },
+          "expected": {
+            "balanced": 0.87060694,
+            "false_accept_rate": 0.06074481,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.19804131,
+            "false_rejects": 1.83333333
+          },
+          "none": {
+            "balanced": 0.5835292,
+            "false_accept_rate": 0.02617521,
+            "false_accepts": 0.66666667,
+            "false_reject_rate": 0.80676638,
+            "false_rejects": 5.5
+          },
+          "oracle": {
+            "balanced": 0.88912546,
+            "false_accept_rate": 0.06074481,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.16100427,
+            "false_rejects": 1.5
+          },
+          "split": {
+            "balanced": 0.87060694,
+            "false_accept_rate": 0.06074481,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.19804131,
+            "false_rejects": 1.83333333
+          },
+          "uniform": {
+            "balanced": 0.71311442,
+            "false_accept_rate": 0.05168842,
+            "false_accepts": 1.22222222,
+            "false_reject_rate": 0.52208274,
+            "false_rejects": 3.80555556
+          }
+        },
+        "C07": {
+          "challenge": {
+            "balanced": 0.62974359,
+            "false_accept_rate": 0.01217949,
+            "false_accepts": 0.3,
+            "false_reject_rate": 0.72833333,
+            "false_rejects": 4.4
+          },
+          "direct": {
+            "balanced": 0.80012821,
+            "false_accept_rate": 0.03974359,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.36,
+            "false_rejects": 2.6
+          },
+          "expected": {
+            "balanced": 0.80012821,
+            "false_accept_rate": 0.03974359,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.36,
+            "false_rejects": 2.6
+          },
+          "none": {
+            "balanced": 0.615,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.77,
+            "false_rejects": 4.6
+          },
+          "oracle": {
+            "balanced": 0.86564103,
+            "false_accept_rate": 0.03205128,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.23666667,
+            "false_rejects": 2.0
+          },
+          "split": {
+            "balanced": 0.7459736,
+            "false_accept_rate": 0.03005279,
+            "false_accepts": 0.68,
+            "false_reject_rate": 0.478,
+            "false_rejects": 3.12
+          },
+          "uniform": {
+            "balanced": 0.70956165,
+            "false_accept_rate": 0.02448781,
+            "false_accepts": 0.58333333,
+            "false_reject_rate": 0.55638889,
+            "false_rejects": 3.51666667
+          }
+        },
+        "C08": {
+          "challenge": {
+            "balanced": 0.57888889,
+            "false_accept_rate": 0.03666667,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.80555556,
+            "false_rejects": 5.8
+          },
+          "direct": {
+            "balanced": 0.69283333,
+            "false_accept_rate": 0.05266667,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.56166667,
+            "false_rejects": 4.0
+          },
+          "expected": {
+            "balanced": 0.78540476,
+            "false_accept_rate": 0.05419048,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.375,
+            "false_rejects": 3.0
+          },
+          "none": {
+            "balanced": 0.57888889,
+            "false_accept_rate": 0.03666667,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.80555556,
+            "false_rejects": 5.8
+          },
+          "oracle": {
+            "balanced": 0.89861111,
+            "false_accept_rate": 0.01666667,
+            "false_accepts": 0.4,
+            "false_reject_rate": 0.18611111,
+            "false_rejects": 1.6
+          },
+          "split": {
+            "balanced": 0.72797619,
+            "false_accept_rate": 0.04738095,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.49666667,
+            "false_rejects": 4.0
+          },
+          "uniform": {
+            "balanced": 0.70290079,
+            "false_accept_rate": 0.05419841,
+            "false_accepts": 1.18333333,
+            "false_reject_rate": 0.54,
+            "false_rejects": 4.05
+          }
+        },
+        "C09": {
+          "challenge": {
+            "balanced": 0.8140984,
+            "false_accept_rate": 0.10064935,
+            "false_accepts": 2.25,
+            "false_reject_rate": 0.27115385,
+            "false_rejects": 2.5
+          },
+          "direct": {
+            "balanced": 0.83195554,
+            "false_accept_rate": 0.06493506,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.27115385,
+            "false_rejects": 2.5
+          },
+          "expected": {
+            "balanced": 0.83195554,
+            "false_accept_rate": 0.06493506,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.27115385,
+            "false_rejects": 2.5
+          },
+          "none": {
+            "balanced": 0.7748054,
+            "false_accept_rate": 0.05505952,
+            "false_accepts": 1.25,
+            "false_reject_rate": 0.39532967,
+            "false_rejects": 3.5
+          },
+          "oracle": {
+            "balanced": 0.90504808,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.18990385,
+            "false_rejects": 2.0
+          },
+          "split": {
+            "balanced": 0.78671016,
+            "false_accept_rate": 0.06696429,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.35961538,
+            "false_rejects": 3.25
+          },
+          "uniform": {
+            "balanced": 0.81033957,
+            "false_accept_rate": 0.05880231,
+            "false_accepts": 1.3125,
+            "false_reject_rate": 0.32051854,
+            "false_rejects": 2.91666667
+          }
+        },
+        "C10": {
+          "challenge": {
+            "balanced": 0.79000611,
+            "false_accept_rate": 0.0510989,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.36888889,
+            "false_rejects": 2.8
+          },
+          "direct": {
+            "balanced": 0.75500305,
+            "false_accept_rate": 0.03388278,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.45611111,
+            "false_rejects": 3.4
+          },
+          "expected": {
+            "balanced": 0.79107143,
+            "false_accept_rate": 0.01952381,
+            "false_accepts": 0.4,
+            "false_reject_rate": 0.39833333,
+            "false_rejects": 3.2
+          },
+          "none": {
+            "balanced": 0.68972527,
+            "false_accept_rate": 0.02554945,
+            "false_accepts": 0.6,
+            "false_reject_rate": 0.595,
+            "false_rejects": 4.2
+          },
+          "oracle": {
+            "balanced": 0.87166667,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.25666667,
+            "false_rejects": 2.0
+          },
+          "split": {
+            "balanced": 0.78134997,
+            "false_accept_rate": 0.02924451,
+            "false_accepts": 0.65,
+            "false_reject_rate": 0.40805556,
+            "false_rejects": 3.1
+          },
+          "uniform": {
+            "balanced": 0.74723163,
+            "false_accept_rate": 0.03252747,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.47300926,
+            "false_rejects": 3.45
+          }
+        },
+        "C11": {
+          "challenge": {
+            "balanced": 0.65069491,
+            "false_accept_rate": 0.01638796,
+            "false_accepts": 0.4,
+            "false_reject_rate": 0.68222222,
+            "false_rejects": 4.6
+          },
+          "direct": {
+            "balanced": 0.78633593,
+            "false_accept_rate": 0.05177258,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.37555556,
+            "false_rejects": 2.8
+          },
+          "expected": {
+            "balanced": 0.81518209,
+            "false_accept_rate": 0.03408027,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.33555556,
+            "false_rejects": 2.2
+          },
+          "none": {
+            "balanced": 0.65069491,
+            "false_accept_rate": 0.01638796,
+            "false_accepts": 0.4,
+            "false_reject_rate": 0.68222222,
+            "false_rejects": 4.6
+          },
+          "oracle": {
+            "balanced": 0.93866847,
+            "false_accept_rate": 0.01821862,
+            "false_accepts": 0.4,
+            "false_reject_rate": 0.10444444,
+            "false_rejects": 1.0
+          },
+          "split": {
+            "balanced": 0.82479376,
+            "false_accept_rate": 0.03041249,
+            "false_accepts": 0.73333333,
+            "false_reject_rate": 0.32,
+            "false_rejects": 2.46666667
+          },
+          "uniform": {
+            "balanced": 0.77268849,
+            "false_accept_rate": 0.03128968,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.42333333,
+            "false_rejects": 3.0
+          }
+        },
+        "C12": {
+          "challenge": {
+            "balanced": 0.63079664,
+            "false_accept_rate": 0.05507339,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.68333333,
+            "false_rejects": 4.16666667
+          },
+          "direct": {
+            "balanced": 0.69069997,
+            "false_accept_rate": 0.07230377,
+            "false_accepts": 1.83333333,
+            "false_reject_rate": 0.5462963,
+            "false_rejects": 3.33333333
+          },
+          "expected": {
+            "balanced": 0.79821937,
+            "false_accept_rate": 0.05356125,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.35,
+            "false_rejects": 2.66666667
+          },
+          "none": {
+            "balanced": 0.5664708,
+            "false_accept_rate": 0.0133547,
+            "false_accepts": 0.33333333,
+            "false_reject_rate": 0.8537037,
+            "false_rejects": 5.16666667
+          },
+          "oracle": {
+            "balanced": 0.87970085,
+            "false_accept_rate": 0.03133903,
+            "false_accepts": 0.83333333,
+            "false_reject_rate": 0.20925926,
+            "false_rejects": 1.66666667
+          },
+          "split": {
+            "balanced": 0.75566536,
+            "false_accept_rate": 0.04700261,
+            "false_accepts": 1.16666667,
+            "false_reject_rate": 0.44166667,
+            "false_rejects": 3.0
+          },
+          "uniform": {
+            "balanced": 0.67102709,
+            "false_accept_rate": 0.04390261,
+            "false_accepts": 1.08333333,
+            "false_reject_rate": 0.61404321,
+            "false_rejects": 3.79166667
+          }
+        },
+        "C13": {
+          "challenge": {
+            "balanced": 0.77142857,
+            "false_accept_rate": 0.05714286,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.4,
+            "false_rejects": 3.7
+          },
+          "direct": {
+            "balanced": 0.78475275,
+            "false_accept_rate": 0.02857143,
+            "false_accepts": 0.6,
+            "false_reject_rate": 0.40192308,
+            "false_rejects": 3.6
+          },
+          "expected": {
+            "balanced": 0.78475275,
+            "false_accept_rate": 0.02857143,
+            "false_accepts": 0.6,
+            "false_reject_rate": 0.40192308,
+            "false_rejects": 3.6
+          },
+          "none": {
+            "balanced": 0.75393773,
+            "false_accept_rate": 0.01904762,
+            "false_accepts": 0.4,
+            "false_reject_rate": 0.47307692,
+            "false_rejects": 4.4
+          },
+          "oracle": {
+            "balanced": 0.88772894,
+            "false_accept_rate": 0.04761905,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.17692308,
+            "false_rejects": 1.8
+          },
+          "split": {
+            "balanced": 0.82619048,
+            "false_accept_rate": 0.04761905,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.3,
+            "false_rejects": 2.9
+          },
+          "uniform": {
+            "balanced": 0.79575511,
+            "false_accept_rate": 0.04310516,
+            "false_accepts": 0.9,
+            "false_reject_rate": 0.36538462,
+            "false_rejects": 3.41666667
+          }
+        },
+        "C14": {
+          "challenge": {
+            "balanced": 0.78536325,
+            "false_accept_rate": 0.05205128,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.37722222,
+            "false_rejects": 3.0
+          },
+          "direct": {
+            "balanced": 0.81258547,
+            "false_accept_rate": 0.04205128,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.33277778,
+            "false_rejects": 2.6
+          },
+          "expected": {
+            "balanced": 0.79996032,
+            "false_accept_rate": 0.03785714,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.36222222,
+            "false_rejects": 3.0
+          },
+          "none": {
+            "balanced": 0.6867094,
+            "false_accept_rate": 0.02602564,
+            "false_accepts": 0.6,
+            "false_reject_rate": 0.60055556,
+            "false_rejects": 4.4
+          },
+          "oracle": {
+            "balanced": 0.88416667,
+            "false_accept_rate": 0.00833333,
+            "false_accepts": 0.2,
+            "false_reject_rate": 0.22333333,
+            "false_rejects": 1.8
+          },
+          "split": {
+            "balanced": 0.76499237,
+            "false_accept_rate": 0.03404304,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.43597222,
+            "false_rejects": 3.25
+          },
+          "uniform": {
+            "balanced": 0.75137922,
+            "false_accept_rate": 0.0342323,
+            "false_accepts": 0.78333333,
+            "false_reject_rate": 0.46300926,
+            "false_rejects": 3.46666667
+          }
+        },
+        "C15": {
+          "challenge": {
+            "balanced": 0.72860399,
+            "false_accept_rate": 0.03112536,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.51166667,
+            "false_rejects": 3.2
+          },
+          "direct": {
+            "balanced": 0.72860399,
+            "false_accept_rate": 0.03112536,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.51166667,
+            "false_rejects": 3.2
+          },
+          "expected": {
+            "balanced": 0.80296296,
+            "false_accept_rate": 0.01574074,
+            "false_accepts": 0.4,
+            "false_reject_rate": 0.37833333,
+            "false_rejects": 2.8
+          },
+          "none": {
+            "balanced": 0.63883903,
+            "false_accept_rate": 0.02343305,
+            "false_accepts": 0.6,
+            "false_reject_rate": 0.69888889,
+            "false_rejects": 4.0
+          },
+          "oracle": {
+            "balanced": 0.91796296,
+            "false_accept_rate": 0.00740741,
+            "false_accepts": 0.2,
+            "false_reject_rate": 0.15666667,
+            "false_rejects": 1.2
+          },
+          "split": {
+            "balanced": 0.78010735,
+            "false_accept_rate": 0.03061864,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.40916667,
+            "false_rejects": 2.85
+          },
+          "uniform": {
+            "balanced": 0.7196131,
+            "false_accept_rate": 0.02933862,
+            "false_accepts": 0.73333333,
+            "false_reject_rate": 0.53143519,
+            "false_rejects": 3.21666667
+          }
+        },
+        "C16": {
+          "challenge": {
+            "balanced": 0.75058374,
+            "false_accept_rate": 0.05438808,
+            "false_accepts": 1.25,
+            "false_reject_rate": 0.44444444,
+            "false_rejects": 3.5
+          },
+          "direct": {
+            "balanced": 0.83032911,
+            "false_accept_rate": 0.05114734,
+            "false_accepts": 1.25,
+            "false_reject_rate": 0.28819444,
+            "false_rejects": 2.25
+          },
+          "expected": {
+            "balanced": 0.83032911,
+            "false_accept_rate": 0.05114734,
+            "false_accepts": 1.25,
+            "false_reject_rate": 0.28819444,
+            "false_rejects": 2.25
+          },
+          "none": {
+            "balanced": 0.65856481,
+            "false_accept_rate": 0.00925926,
+            "false_accepts": 0.25,
+            "false_reject_rate": 0.67361111,
+            "false_rejects": 4.5
+          },
+          "oracle": {
+            "balanced": 0.88519022,
+            "false_accept_rate": 0.01086957,
+            "false_accepts": 0.25,
+            "false_reject_rate": 0.21875,
+            "false_rejects": 1.75
+          },
+          "split": {
+            "balanced": 0.690625,
+            "false_accept_rate": 0.025,
+            "false_accepts": 0.5,
+            "false_reject_rate": 0.59375,
+            "false_rejects": 3.75
+          },
+          "uniform": {
+            "balanced": 0.77495183,
+            "false_accept_rate": 0.03516578,
+            "false_accepts": 0.8125,
+            "false_reject_rate": 0.41493056,
+            "false_rejects": 3.0625
+          }
+        }
+      },
+      "instances": 84,
+      "means": {
+        "challenge": {
+          "balanced": 0.69613216,
+          "false_accept_rate": 0.0475517,
+          "false_accepts": 1.09583333,
+          "false_reject_rate": 0.56018398,
+          "false_rejects": 3.85
+        },
+        "direct": {
+          "balanced": 0.748304,
+          "false_accept_rate": 0.05203482,
+          "false_accepts": 1.20520833,
+          "false_reject_rate": 0.45135719,
+          "false_rejects": 3.228125
+        },
+        "expected": {
+          "balanced": 0.7997901,
+          "false_accept_rate": 0.03912843,
+          "false_accepts": 0.921875,
+          "false_reject_rate": 0.36129137,
+          "false_rejects": 2.64479167
+        },
+        "none": {
+          "balanced": 0.64274076,
+          "false_accept_rate": 0.0220151,
+          "false_accepts": 0.5125,
+          "false_reject_rate": 0.69250337,
+          "false_rejects": 4.64166667
+        },
+        "oracle": {
+          "balanced": 0.89476714,
+          "false_accept_rate": 0.01832241,
+          "false_accepts": 0.43854167,
+          "false_reject_rate": 0.1921433,
+          "false_rejects": 1.58020833
+        },
+        "split": {
+          "balanced": 0.7650297,
+          "false_accept_rate": 0.04037038,
+          "false_accepts": 0.9190625,
+          "false_reject_rate": 0.42957023,
+          "false_rejects": 3.06010417
+        },
+        "uniform": {
+          "balanced": 0.73130599,
+          "false_accept_rate": 0.03925126,
+          "false_accepts": 0.90486111,
+          "false_reject_rate": 0.49813677,
+          "false_rejects": 3.44800347
+        }
+      },
+      "raw_errors": {
+        "challenge": [
+          17.53333333,
+          61.6
+        ],
+        "direct": [
+          19.28333333,
+          51.65
+        ],
+        "expected": [
+          14.75,
+          42.31666667
+        ],
+        "none": [
+          8.2,
+          74.26666667
+        ],
+        "oracle": [
+          7.01666667,
+          25.28333333
+        ],
+        "split": [
+          14.705,
+          48.96166667
+        ],
+        "uniform": [
+          14.47777778,
+          55.16805556
+        ]
+      },
+      "totals": {
+        "absent": 0,
+        "invalid": 1888,
+        "unanimous": 273,
+        "valid": 548,
+        "wrong": 0
+      }
+    },
+    "removed": {
+      "by_card": {
+        "C01": {
+          "challenge": {
+            "balanced": 0.62188409,
+            "false_accept_rate": 0.05107309,
+            "false_accepts": 1.22222222,
+            "false_reject_rate": 0.70515873,
+            "false_rejects": 4.88888889
+          },
+          "direct": {
+            "balanced": 0.57719715,
+            "false_accept_rate": 0.08489141,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.76071429,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.61367796,
+            "false_accept_rate": 0.08673137,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.6859127,
+            "false_rejects": 4.33333333
+          },
+          "none": {
+            "balanced": 0.6031235,
+            "false_accept_rate": 0.03303872,
+            "false_accepts": 0.83333333,
+            "false_reject_rate": 0.76071429,
+            "false_rejects": 5.0
+          },
+          "oracle": {
+            "balanced": 0.79329375,
+            "false_accept_rate": 0.06718235,
+            "false_accepts": 1.66666667,
+            "false_reject_rate": 0.34623016,
+            "false_rejects": 2.66666667
+          },
+          "split": {
+            "balanced": 0.62154326,
+            "false_accept_rate": 0.08376534,
+            "false_accepts": 1.91666667,
+            "false_reject_rate": 0.67314815,
+            "false_rejects": 4.22222222
+          },
+          "uniform": {
+            "balanced": 0.63120528,
+            "false_accept_rate": 0.07421311,
+            "false_accepts": 1.70833333,
+            "false_reject_rate": 0.66337632,
+            "false_rejects": 4.33333333
+          }
+        },
+        "C02": {
+          "challenge": {
+            "balanced": 0.53636161,
+            "false_accept_rate": 0.06727678,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.86,
+            "false_rejects": 5.7
+          },
+          "direct": {
+            "balanced": 0.55114291,
+            "false_accept_rate": 0.11271418,
+            "false_accepts": 2.4,
+            "false_reject_rate": 0.785,
+            "false_rejects": 5.6
+          },
+          "expected": {
+            "balanced": 0.59748906,
+            "false_accept_rate": 0.14668854,
+            "false_accepts": 3.2,
+            "false_reject_rate": 0.65833333,
+            "false_rejects": 5.0
+          },
+          "none": {
+            "balanced": 0.53834125,
+            "false_accept_rate": 0.0383175,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.885,
+            "false_rejects": 6.0
+          },
+          "oracle": {
+            "balanced": 0.74102962,
+            "false_accept_rate": 0.09294075,
+            "false_accepts": 2.2,
+            "false_reject_rate": 0.425,
+            "false_rejects": 3.4
+          },
+          "split": {
+            "balanced": 0.50249823,
+            "false_accept_rate": 0.13290036,
+            "false_accepts": 2.9152381,
+            "false_reject_rate": 0.86210317,
+            "false_rejects": 6.01071429
+          },
+          "uniform": {
+            "balanced": 0.54581755,
+            "false_accept_rate": 0.11294823,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.79541667,
+            "false_rejects": 5.63333333
+          }
+        },
+        "C03": {
+          "challenge": {
+            "balanced": 0.51704102,
+            "false_accept_rate": 0.03883462,
+            "false_accepts": 0.91666667,
+            "false_reject_rate": 0.92708333,
+            "false_rejects": 3.75
+          },
+          "direct": {
+            "balanced": 0.45697667,
+            "false_accept_rate": 0.08604667,
+            "false_accepts": 2.16666667,
+            "false_reject_rate": 1.0,
+            "false_rejects": 4.33333333
+          },
+          "expected": {
+            "balanced": 0.62097578,
+            "false_accept_rate": 0.06499288,
+            "false_accepts": 1.66666667,
+            "false_reject_rate": 0.69305556,
+            "false_rejects": 2.83333333
+          },
+          "none": {
+            "balanced": 0.49050332,
+            "false_accept_rate": 0.01899335,
+            "false_accepts": 0.5,
+            "false_reject_rate": 1.0,
+            "false_rejects": 4.33333333
+          },
+          "oracle": {
+            "balanced": 0.633101,
+            "false_accept_rate": 0.06157577,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.67222222,
+            "false_rejects": 2.66666667
+          },
+          "split": {
+            "balanced": 0.50608064,
+            "false_accept_rate": 0.07175848,
+            "false_accepts": 1.81157407,
+            "false_reject_rate": 0.91608025,
+            "false_rejects": 3.9337963
+          },
+          "uniform": {
+            "balanced": 0.50424256,
+            "false_accept_rate": 0.07635285,
+            "false_accepts": 1.91666667,
+            "false_reject_rate": 0.91516204,
+            "false_rejects": 3.91666667
+          }
+        },
+        "C04": {
+          "challenge": {
+            "balanced": 0.64349054,
+            "false_accept_rate": 0.09635226,
+            "false_accepts": 2.16666667,
+            "false_reject_rate": 0.61666667,
+            "false_rejects": 4.5
+          },
+          "direct": {
+            "balanced": 0.56733822,
+            "false_accept_rate": 0.13893468,
+            "false_accepts": 3.16666667,
+            "false_reject_rate": 0.72638889,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.81638177,
+            "false_accept_rate": 0.05982906,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.30740741,
+            "false_rejects": 2.33333333
+          },
+          "none": {
+            "balanced": 0.61964794,
+            "false_accept_rate": 0.07135226,
+            "false_accepts": 1.66666667,
+            "false_reject_rate": 0.68935185,
+            "false_rejects": 4.66666667
+          },
+          "oracle": {
+            "balanced": 0.85655271,
+            "false_accept_rate": 0.03365385,
+            "false_accepts": 0.83333333,
+            "false_reject_rate": 0.25324074,
+            "false_rejects": 2.0
+          },
+          "split": {
+            "balanced": 0.74967535,
+            "false_accept_rate": 0.09173726,
+            "false_accepts": 2.14583333,
+            "false_reject_rate": 0.40891204,
+            "false_rejects": 2.9375
+          },
+          "uniform": {
+            "balanced": 0.66446929,
+            "false_accept_rate": 0.08143951,
+            "false_accepts": 1.88888889,
+            "false_reject_rate": 0.58962191,
+            "false_rejects": 4.0
+          }
+        },
+        "C05": {
+          "challenge": {
+            "balanced": 0.72259489,
+            "false_accept_rate": 0.06453244,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.49027778,
+            "false_rejects": 3.66666667
+          },
+          "direct": {
+            "balanced": 0.70501553,
+            "false_accept_rate": 0.09969117,
+            "false_accepts": 2.33333333,
+            "false_reject_rate": 0.49027778,
+            "false_rejects": 3.66666667
+          },
+          "expected": {
+            "balanced": 0.65497468,
+            "false_accept_rate": 0.10949509,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.58055556,
+            "false_rejects": 4.5
+          },
+          "none": {
+            "balanced": 0.70592823,
+            "false_accept_rate": 0.06453244,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.52361111,
+            "false_rejects": 4.0
+          },
+          "oracle": {
+            "balanced": 0.82642857,
+            "false_accept_rate": 0.05130952,
+            "false_accepts": 1.16666667,
+            "false_reject_rate": 0.29583333,
+            "false_rejects": 2.33333333
+          },
+          "split": {
+            "balanced": 0.72807286,
+            "false_accept_rate": 0.06677095,
+            "false_accepts": 1.51388889,
+            "false_reject_rate": 0.47708333,
+            "false_rejects": 3.61111111
+          },
+          "uniform": {
+            "balanced": 0.72890897,
+            "false_accept_rate": 0.07354781,
+            "false_accepts": 1.69444444,
+            "false_reject_rate": 0.46863426,
+            "false_rejects": 3.59722222
+          }
+        },
+        "C06": {
+          "challenge": {
+            "balanced": 0.57284417,
+            "false_accept_rate": 0.13305098,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.72126068,
+            "false_rejects": 4.83333333
+          },
+          "direct": {
+            "balanced": 0.61435058,
+            "false_accept_rate": 0.11328602,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.65801282,
+            "false_rejects": 4.83333333
+          },
+          "expected": {
+            "balanced": 0.72228327,
+            "false_accept_rate": 0.10286935,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.4525641,
+            "false_rejects": 3.66666667
+          },
+          "none": {
+            "balanced": 0.54247304,
+            "false_accept_rate": 0.10828755,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.80676638,
+            "false_rejects": 5.5
+          },
+          "oracle": {
+            "balanced": 0.7815756,
+            "false_accept_rate": 0.0754884,
+            "false_accepts": 1.83333333,
+            "false_reject_rate": 0.3613604,
+            "false_rejects": 3.0
+          },
+          "split": {
+            "balanced": 0.68857762,
+            "false_accept_rate": 0.09220849,
+            "false_accepts": 2.15277778,
+            "false_reject_rate": 0.53063628,
+            "false_rejects": 3.93333333
+          },
+          "uniform": {
+            "balanced": 0.61248156,
+            "false_accept_rate": 0.09535384,
+            "false_accepts": 2.20833333,
+            "false_reject_rate": 0.67968305,
+            "false_rejects": 4.68055556
+          }
+        },
+        "C07": {
+          "challenge": {
+            "balanced": 0.58711538,
+            "false_accept_rate": 0.05576923,
+            "false_accepts": 1.4,
+            "false_reject_rate": 0.77,
+            "false_rejects": 4.6
+          },
+          "direct": {
+            "balanced": 0.67358974,
+            "false_accept_rate": 0.06282051,
+            "false_accepts": 1.6,
+            "false_reject_rate": 0.59,
+            "false_rejects": 3.6
+          },
+          "expected": {
+            "balanced": 0.67358974,
+            "false_accept_rate": 0.06282051,
+            "false_accepts": 1.6,
+            "false_reject_rate": 0.59,
+            "false_rejects": 3.6
+          },
+          "none": {
+            "balanced": 0.60282051,
+            "false_accept_rate": 0.02435897,
+            "false_accepts": 0.6,
+            "false_reject_rate": 0.77,
+            "false_rejects": 4.6
+          },
+          "oracle": {
+            "balanced": 0.7850641,
+            "false_accept_rate": 0.11987179,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.31,
+            "false_rejects": 2.6
+          },
+          "split": {
+            "balanced": 0.6169132,
+            "false_accept_rate": 0.10053868,
+            "false_accepts": 2.41428571,
+            "false_reject_rate": 0.66563492,
+            "false_rejects": 3.94761905
+          },
+          "uniform": {
+            "balanced": 0.62515837,
+            "false_accept_rate": 0.07523881,
+            "false_accepts": 1.83333333,
+            "false_reject_rate": 0.67444444,
+            "false_rejects": 4.08333333
+          }
+        },
+        "C08": {
+          "challenge": {
+            "balanced": 0.60076984,
+            "false_accept_rate": 0.1012381,
+            "false_accepts": 2.2,
+            "false_reject_rate": 0.69722222,
+            "false_rejects": 4.6
+          },
+          "direct": {
+            "balanced": 0.49499206,
+            "false_accept_rate": 0.1072381,
+            "false_accepts": 2.4,
+            "false_reject_rate": 0.90277778,
+            "false_rejects": 6.2
+          },
+          "expected": {
+            "balanced": 0.56834127,
+            "false_accept_rate": 0.1677619,
+            "false_accepts": 3.8,
+            "false_reject_rate": 0.69555556,
+            "false_rejects": 5.4
+          },
+          "none": {
+            "balanced": 0.51136508,
+            "false_accept_rate": 0.07171429,
+            "false_accepts": 1.6,
+            "false_reject_rate": 0.90555556,
+            "false_rejects": 6.2
+          },
+          "oracle": {
+            "balanced": 0.75954762,
+            "false_accept_rate": 0.10590476,
+            "false_accepts": 2.4,
+            "false_reject_rate": 0.375,
+            "false_rejects": 3.0
+          },
+          "split": {
+            "balanced": 0.57459524,
+            "false_accept_rate": 0.1262381,
+            "false_accepts": 2.76,
+            "false_reject_rate": 0.72457143,
+            "false_rejects": 5.20857143
+          },
+          "uniform": {
+            "balanced": 0.57351786,
+            "false_accept_rate": 0.12074206,
+            "false_accepts": 2.7,
+            "false_reject_rate": 0.73222222,
+            "false_rejects": 5.25
+          }
+        },
+        "C09": {
+          "challenge": {
+            "balanced": 0.71661637,
+            "false_accept_rate": 0.05893759,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.50782967,
+            "false_rejects": 4.25
+          },
+          "direct": {
+            "balanced": 0.7522644,
+            "false_accept_rate": 0.14258658,
+            "false_accepts": 3.25,
+            "false_reject_rate": 0.35288462,
+            "false_rejects": 3.25
+          },
+          "expected": {
+            "balanced": 0.71380286,
+            "false_accept_rate": 0.14258658,
+            "false_accepts": 3.25,
+            "false_reject_rate": 0.42980769,
+            "false_rejects": 4.25
+          },
+          "none": {
+            "balanced": 0.66959291,
+            "false_accept_rate": 0.10064935,
+            "false_accepts": 2.25,
+            "false_reject_rate": 0.56016484,
+            "false_rejects": 5.0
+          },
+          "oracle": {
+            "balanced": 0.78216159,
+            "false_accept_rate": 0.10957792,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.3260989,
+            "false_rejects": 3.0
+          },
+          "split": {
+            "balanced": 0.71031558,
+            "false_accept_rate": 0.14204545,
+            "false_accepts": 3.21428571,
+            "false_reject_rate": 0.43732339,
+            "false_rejects": 3.89285714
+          },
+          "uniform": {
+            "balanced": 0.71960817,
+            "false_accept_rate": 0.11565431,
+            "false_accepts": 2.58333333,
+            "false_reject_rate": 0.44512935,
+            "false_rejects": 3.91666667
+          }
+        },
+        "C10": {
+          "challenge": {
+            "balanced": 0.61443529,
+            "false_accept_rate": 0.08168498,
+            "false_accepts": 1.9,
+            "false_reject_rate": 0.68944444,
+            "false_rejects": 4.6
+          },
+          "direct": {
+            "balanced": 0.65675824,
+            "false_accept_rate": 0.07648352,
+            "false_accepts": 1.8,
+            "false_reject_rate": 0.61,
+            "false_rejects": 4.2
+          },
+          "expected": {
+            "balanced": 0.6109707,
+            "false_accept_rate": 0.10139194,
+            "false_accepts": 2.4,
+            "false_reject_rate": 0.67666667,
+            "false_rejects": 4.4
+          },
+          "none": {
+            "balanced": 0.64361722,
+            "false_accept_rate": 0.0510989,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.66166667,
+            "false_rejects": 4.4
+          },
+          "oracle": {
+            "balanced": 0.74079976,
+            "false_accept_rate": 0.06062271,
+            "false_accepts": 1.4,
+            "false_reject_rate": 0.45777778,
+            "false_rejects": 3.2
+          },
+          "split": {
+            "balanced": 0.67555632,
+            "false_accept_rate": 0.07263736,
+            "false_accepts": 1.7,
+            "false_reject_rate": 0.57625,
+            "false_rejects": 4.05
+          },
+          "uniform": {
+            "balanced": 0.64534824,
+            "false_accept_rate": 0.08157204,
+            "false_accepts": 1.9,
+            "false_reject_rate": 0.62773148,
+            "false_rejects": 4.28333333
+          }
+        },
+        "C11": {
+          "challenge": {
+            "balanced": 0.6045838,
+            "false_accept_rate": 0.08638796,
+            "false_accepts": 2.1,
+            "false_reject_rate": 0.70444444,
+            "false_rejects": 4.8
+          },
+          "direct": {
+            "balanced": 0.62932739,
+            "false_accept_rate": 0.09023411,
+            "false_accepts": 2.2,
+            "false_reject_rate": 0.65111111,
+            "false_rejects": 4.4
+          },
+          "expected": {
+            "balanced": 0.61492568,
+            "false_accept_rate": 0.08792642,
+            "false_accepts": 2.2,
+            "false_reject_rate": 0.68222222,
+            "false_rejects": 4.6
+          },
+          "none": {
+            "balanced": 0.59313081,
+            "false_accept_rate": 0.0648495,
+            "false_accepts": 1.6,
+            "false_reject_rate": 0.74888889,
+            "false_rejects": 4.8
+          },
+          "oracle": {
+            "balanced": 0.79620098,
+            "false_accept_rate": 0.08537581,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.32222222,
+            "false_rejects": 2.4
+          },
+          "split": {
+            "balanced": 0.69680193,
+            "false_accept_rate": 0.07217391,
+            "false_accepts": 1.78,
+            "false_reject_rate": 0.53422222,
+            "false_rejects": 3.66
+          },
+          "uniform": {
+            "balanced": 0.66515397,
+            "false_accept_rate": 0.07895133,
+            "false_accepts": 1.93333333,
+            "false_reject_rate": 0.59074074,
+            "false_rejects": 3.98333333
+          }
+        },
+        "C12": {
+          "challenge": {
+            "balanced": 0.55823977,
+            "false_accept_rate": 0.11068096,
+            "false_accepts": 2.61111111,
+            "false_reject_rate": 0.77283951,
+            "false_rejects": 4.63888889
+          },
+          "direct": {
+            "balanced": 0.53447433,
+            "false_accept_rate": 0.11068096,
+            "false_accepts": 2.66666667,
+            "false_reject_rate": 0.82037037,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.62672798,
+            "false_accept_rate": 0.10580329,
+            "false_accepts": 2.66666667,
+            "false_reject_rate": 0.64074074,
+            "false_rejects": 4.16666667
+          },
+          "none": {
+            "balanced": 0.52475211,
+            "false_accept_rate": 0.09679207,
+            "false_accepts": 2.33333333,
+            "false_reject_rate": 0.8537037,
+            "false_rejects": 5.16666667
+          },
+          "oracle": {
+            "balanced": 0.72226119,
+            "false_accept_rate": 0.05732947,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.49814815,
+            "false_rejects": 3.16666667
+          },
+          "split": {
+            "balanced": 0.58472705,
+            "false_accept_rate": 0.09369405,
+            "false_accepts": 2.29722222,
+            "false_reject_rate": 0.73685185,
+            "false_rejects": 4.57222222
+          },
+          "uniform": {
+            "balanced": 0.56102853,
+            "false_accept_rate": 0.09075158,
+            "false_accepts": 2.19444444,
+            "false_reject_rate": 0.78719136,
+            "false_rejects": 4.75
+          }
+        },
+        "C13": {
+          "challenge": {
+            "balanced": 0.71346154,
+            "false_accept_rate": 0.1,
+            "false_accepts": 2.1,
+            "false_reject_rate": 0.47307692,
+            "false_rejects": 4.4
+          },
+          "direct": {
+            "balanced": 0.71723901,
+            "false_accept_rate": 0.09821429,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.46730769,
+            "false_rejects": 4.2
+          },
+          "expected": {
+            "balanced": 0.7077152,
+            "false_accept_rate": 0.1172619,
+            "false_accepts": 2.4,
+            "false_reject_rate": 0.46730769,
+            "false_rejects": 4.2
+          },
+          "none": {
+            "balanced": 0.71762821,
+            "false_accept_rate": 0.06666667,
+            "false_accepts": 1.4,
+            "false_reject_rate": 0.49807692,
+            "false_rejects": 4.6
+          },
+          "oracle": {
+            "balanced": 0.77825092,
+            "false_accept_rate": 0.07619048,
+            "false_accepts": 1.6,
+            "false_reject_rate": 0.36730769,
+            "false_rejects": 3.4
+          },
+          "split": {
+            "balanced": 0.73443223,
+            "false_accept_rate": 0.1077381,
+            "false_accepts": 2.2,
+            "false_reject_rate": 0.42339744,
+            "false_rejects": 3.9
+          },
+          "uniform": {
+            "balanced": 0.71779609,
+            "false_accept_rate": 0.09117063,
+            "false_accepts": 1.88333333,
+            "false_reject_rate": 0.47323718,
+            "false_rejects": 4.35
+          }
+        },
+        "C14": {
+          "challenge": {
+            "balanced": 0.72925214,
+            "false_accept_rate": 0.04205128,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.49944444,
+            "false_rejects": 3.5
+          },
+          "direct": {
+            "balanced": 0.72762821,
+            "false_accept_rate": 0.05807692,
+            "false_accepts": 1.4,
+            "false_reject_rate": 0.48666667,
+            "false_rejects": 3.8
+          },
+          "expected": {
+            "balanced": 0.61239927,
+            "false_accept_rate": 0.13020147,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.645,
+            "false_rejects": 4.4
+          },
+          "none": {
+            "balanced": 0.64036325,
+            "false_accept_rate": 0.05205128,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.66722222,
+            "false_rejects": 4.6
+          },
+          "oracle": {
+            "balanced": 0.79262821,
+            "false_accept_rate": 0.05974359,
+            "false_accepts": 1.4,
+            "false_reject_rate": 0.355,
+            "false_rejects": 2.8
+          },
+          "split": {
+            "balanced": 0.61262744,
+            "false_accept_rate": 0.10752289,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.66722222,
+            "false_rejects": 4.6
+          },
+          "uniform": {
+            "balanced": 0.66638228,
+            "false_accept_rate": 0.07200397,
+            "false_accepts": 1.66666667,
+            "false_reject_rate": 0.59523148,
+            "false_rejects": 4.23333333
+          }
+        },
+        "C15": {
+          "challenge": {
+            "balanced": 0.69023403,
+            "false_accept_rate": 0.05786528,
+            "false_accepts": 1.4,
+            "false_reject_rate": 0.56166667,
+            "false_rejects": 3.6
+          },
+          "direct": {
+            "balanced": 0.63499288,
+            "false_accept_rate": 0.03112536,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.69888889,
+            "false_rejects": 4.0
+          },
+          "expected": {
+            "balanced": 0.6353195,
+            "false_accept_rate": 0.10380545,
+            "false_accepts": 2.6,
+            "false_reject_rate": 0.62555556,
+            "false_rejects": 3.8
+          },
+          "none": {
+            "balanced": 0.60165954,
+            "false_accept_rate": 0.03112536,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.76555556,
+            "false_rejects": 4.2
+          },
+          "oracle": {
+            "balanced": 0.77118946,
+            "false_accept_rate": 0.0748433,
+            "false_accepts": 1.8,
+            "false_reject_rate": 0.38277778,
+            "false_rejects": 2.6
+          },
+          "split": {
+            "balanced": 0.6318934,
+            "false_accept_rate": 0.09075024,
+            "false_accepts": 2.25,
+            "false_reject_rate": 0.64546296,
+            "false_rejects": 3.9
+          },
+          "uniform": {
+            "balanced": 0.61938653,
+            "false_accept_rate": 0.07136583,
+            "false_accepts": 1.76666667,
+            "false_reject_rate": 0.68986111,
+            "false_rejects": 3.96666667
+          }
+        },
+        "C16": {
+          "challenge": {
+            "balanced": 0.55949577,
+            "false_accept_rate": 0.05114734,
+            "false_accepts": 1.25,
+            "false_reject_rate": 0.82986111,
+            "false_rejects": 5.0
+          },
+          "direct": {
+            "balanced": 0.70163043,
+            "false_accept_rate": 0.08979469,
+            "false_accepts": 2.25,
+            "false_reject_rate": 0.50694444,
+            "false_rejects": 4.0
+          },
+          "expected": {
+            "balanced": 0.69564355,
+            "false_accept_rate": 0.17121291,
+            "false_accepts": 4.0,
+            "false_reject_rate": 0.4375,
+            "false_rejects": 3.5
+          },
+          "none": {
+            "balanced": 0.6203754,
+            "false_accept_rate": 0.05438808,
+            "false_accepts": 1.25,
+            "false_reject_rate": 0.70486111,
+            "false_rejects": 4.75
+          },
+          "oracle": {
+            "balanced": 0.75697104,
+            "false_accept_rate": 0.10758569,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.37847222,
+            "false_rejects": 3.0
+          },
+          "split": {
+            "balanced": 0.68945849,
+            "false_accept_rate": 0.12802747,
+            "false_accepts": 2.97916667,
+            "false_reject_rate": 0.49305556,
+            "false_rejects": 3.85416667
+          },
+          "uniform": {
+            "balanced": 0.64850448,
+            "false_accept_rate": 0.10692623,
+            "false_accepts": 2.52083333,
+            "false_reject_rate": 0.59606481,
+            "false_rejects": 4.10416667
+          }
+        }
+      },
+      "instances": 84,
+      "means": {
+        "challenge": {
+          "balanced": 0.62427627,
+          "false_accept_rate": 0.07480518,
+          "false_accepts": 1.725,
+          "false_reject_rate": 0.67664229,
+          "false_rejects": 4.45798611
+        },
+        "direct": {
+          "balanced": 0.62468236,
+          "false_accept_rate": 0.0939262,
+          "false_accepts": 2.18333333,
+          "false_reject_rate": 0.65670908,
+          "false_rejects": 4.44270833
+        },
+        "expected": {
+          "balanced": 0.65532614,
+          "false_accept_rate": 0.11008617,
+          "false_accepts": 2.58020833,
+          "false_reject_rate": 0.57926155,
+          "false_rejects": 4.06145833
+        },
+        "none": {
+          "balanced": 0.60158264,
+          "false_accept_rate": 0.05926352,
+          "false_accepts": 1.37708333,
+          "false_reject_rate": 0.73757119,
+          "false_rejects": 4.86354167
+        },
+        "oracle": {
+          "balanced": 0.76981601,
+          "false_accept_rate": 0.07744976,
+          "false_accepts": 1.82083333,
+          "false_reject_rate": 0.38291822,
+          "false_rejects": 2.82708333
+        },
+        "split": {
+          "balanced": 0.64523555,
+          "false_accept_rate": 0.0987817,
+          "false_accepts": 2.2844337,
+          "false_reject_rate": 0.6107472,
+          "false_rejects": 4.13963211
+        },
+        "uniform": {
+          "balanced": 0.63306311,
+          "false_accept_rate": 0.08863951,
+          "false_accepts": 2.05616319,
+          "false_reject_rate": 0.64523428,
+          "false_rejects": 4.31762153
+        }
+      },
+      "raw_errors": {
+        "challenge": [
+          27.6,
+          71.32777778
+        ],
+        "direct": [
+          34.93333333,
+          71.08333333
+        ],
+        "expected": [
+          41.28333333,
+          64.98333333
+        ],
+        "none": [
+          22.03333333,
+          77.81666667
+        ],
+        "oracle": [
+          29.13333333,
+          45.23333333
+        ],
+        "split": [
+          36.55093915,
+          66.23411376
+        ],
+        "uniform": [
+          32.89861111,
+          69.08194444
+        ]
+      },
+      "totals": {
+        "absent": 84,
+        "invalid": 1888,
+        "unanimous": 337,
+        "valid": 548,
+        "wrong": 64
+      }
+    }
+  },
+  "90": {
+    "equal_panel_means": {
+      "challenge": {
+        "balanced": 0.6606156,
+        "false_accept_rate": 0.06546852,
+        "false_accepts": 1.51232639,
+        "false_reject_rate": 0.61330029,
+        "false_rejects": 4.11961806
+      },
+      "direct": {
+        "balanced": 0.71314871,
+        "false_accept_rate": 0.0766297,
+        "false_accepts": 1.78177083,
+        "false_reject_rate": 0.49707289,
+        "false_rejects": 3.409375
+      },
+      "expected": {
+        "balanced": 0.74397734,
+        "false_accept_rate": 0.09286711,
+        "false_accepts": 2.16197917,
+        "false_reject_rate": 0.41917821,
+        "false_rejects": 2.89947917
+      },
+      "none": {
+        "balanced": 0.65162413,
+        "false_accept_rate": 0.05529678,
+        "false_accepts": 1.28645833,
+        "false_reject_rate": 0.64145496,
+        "false_rejects": 4.2890625
+      },
+      "oracle": {
+        "balanced": 0.86632163,
+        "false_accept_rate": 0.05227356,
+        "false_accepts": 1.2328125,
+        "false_reject_rate": 0.21508318,
+        "false_rejects": 1.596875
+      },
+      "split": {
+        "balanced": 0.72430549,
+        "false_accept_rate": 0.08589444,
+        "false_accepts": 1.96430101,
+        "false_reject_rate": 0.46549459,
+        "false_rejects": 3.20703952
+      },
+      "uniform": {
+        "balanced": 0.70270625,
+        "false_accept_rate": 0.07543134,
+        "false_accepts": 1.74175347,
+        "false_reject_rate": 0.51915617,
+        "false_rejects": 3.51753472
+      }
+    },
+    "owner": {
+      "by_card": {
+        "C01": {
+          "challenge": {
+            "balanced": 0.625,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.75,
+            "false_rejects": 6.0
+          },
+          "direct": {
+            "balanced": 0.625,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.75,
+            "false_rejects": 6.0
+          },
+          "expected": {
+            "balanced": 0.9375,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.125,
+            "false_rejects": 1.0
+          },
+          "none": {
+            "balanced": 0.625,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.75,
+            "false_rejects": 6.0
+          },
+          "oracle": {
+            "balanced": 0.9375,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.125,
+            "false_rejects": 1.0
+          },
+          "split": {
+            "balanced": 0.89583333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.20833333,
+            "false_rejects": 1.66666667
+          },
+          "uniform": {
+            "balanced": 0.77083333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.45833333,
+            "false_rejects": 3.66666667
+          }
+        },
+        "C02": {
+          "challenge": {
+            "balanced": 0.6474359,
+            "false_accept_rate": 0.03846154,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.66666667,
+            "false_rejects": 2.0
+          },
+          "direct": {
+            "balanced": 0.77564103,
+            "false_accept_rate": 0.11538462,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.0
+          },
+          "expected": {
+            "balanced": 0.6474359,
+            "false_accept_rate": 0.03846154,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.66666667,
+            "false_rejects": 2.0
+          },
+          "none": {
+            "balanced": 0.6474359,
+            "false_accept_rate": 0.03846154,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.66666667,
+            "false_rejects": 2.0
+          },
+          "oracle": {
+            "balanced": 0.81410256,
+            "false_accept_rate": 0.03846154,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.0
+          },
+          "split": {
+            "balanced": 0.59615385,
+            "false_accept_rate": 0.14102564,
+            "false_accepts": 3.66666667,
+            "false_reject_rate": 0.66666667,
+            "false_rejects": 2.0
+          },
+          "uniform": {
+            "balanced": 0.67574786,
+            "false_accept_rate": 0.09294872,
+            "false_accepts": 2.41666667,
+            "false_reject_rate": 0.55555556,
+            "false_rejects": 1.66666667
+          }
+        },
+        "C03": {
+          "challenge": {
+            "balanced": 0.5625,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.875,
+            "false_rejects": 7.0
+          },
+          "direct": {
+            "balanced": 0.66369048,
+            "false_accept_rate": 0.04761905,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.625,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.5,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 1.0,
+            "false_rejects": 8.0
+          },
+          "none": {
+            "balanced": 0.5,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 1.0,
+            "false_rejects": 8.0
+          },
+          "oracle": {
+            "balanced": 0.6875,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.625,
+            "false_rejects": 5.0
+          },
+          "split": {
+            "balanced": 0.61309524,
+            "false_accept_rate": 0.02380952,
+            "false_accepts": 0.5,
+            "false_reject_rate": 0.75,
+            "false_rejects": 6.0
+          },
+          "uniform": {
+            "balanced": 0.60342262,
+            "false_accept_rate": 0.01190476,
+            "false_accepts": 0.25,
+            "false_reject_rate": 0.78125,
+            "false_rejects": 6.25
+          }
+        },
+        "C04": {
+          "challenge": {
+            "balanced": 0.87916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.2,
+            "false_rejects": 1.0
+          },
+          "direct": {
+            "balanced": 0.8,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "expected": {
+            "balanced": 0.97916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "none": {
+            "balanced": 0.8,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "oracle": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.984375,
+            "false_accept_rate": 0.03125,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "uniform": {
+            "balanced": 0.89131944,
+            "false_accept_rate": 0.01736111,
+            "false_accepts": 0.41666667,
+            "false_reject_rate": 0.2,
+            "false_rejects": 1.0
+          }
+        },
+        "C05": {
+          "challenge": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 6.0
+          },
+          "direct": {
+            "balanced": 0.79166667,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.41666667,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.95833333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.08333333,
+            "false_rejects": 1.0
+          },
+          "none": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 6.0
+          },
+          "oracle": {
+            "balanced": 0.95833333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.08333333,
+            "false_rejects": 1.0
+          },
+          "split": {
+            "balanced": 0.875,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.25,
+            "false_rejects": 3.0
+          },
+          "uniform": {
+            "balanced": 0.79861111,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.40277778,
+            "false_rejects": 4.83333333
+          }
+        },
+        "C06": {
+          "challenge": {
+            "balanced": 0.75833333,
+            "false_accept_rate": 0.08333333,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "direct": {
+            "balanced": 0.7375,
+            "false_accept_rate": 0.125,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "expected": {
+            "balanced": 0.91666667,
+            "false_accept_rate": 0.16666667,
+            "false_accepts": 4.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "none": {
+            "balanced": 0.8,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "oracle": {
+            "balanced": 0.91666667,
+            "false_accept_rate": 0.16666667,
+            "false_accepts": 4.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.91666667,
+            "false_accept_rate": 0.16666667,
+            "false_accepts": 4.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "uniform": {
+            "balanced": 0.75659722,
+            "false_accept_rate": 0.08680556,
+            "false_accepts": 2.08333333,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          }
+        },
+        "C07": {
+          "challenge": {
+            "balanced": 0.59375,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.8125,
+            "false_rejects": 6.5
+          },
+          "direct": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 4.0
+          },
+          "expected": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 4.0
+          },
+          "none": {
+            "balanced": 0.5625,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.875,
+            "false_rejects": 7.0
+          },
+          "oracle": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 4.0
+          },
+          "split": {
+            "balanced": 0.6875,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.625,
+            "false_rejects": 5.0
+          },
+          "uniform": {
+            "balanced": 0.66269841,
+            "false_accept_rate": 0.00793651,
+            "false_accepts": 0.16666667,
+            "false_reject_rate": 0.66666667,
+            "false_rejects": 5.33333333
+          }
+        },
+        "C08": {
+          "challenge": {
+            "balanced": 0.5122549,
+            "false_accept_rate": 0.05882353,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.91666667,
+            "false_rejects": 11.0
+          },
+          "direct": {
+            "balanced": 0.6372549,
+            "false_accept_rate": 0.05882353,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.66666667,
+            "false_rejects": 8.0
+          },
+          "expected": {
+            "balanced": 0.70833333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.58333333,
+            "false_rejects": 7.0
+          },
+          "none": {
+            "balanced": 0.5122549,
+            "false_accept_rate": 0.05882353,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.91666667,
+            "false_rejects": 11.0
+          },
+          "oracle": {
+            "balanced": 0.73284314,
+            "false_accept_rate": 0.11764706,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.41666667,
+            "false_rejects": 5.0
+          },
+          "split": {
+            "balanced": 0.70833333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.58333333,
+            "false_rejects": 7.0
+          },
+          "uniform": {
+            "balanced": 0.62745098,
+            "false_accept_rate": 0.07843137,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.66666667,
+            "false_rejects": 8.0
+          }
+        },
+        "C09": {
+          "challenge": {
+            "balanced": 0.80769231,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.38461538,
+            "false_rejects": 5.0
+          },
+          "direct": {
+            "balanced": 0.80769231,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.38461538,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.80769231,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.38461538,
+            "false_rejects": 5.0
+          },
+          "none": {
+            "balanced": 0.76923077,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.46153846,
+            "false_rejects": 6.0
+          },
+          "oracle": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "uniform": {
+            "balanced": 0.80128205,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.3974359,
+            "false_rejects": 5.16666667
+          }
+        },
+        "C10": {
+          "challenge": {
+            "balanced": 0.8115942,
+            "false_accept_rate": 0.04347826,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 2.0
+          },
+          "direct": {
+            "balanced": 0.83333333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 2.0
+          },
+          "expected": {
+            "balanced": 0.8115942,
+            "false_accept_rate": 0.04347826,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 2.0
+          },
+          "none": {
+            "balanced": 0.8115942,
+            "false_accept_rate": 0.04347826,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 2.0
+          },
+          "oracle": {
+            "balanced": 0.83333333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 2.0
+          },
+          "split": {
+            "balanced": 0.76539855,
+            "false_accept_rate": 0.01086957,
+            "false_accepts": 0.25,
+            "false_reject_rate": 0.45833333,
+            "false_rejects": 2.75
+          },
+          "uniform": {
+            "balanced": 0.79619565,
+            "false_accept_rate": 0.0326087,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.375,
+            "false_rejects": 2.25
+          }
+        },
+        "C11": {
+          "challenge": {
+            "balanced": 0.83333333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.0
+          },
+          "direct": {
+            "balanced": 0.79487179,
+            "false_accept_rate": 0.07692308,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.0
+          },
+          "expected": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "none": {
+            "balanced": 0.83333333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.33333333,
+            "false_rejects": 1.0
+          },
+          "oracle": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "uniform": {
+            "balanced": 0.85897436,
+            "false_accept_rate": 0.03205128,
+            "false_accepts": 0.83333333,
+            "false_reject_rate": 0.25,
+            "false_rejects": 0.75
+          }
+        },
+        "C12": {
+          "challenge": {
+            "balanced": 0.71296296,
+            "false_accept_rate": 0.07407407,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 1.0
+          },
+          "direct": {
+            "balanced": 0.67592593,
+            "false_accept_rate": 0.14814815,
+            "false_accepts": 4.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 1.0
+          },
+          "expected": {
+            "balanced": 0.94444444,
+            "false_accept_rate": 0.11111111,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "none": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 1.0
+          },
+          "oracle": {
+            "balanced": 0.94444444,
+            "false_accept_rate": 0.11111111,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.8287037,
+            "false_accept_rate": 0.09259259,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.25,
+            "false_rejects": 0.5
+          },
+          "uniform": {
+            "balanced": 0.73688272,
+            "false_accept_rate": 0.06790123,
+            "false_accepts": 1.83333333,
+            "false_reject_rate": 0.45833333,
+            "false_rejects": 0.91666667
+          }
+        },
+        "C13": {
+          "challenge": {
+            "balanced": 0.75,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.5,
+            "false_rejects": 6.5
+          },
+          "direct": {
+            "balanced": 0.80769231,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.38461538,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.73798077,
+            "false_accept_rate": 0.0625,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.46153846,
+            "false_rejects": 6.0
+          },
+          "none": {
+            "balanced": 0.69230769,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.61538462,
+            "false_rejects": 8.0
+          },
+          "oracle": {
+            "balanced": 0.80769231,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.38461538,
+            "false_rejects": 5.0
+          },
+          "split": {
+            "balanced": 0.73798077,
+            "false_accept_rate": 0.0625,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.46153846,
+            "false_rejects": 6.0
+          },
+          "uniform": {
+            "balanced": 0.74859776,
+            "false_accept_rate": 0.015625,
+            "false_accepts": 0.25,
+            "false_reject_rate": 0.48717949,
+            "false_rejects": 6.33333333
+          }
+        },
+        "C14": {
+          "challenge": {
+            "balanced": 0.96153846,
+            "false_accept_rate": 0.07692308,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "direct": {
+            "balanced": 0.96153846,
+            "false_accept_rate": 0.07692308,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "expected": {
+            "balanced": 0.96153846,
+            "false_accept_rate": 0.07692308,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "none": {
+            "balanced": 0.96153846,
+            "false_accept_rate": 0.07692308,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "oracle": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.86057692,
+            "false_accept_rate": 0.02884615,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.25,
+            "false_rejects": 0.75
+          },
+          "uniform": {
+            "balanced": 0.92788462,
+            "false_accept_rate": 0.06089744,
+            "false_accepts": 1.58333333,
+            "false_reject_rate": 0.08333333,
+            "false_rejects": 0.25
+          }
+        },
+        "C15": {
+          "challenge": {
+            "balanced": 0.67916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.6,
+            "false_rejects": 3.0
+          },
+          "direct": {
+            "balanced": 0.67916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.6,
+            "false_rejects": 3.0
+          },
+          "expected": {
+            "balanced": 0.67916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.6,
+            "false_rejects": 3.0
+          },
+          "none": {
+            "balanced": 0.67916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.6,
+            "false_rejects": 3.0
+          },
+          "oracle": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.83958333,
+            "false_accept_rate": 0.02083333,
+            "false_accepts": 0.5,
+            "false_reject_rate": 0.3,
+            "false_rejects": 1.5
+          },
+          "uniform": {
+            "balanced": 0.73263889,
+            "false_accept_rate": 0.03472222,
+            "false_accepts": 0.83333333,
+            "false_reject_rate": 0.5,
+            "false_rejects": 2.5
+          }
+        },
+        "C16": {
+          "challenge": {
+            "balanced": 0.77916667,
+            "false_accept_rate": 0.04166667,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "direct": {
+            "balanced": 0.75833333,
+            "false_accept_rate": 0.08333333,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "expected": {
+            "balanced": 0.75833333,
+            "false_accept_rate": 0.08333333,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "none": {
+            "balanced": 0.8,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "oracle": {
+            "balanced": 0.8,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.4,
+            "false_rejects": 2.0
+          },
+          "split": {
+            "balanced": 0.7,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.6,
+            "false_rejects": 3.0
+          },
+          "uniform": {
+            "balanced": 0.73402778,
+            "false_accept_rate": 0.04861111,
+            "false_accepts": 1.16666667,
+            "false_reject_rate": 0.48333333,
+            "false_rejects": 2.41666667
+          }
+        }
+      },
+      "deltas": {
+        "challenge": {
+          "direct": {
+            "average": -0.02721324,
+            "high": 0.00418476,
+            "losses": 7,
+            "low": -0.06100351,
+            "low_positive": false,
+            "ties": 4,
+            "wins": 5
+          },
+          "none": {
+            "average": 0.01059584,
+            "high": 0.02766426,
+            "losses": 3,
+            "low": -0.00548099,
+            "low_positive": false,
+            "ties": 8,
+            "wins": 5
+          },
+          "split": {
+            "average": -0.08408158,
+            "high": -0.03039475,
+            "losses": 11,
+            "low": -0.13636436,
+            "low_positive": false,
+            "ties": 0,
+            "wins": 5
+          },
+          "uniform": {
+            "average": -0.02870434,
+            "high": -0.00634251,
+            "losses": 10,
+            "low": -0.05391631,
+            "low_positive": false,
+            "ties": 0,
+            "wins": 6
+          }
+        },
+        "expected": {
+          "direct": {
+            "average": 0.06242993,
+            "high": 0.12971967,
+            "losses": 4,
+            "low": -0.00293369,
+            "low_positive": false,
+            "ties": 5,
+            "wins": 7
+          },
+          "none": {
+            "average": 0.10023901,
+            "high": 0.15227226,
+            "losses": 1,
+            "low": 0.05059762,
+            "low_positive": true,
+            "ties": 5,
+            "wins": 10
+          },
+          "split": {
+            "average": 0.00556159,
+            "high": 0.04490437,
+            "losses": 4,
+            "low": -0.03959049,
+            "low_positive": false,
+            "ties": 4,
+            "wins": 8
+          },
+          "uniform": {
+            "average": 0.06093883,
+            "high": 0.10425939,
+            "losses": 4,
+            "low": 0.01842304,
+            "low_positive": true,
+            "ties": 0,
+            "wins": 12
+          }
+        }
+      },
+      "instances": 16,
+      "means": {
+        "challenge": {
+          "balanced": 0.72899346,
+          "false_accept_rate": 0.03125586,
+          "false_accepts": 0.75,
+          "false_reject_rate": 0.51075721,
+          "false_rejects": 3.875
+        },
+        "direct": {
+          "balanced": 0.7562067,
+          "false_accept_rate": 0.04836384,
+          "false_accepts": 1.1875,
+          "false_reject_rate": 0.43922276,
+          "false_rejects": 3.25
+        },
+        "expected": {
+          "balanced": 0.81863663,
+          "false_accept_rate": 0.04161296,
+          "false_accepts": 1.0,
+          "false_reject_rate": 0.32111378,
+          "false_rejects": 2.5625
+        },
+        "none": {
+          "balanced": 0.71839762,
+          "false_accept_rate": 0.01620957,
+          "false_accepts": 0.375,
+          "false_reject_rate": 0.54699519,
+          "false_rejects": 4.1875
+        },
+        "oracle": {
+          "balanced": 0.88640099,
+          "false_accept_rate": 0.0271179,
+          "false_accepts": 0.625,
+          "false_reject_rate": 0.20008013,
+          "false_rejects": 1.625
+        },
+        "split": {
+          "balanced": 0.81307504,
+          "false_accept_rate": 0.03614959,
+          "false_accepts": 0.86979167,
+          "false_reject_rate": 0.33770032,
+          "false_rejects": 2.44791667
+        },
+        "uniform": {
+          "balanced": 0.7576978,
+          "false_accept_rate": 0.03673781,
+          "false_accepts": 0.86979167,
+          "false_reject_rate": 0.44786659,
+          "false_rejects": 3.33333333
+        }
+      },
+      "raw_errors": {
+        "challenge": [
+          12.0,
+          62.0
+        ],
+        "direct": [
+          19.0,
+          52.0
+        ],
+        "expected": [
+          16.0,
+          41.0
+        ],
+        "none": [
+          6.0,
+          67.0
+        ],
+        "oracle": [
+          10.0,
+          26.0
+        ],
+        "split": [
+          13.91666667,
+          39.16666667
+        ],
+        "uniform": [
+          13.91666667,
+          53.33333333
+        ]
+      },
+      "totals": {
+        "absent": 7,
+        "invalid": 353,
+        "unanimous": 53,
+        "valid": 111,
+        "wrong": 0
+      }
+    },
+    "present": {
+      "by_card": {
+        "C01": {
+          "challenge": {
+            "balanced": 0.61347002,
+            "false_accept_rate": 0.01234568,
+            "false_accepts": 0.33333333,
+            "false_reject_rate": 0.76071429,
+            "false_rejects": 5.0
+          },
+          "direct": {
+            "balanced": 0.68291446,
+            "false_accept_rate": 0.01234568,
+            "false_accepts": 0.33333333,
+            "false_reject_rate": 0.6218254,
+            "false_rejects": 3.33333333
+          },
+          "expected": {
+            "balanced": 0.80497016,
+            "false_accept_rate": 0.05771842,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.33234127,
+            "false_rejects": 2.0
+          },
+          "none": {
+            "balanced": 0.61347002,
+            "false_accept_rate": 0.01234568,
+            "false_accepts": 0.33333333,
+            "false_reject_rate": 0.76071429,
+            "false_rejects": 5.0
+          },
+          "oracle": {
+            "balanced": 0.96215062,
+            "false_accept_rate": 0.00724638,
+            "false_accepts": 0.16666667,
+            "false_reject_rate": 0.06845238,
+            "false_rejects": 0.5
+          },
+          "split": {
+            "balanced": 0.75994089,
+            "false_accept_rate": 0.04764468,
+            "false_accepts": 1.11111111,
+            "false_reject_rate": 0.43247354,
+            "false_rejects": 2.61111111
+          },
+          "uniform": {
+            "balanced": 0.73364791,
+            "false_accept_rate": 0.03339863,
+            "false_accepts": 0.80555556,
+            "false_reject_rate": 0.49930556,
+            "false_rejects": 3.09722222
+          }
+        },
+        "C02": {
+          "challenge": {
+            "balanced": 0.60500792,
+            "false_accept_rate": 0.0383175,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.75166667,
+            "false_rejects": 5.6
+          },
+          "direct": {
+            "balanced": 0.72504202,
+            "false_accept_rate": 0.0732493,
+            "false_accepts": 1.4,
+            "false_reject_rate": 0.47666667,
+            "false_rejects": 4.0
+          },
+          "expected": {
+            "balanced": 0.70255694,
+            "false_accept_rate": 0.0265528,
+            "false_accepts": 0.6,
+            "false_reject_rate": 0.56833333,
+            "false_rejects": 3.4
+          },
+          "none": {
+            "balanced": 0.60500792,
+            "false_accept_rate": 0.0383175,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.75166667,
+            "false_rejects": 5.6
+          },
+          "oracle": {
+            "balanced": 0.9452381,
+            "false_accept_rate": 0.00952381,
+            "false_accepts": 0.2,
+            "false_reject_rate": 0.1,
+            "false_rejects": 0.8
+          },
+          "split": {
+            "balanced": 0.73153574,
+            "false_accept_rate": 0.06970629,
+            "false_accepts": 1.46666667,
+            "false_reject_rate": 0.46722222,
+            "false_rejects": 3.86666667
+          },
+          "uniform": {
+            "balanced": 0.69162809,
+            "false_accept_rate": 0.05243826,
+            "false_accepts": 1.11666667,
+            "false_reject_rate": 0.56430556,
+            "false_rejects": 4.26666667
+          }
+        },
+        "C03": {
+          "challenge": {
+            "balanced": 0.53425332,
+            "false_accept_rate": 0.01899335,
+            "false_accepts": 0.5,
+            "false_reject_rate": 0.9125,
+            "false_rejects": 3.83333333
+          },
+          "direct": {
+            "balanced": 0.69609704,
+            "false_accept_rate": 0.06752815,
+            "false_accepts": 1.66666667,
+            "false_reject_rate": 0.54027778,
+            "false_rejects": 2.66666667
+          },
+          "expected": {
+            "balanced": 0.58333333,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.83333333,
+            "false_rejects": 3.0
+          },
+          "none": {
+            "balanced": 0.5,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 1.0,
+            "false_rejects": 4.33333333
+          },
+          "oracle": {
+            "balanced": 0.82981956,
+            "false_accept_rate": 0.0125831,
+            "false_accepts": 0.33333333,
+            "false_reject_rate": 0.32777778,
+            "false_rejects": 1.16666667
+          },
+          "split": {
+            "balanced": 0.64832155,
+            "false_accept_rate": 0.02696802,
+            "false_accepts": 0.66666667,
+            "false_reject_rate": 0.67638889,
+            "false_rejects": 2.75
+          },
+          "uniform": {
+            "balanced": 0.61871912,
+            "false_accept_rate": 0.03212194,
+            "false_accepts": 0.80555556,
+            "false_reject_rate": 0.73043981,
+            "false_rejects": 3.04166667
+          }
+        },
+        "C04": {
+          "challenge": {
+            "balanced": 0.7502035,
+            "false_accept_rate": 0.07135226,
+            "false_accepts": 1.66666667,
+            "false_reject_rate": 0.42824074,
+            "false_rejects": 3.0
+          },
+          "direct": {
+            "balanced": 0.76011905,
+            "false_accept_rate": 0.0297619,
+            "false_accepts": 0.66666667,
+            "false_reject_rate": 0.45,
+            "false_rejects": 3.0
+          },
+          "expected": {
+            "balanced": 0.90705128,
+            "false_accept_rate": 0.02617521,
+            "false_accepts": 0.66666667,
+            "false_reject_rate": 0.15972222,
+            "false_rejects": 1.33333333
+          },
+          "none": {
+            "balanced": 0.70456349,
+            "false_accept_rate": 0.0297619,
+            "false_accepts": 0.66666667,
+            "false_reject_rate": 0.56111111,
+            "false_rejects": 4.0
+          },
+          "oracle": {
+            "balanced": 0.97916667,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.04166667,
+            "false_rejects": 0.33333333
+          },
+          "split": {
+            "balanced": 0.84184537,
+            "false_accept_rate": 0.03737408,
+            "false_accepts": 0.875,
+            "false_reject_rate": 0.27893519,
+            "false_rejects": 1.95833333
+          },
+          "uniform": {
+            "balanced": 0.78350164,
+            "false_accept_rate": 0.04013406,
+            "false_accepts": 0.93055556,
+            "false_reject_rate": 0.39286265,
+            "false_rejects": 2.72222222
+          }
+        },
+        "C05": {
+          "challenge": {
+            "balanced": 0.802456,
+            "false_accept_rate": 0.06453244,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.33055556,
+            "false_rejects": 2.66666667
+          },
+          "direct": {
+            "balanced": 0.85845238,
+            "false_accept_rate": 0.06365079,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.21944444,
+            "false_rejects": 1.83333333
+          },
+          "expected": {
+            "balanced": 0.86438492,
+            "false_accept_rate": 0.06845238,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.20277778,
+            "false_rejects": 1.16666667
+          },
+          "none": {
+            "balanced": 0.802456,
+            "false_accept_rate": 0.06453244,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.33055556,
+            "false_rejects": 2.66666667
+          },
+          "oracle": {
+            "balanced": 0.98263889,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.03472222,
+            "false_rejects": 0.33333333
+          },
+          "split": {
+            "balanced": 0.85618386,
+            "false_accept_rate": 0.04596561,
+            "false_accepts": 1.05555556,
+            "false_reject_rate": 0.24166667,
+            "false_rejects": 1.72222222
+          },
+          "uniform": {
+            "balanced": 0.83923266,
+            "false_accept_rate": 0.05070135,
+            "false_accepts": 1.18055556,
+            "false_reject_rate": 0.27083333,
+            "false_rejects": 2.13888889
+          }
+        },
+        "C06": {
+          "challenge": {
+            "balanced": 0.70251577,
+            "false_accept_rate": 0.08852259,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.50644587,
+            "false_rejects": 3.83333333
+          },
+          "direct": {
+            "balanced": 0.80782585,
+            "false_accept_rate": 0.0894765,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.29487179,
+            "false_rejects": 2.5
+          },
+          "expected": {
+            "balanced": 0.89332774,
+            "false_accept_rate": 0.06715507,
+            "false_accepts": 1.66666667,
+            "false_reject_rate": 0.14618946,
+            "false_rejects": 1.5
+          },
+          "none": {
+            "balanced": 0.61987179,
+            "false_accept_rate": 0.03899573,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.72126068,
+            "false_rejects": 4.83333333
+          },
+          "oracle": {
+            "balanced": 0.95192308,
+            "false_accept_rate": 0.04487179,
+            "false_accepts": 1.16666667,
+            "false_reject_rate": 0.05128205,
+            "false_rejects": 0.66666667
+          },
+          "split": {
+            "balanced": 0.89332774,
+            "false_accept_rate": 0.06715507,
+            "false_accepts": 1.66666667,
+            "false_reject_rate": 0.14618946,
+            "false_rejects": 1.5
+          },
+          "uniform": {
+            "balanced": 0.74548251,
+            "false_accept_rate": 0.05954543,
+            "false_accepts": 1.41666667,
+            "false_reject_rate": 0.44948955,
+            "false_rejects": 3.22222222
+          }
+        },
+        "C07": {
+          "challenge": {
+            "balanced": 0.62974359,
+            "false_accept_rate": 0.01217949,
+            "false_accepts": 0.3,
+            "false_reject_rate": 0.72833333,
+            "false_rejects": 4.4
+          },
+          "direct": {
+            "balanced": 0.84012821,
+            "false_accept_rate": 0.03974359,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.28,
+            "false_rejects": 2.2
+          },
+          "expected": {
+            "balanced": 0.84012821,
+            "false_accept_rate": 0.03974359,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.28,
+            "false_rejects": 2.2
+          },
+          "none": {
+            "balanced": 0.615,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.77,
+            "false_rejects": 4.6
+          },
+          "oracle": {
+            "balanced": 0.88948718,
+            "false_accept_rate": 0.02435897,
+            "false_accepts": 0.6,
+            "false_reject_rate": 0.19666667,
+            "false_rejects": 1.8
+          },
+          "split": {
+            "balanced": 0.76211161,
+            "false_accept_rate": 0.02244344,
+            "false_accepts": 0.52,
+            "false_reject_rate": 0.45333333,
+            "false_rejects": 3.12
+          },
+          "uniform": {
+            "balanced": 0.72309138,
+            "false_accept_rate": 0.02131724,
+            "false_accepts": 0.51666667,
+            "false_reject_rate": 0.5325,
+            "false_rejects": 3.45
+          }
+        },
+        "C08": {
+          "challenge": {
+            "balanced": 0.57888889,
+            "false_accept_rate": 0.03666667,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.80555556,
+            "false_rejects": 5.8
+          },
+          "direct": {
+            "balanced": 0.76855556,
+            "false_accept_rate": 0.06066667,
+            "false_accepts": 1.4,
+            "false_reject_rate": 0.40222222,
+            "false_rejects": 2.8
+          },
+          "expected": {
+            "balanced": 0.79436508,
+            "false_accept_rate": 0.03904762,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.37222222,
+            "false_rejects": 3.2
+          },
+          "none": {
+            "balanced": 0.57888889,
+            "false_accept_rate": 0.03666667,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.80555556,
+            "false_rejects": 5.8
+          },
+          "oracle": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.79436508,
+            "false_accept_rate": 0.03904762,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.37222222,
+            "false_rejects": 3.2
+          },
+          "uniform": {
+            "balanced": 0.73285251,
+            "false_accept_rate": 0.0564246,
+            "false_accepts": 1.23333333,
+            "false_reject_rate": 0.47787037,
+            "false_rejects": 3.58333333
+          }
+        },
+        "C09": {
+          "challenge": {
+            "balanced": 0.8140984,
+            "false_accept_rate": 0.10064935,
+            "false_accepts": 2.25,
+            "false_reject_rate": 0.27115385,
+            "false_rejects": 2.5
+          },
+          "direct": {
+            "balanced": 0.90040793,
+            "false_accept_rate": 0.0530303,
+            "false_accepts": 1.25,
+            "false_reject_rate": 0.14615385,
+            "false_rejects": 1.5
+          },
+          "expected": {
+            "balanced": 0.90040793,
+            "false_accept_rate": 0.0530303,
+            "false_accepts": 1.25,
+            "false_reject_rate": 0.14615385,
+            "false_rejects": 1.5
+          },
+          "none": {
+            "balanced": 0.79111722,
+            "false_accept_rate": 0.07738095,
+            "false_accepts": 1.75,
+            "false_reject_rate": 0.34038462,
+            "false_rejects": 3.0
+          },
+          "oracle": {
+            "balanced": 1.0,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.84776786,
+            "false_accept_rate": 0.12946429,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.175,
+            "false_rejects": 1.25
+          },
+          "uniform": {
+            "balanced": 0.84149453,
+            "false_accept_rate": 0.06765197,
+            "false_accepts": 1.52083333,
+            "false_reject_rate": 0.24935897,
+            "false_rejects": 2.35416667
+          }
+        },
+        "C10": {
+          "challenge": {
+            "balanced": 0.79000611,
+            "false_accept_rate": 0.0510989,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.36888889,
+            "false_rejects": 2.8
+          },
+          "direct": {
+            "balanced": 0.80222527,
+            "false_accept_rate": 0.03388278,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.36166667,
+            "false_rejects": 2.6
+          },
+          "expected": {
+            "balanced": 0.86202991,
+            "false_accept_rate": 0.03205128,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.24388889,
+            "false_rejects": 1.8
+          },
+          "none": {
+            "balanced": 0.79000611,
+            "false_accept_rate": 0.0510989,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.36888889,
+            "false_rejects": 2.8
+          },
+          "oracle": {
+            "balanced": 0.94666667,
+            "false_accept_rate": 0.0,
+            "false_accepts": 0.0,
+            "false_reject_rate": 0.10666667,
+            "false_rejects": 0.8
+          },
+          "split": {
+            "balanced": 0.79315553,
+            "false_accept_rate": 0.02924451,
+            "false_accepts": 0.65,
+            "false_reject_rate": 0.38444444,
+            "false_rejects": 2.9
+          },
+          "uniform": {
+            "balanced": 0.8064329,
+            "false_accept_rate": 0.0422268,
+            "false_accepts": 0.98333333,
+            "false_reject_rate": 0.34490741,
+            "false_rejects": 2.6
+          }
+        },
+        "C11": {
+          "challenge": {
+            "balanced": 0.65069491,
+            "false_accept_rate": 0.01638796,
+            "false_accepts": 0.4,
+            "false_reject_rate": 0.68222222,
+            "false_rejects": 4.6
+          },
+          "direct": {
+            "balanced": 0.84078038,
+            "false_accept_rate": 0.03177258,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.28666667,
+            "false_rejects": 2.0
+          },
+          "expected": {
+            "balanced": 0.85361204,
+            "false_accept_rate": 0.05277592,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.24,
+            "false_rejects": 1.4
+          },
+          "none": {
+            "balanced": 0.65069491,
+            "false_accept_rate": 0.01638796,
+            "false_accepts": 0.4,
+            "false_reject_rate": 0.68222222,
+            "false_rejects": 4.6
+          },
+          "oracle": {
+            "balanced": 0.97615385,
+            "false_accept_rate": 0.00769231,
+            "false_accepts": 0.2,
+            "false_reject_rate": 0.04,
+            "false_rejects": 0.4
+          },
+          "split": {
+            "balanced": 0.86165985,
+            "false_accept_rate": 0.03964326,
+            "false_accepts": 0.93333333,
+            "false_reject_rate": 0.23703704,
+            "false_rejects": 1.93333333
+          },
+          "uniform": {
+            "balanced": 0.80043066,
+            "false_accept_rate": 0.03321276,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.36592593,
+            "false_rejects": 2.61666667
+          }
+        },
+        "C12": {
+          "challenge": {
+            "balanced": 0.63079664,
+            "false_accept_rate": 0.05507339,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.68333333,
+            "false_rejects": 4.16666667
+          },
+          "direct": {
+            "balanced": 0.69069997,
+            "false_accept_rate": 0.07230377,
+            "false_accepts": 1.83333333,
+            "false_reject_rate": 0.5462963,
+            "false_rejects": 3.33333333
+          },
+          "expected": {
+            "balanced": 0.79196937,
+            "false_accept_rate": 0.03828348,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.37777778,
+            "false_rejects": 2.83333333
+          },
+          "none": {
+            "balanced": 0.5664708,
+            "false_accept_rate": 0.0133547,
+            "false_accepts": 0.33333333,
+            "false_reject_rate": 0.8537037,
+            "false_rejects": 5.16666667
+          },
+          "oracle": {
+            "balanced": 0.91809117,
+            "false_accept_rate": 0.02492877,
+            "false_accepts": 0.66666667,
+            "false_reject_rate": 0.13888889,
+            "false_rejects": 1.16666667
+          },
+          "split": {
+            "balanced": 0.76803181,
+            "false_accept_rate": 0.03615859,
+            "false_accepts": 0.91666667,
+            "false_reject_rate": 0.42777778,
+            "false_rejects": 3.0
+          },
+          "uniform": {
+            "balanced": 0.67756348,
+            "false_accept_rate": 0.04209527,
+            "false_accepts": 1.04166667,
+            "false_reject_rate": 0.60277778,
+            "false_rejects": 3.72222222
+          }
+        },
+        "C13": {
+          "challenge": {
+            "balanced": 0.77142857,
+            "false_accept_rate": 0.05714286,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.4,
+            "false_rejects": 3.7
+          },
+          "direct": {
+            "balanced": 0.83475275,
+            "false_accept_rate": 0.02857143,
+            "false_accepts": 0.6,
+            "false_reject_rate": 0.30192308,
+            "false_rejects": 2.8
+          },
+          "expected": {
+            "balanced": 0.88152473,
+            "false_accept_rate": 0.06964286,
+            "false_accepts": 1.4,
+            "false_reject_rate": 0.16730769,
+            "false_rejects": 1.8
+          },
+          "none": {
+            "balanced": 0.75393773,
+            "false_accept_rate": 0.01904762,
+            "false_accepts": 0.4,
+            "false_reject_rate": 0.47307692,
+            "false_rejects": 4.4
+          },
+          "oracle": {
+            "balanced": 0.90022894,
+            "false_accept_rate": 0.04761905,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.15192308,
+            "false_rejects": 1.6
+          },
+          "split": {
+            "balanced": 0.88152473,
+            "false_accept_rate": 0.06964286,
+            "false_accepts": 1.4,
+            "false_reject_rate": 0.16730769,
+            "false_rejects": 1.8
+          },
+          "uniform": {
+            "balanced": 0.81226915,
+            "false_accept_rate": 0.04677579,
+            "false_accepts": 0.96666667,
+            "false_reject_rate": 0.3286859,
+            "false_rejects": 3.11666667
+          }
+        },
+        "C14": {
+          "challenge": {
+            "balanced": 0.78536325,
+            "false_accept_rate": 0.05205128,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.37722222,
+            "false_rejects": 3.0
+          },
+          "direct": {
+            "balanced": 0.86202991,
+            "false_accept_rate": 0.03205128,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.24388889,
+            "false_rejects": 1.8
+          },
+          "expected": {
+            "balanced": 0.86202991,
+            "false_accept_rate": 0.03205128,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.24388889,
+            "false_rejects": 1.8
+          },
+          "none": {
+            "balanced": 0.78536325,
+            "false_accept_rate": 0.05205128,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.37722222,
+            "false_rejects": 3.0
+          },
+          "oracle": {
+            "balanced": 0.95361111,
+            "false_accept_rate": 0.00833333,
+            "false_accepts": 0.2,
+            "false_reject_rate": 0.08444444,
+            "false_rejects": 0.6
+          },
+          "split": {
+            "balanced": 0.7827007,
+            "false_accept_rate": 0.03404304,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.40055556,
+            "false_rejects": 2.95
+          },
+          "uniform": {
+            "balanced": 0.80037851,
+            "false_accept_rate": 0.0427152,
+            "false_accepts": 0.98333333,
+            "false_reject_rate": 0.35652778,
+            "false_rejects": 2.73333333
+          }
+        },
+        "C15": {
+          "challenge": {
+            "balanced": 0.72860399,
+            "false_accept_rate": 0.03112536,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.51166667,
+            "false_rejects": 3.2
+          },
+          "direct": {
+            "balanced": 0.72860399,
+            "false_accept_rate": 0.03112536,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.51166667,
+            "false_rejects": 3.2
+          },
+          "expected": {
+            "balanced": 0.80296296,
+            "false_accept_rate": 0.01574074,
+            "false_accepts": 0.4,
+            "false_reject_rate": 0.37833333,
+            "false_rejects": 2.8
+          },
+          "none": {
+            "balanced": 0.72860399,
+            "false_accept_rate": 0.03112536,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.51166667,
+            "false_rejects": 3.2
+          },
+          "oracle": {
+            "balanced": 0.9962963,
+            "false_accept_rate": 0.00740741,
+            "false_accepts": 0.2,
+            "false_reject_rate": 0.0,
+            "false_rejects": 0.0
+          },
+          "split": {
+            "balanced": 0.7956629,
+            "false_accept_rate": 0.03061864,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.37805556,
+            "false_rejects": 2.65
+          },
+          "uniform": {
+            "balanced": 0.77213752,
+            "false_accept_rate": 0.03095645,
+            "false_accepts": 0.78333333,
+            "false_reject_rate": 0.42476852,
+            "false_rejects": 2.66666667
+          }
+        },
+        "C16": {
+          "challenge": {
+            "balanced": 0.75058374,
+            "false_accept_rate": 0.05438808,
+            "false_accepts": 1.25,
+            "false_reject_rate": 0.44444444,
+            "false_rejects": 3.5
+          },
+          "direct": {
+            "balanced": 0.89213466,
+            "false_accept_rate": 0.03864734,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.17708333,
+            "false_rejects": 1.25
+          },
+          "expected": {
+            "balanced": 0.89213466,
+            "false_accept_rate": 0.03864734,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.17708333,
+            "false_rejects": 1.25
+          },
+          "none": {
+            "balanced": 0.72500503,
+            "false_accept_rate": 0.03262882,
+            "false_accepts": 0.75,
+            "false_reject_rate": 0.51736111,
+            "false_rejects": 4.0
+          },
+          "oracle": {
+            "balanced": 0.97373188,
+            "false_accept_rate": 0.01086957,
+            "false_accepts": 0.25,
+            "false_reject_rate": 0.04166667,
+            "false_rejects": 0.25
+          },
+          "split": {
+            "balanced": 0.77581522,
+            "false_accept_rate": 0.07336957,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.375,
+            "false_rejects": 2.75
+          },
+          "uniform": {
+            "balanced": 0.81344737,
+            "false_accept_rate": 0.04671637,
+            "false_accepts": 1.0625,
+            "false_reject_rate": 0.32638889,
+            "false_rejects": 2.54166667
+          }
+        }
+      },
+      "instances": 84,
+      "means": {
+        "challenge": {
+          "balanced": 0.69613216,
+          "false_accept_rate": 0.0475517,
+          "false_accepts": 1.09583333,
+          "false_reject_rate": 0.56018398,
+          "false_rejects": 3.85
+        },
+        "direct": {
+          "balanced": 0.79317309,
+          "false_accept_rate": 0.04736296,
+          "false_accepts": 1.115625,
+          "false_reject_rate": 0.36629086,
+          "false_rejects": 2.55104167
+        },
+        "expected": {
+          "balanced": 0.82729932,
+          "false_accept_rate": 0.04106677,
+          "false_accepts": 0.96354167,
+          "false_reject_rate": 0.30433459,
+          "false_rejects": 2.06145833
+        },
+        "none": {
+          "balanced": 0.67690357,
+          "false_accept_rate": 0.03210597,
+          "false_accepts": 0.74583333,
+          "false_reject_rate": 0.61408689,
+          "false_rejects": 4.1875
+        },
+        "oracle": {
+          "balanced": 0.95032525,
+          "false_accept_rate": 0.01283966,
+          "false_accepts": 0.31145833,
+          "false_reject_rate": 0.08650984,
+          "false_rejects": 0.65104167
+        },
+        "split": {
+          "balanced": 0.7996219,
+          "false_accept_rate": 0.0499056,
+          "false_accepts": 1.12885417,
+          "false_reject_rate": 0.3508506,
+          "false_rejects": 2.49760417
+        },
+        "uniform": {
+          "balanced": 0.76201937,
+          "false_accept_rate": 0.04365201,
+          "false_accepts": 1.00920139,
+          "false_reject_rate": 0.43230925,
+          "false_rejects": 2.99210069
+        }
+      },
+      "raw_errors": {
+        "challenge": [
+          17.53333333,
+          61.6
+        ],
+        "direct": [
+          17.85,
+          40.81666667
+        ],
+        "expected": [
+          15.41666667,
+          32.98333333
+        ],
+        "none": [
+          11.93333333,
+          67.0
+        ],
+        "oracle": [
+          4.98333333,
+          10.41666667
+        ],
+        "split": [
+          18.06166667,
+          39.96166667
+        ],
+        "uniform": [
+          16.14722222,
+          47.87361111
+        ]
+      },
+      "totals": {
+        "absent": 0,
+        "invalid": 1888,
+        "unanimous": 273,
+        "valid": 548,
+        "wrong": 0
+      }
+    },
+    "removed": {
+      "by_card": {
+        "C01": {
+          "challenge": {
+            "balanced": 0.60547096,
+            "false_accept_rate": 0.08389934,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.70515873,
+            "false_rejects": 4.88888889
+          },
+          "direct": {
+            "balanced": 0.57719715,
+            "false_accept_rate": 0.08489141,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.76071429,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.57459498,
+            "false_accept_rate": 0.09406402,
+            "false_accepts": 2.16666667,
+            "false_reject_rate": 0.75674603,
+            "false_rejects": 4.83333333
+          },
+          "none": {
+            "balanced": 0.58259515,
+            "false_accept_rate": 0.07409542,
+            "false_accepts": 1.83333333,
+            "false_reject_rate": 0.76071429,
+            "false_rejects": 5.0
+          },
+          "oracle": {
+            "balanced": 0.79329375,
+            "false_accept_rate": 0.06718235,
+            "false_accepts": 1.66666667,
+            "false_reject_rate": 0.34623016,
+            "false_rejects": 2.66666667
+          },
+          "split": {
+            "balanced": 0.62727372,
+            "false_accept_rate": 0.09313774,
+            "false_accepts": 2.13888889,
+            "false_reject_rate": 0.65231481,
+            "false_rejects": 4.05555556
+          },
+          "uniform": {
+            "balanced": 0.63831897,
+            "false_accept_rate": 0.08468812,
+            "false_accepts": 1.95833333,
+            "false_reject_rate": 0.63867394,
+            "false_rejects": 4.16666667
+          }
+        },
+        "C02": {
+          "challenge": {
+            "balanced": 0.53636161,
+            "false_accept_rate": 0.06727678,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.86,
+            "false_rejects": 5.7
+          },
+          "direct": {
+            "balanced": 0.54526056,
+            "false_accept_rate": 0.12447889,
+            "false_accepts": 2.6,
+            "false_reject_rate": 0.785,
+            "false_rejects": 5.6
+          },
+          "expected": {
+            "balanced": 0.59160671,
+            "false_accept_rate": 0.15845325,
+            "false_accepts": 3.4,
+            "false_reject_rate": 0.65833333,
+            "false_rejects": 5.0
+          },
+          "none": {
+            "balanced": 0.53834125,
+            "false_accept_rate": 0.0383175,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.885,
+            "false_rejects": 6.0
+          },
+          "oracle": {
+            "balanced": 0.74102962,
+            "false_accept_rate": 0.09294075,
+            "false_accepts": 2.2,
+            "false_reject_rate": 0.425,
+            "false_rejects": 3.4
+          },
+          "split": {
+            "balanced": 0.49331792,
+            "false_accept_rate": 0.15126098,
+            "false_accepts": 3.30119048,
+            "false_reject_rate": 0.86210317,
+            "false_rejects": 6.01071429
+          },
+          "uniform": {
+            "balanced": 0.53835214,
+            "false_accept_rate": 0.13732351,
+            "false_accepts": 3.03333333,
+            "false_reject_rate": 0.78597222,
+            "false_rejects": 5.56666667
+          }
+        },
+        "C03": {
+          "challenge": {
+            "balanced": 0.51704102,
+            "false_accept_rate": 0.03883462,
+            "false_accepts": 0.91666667,
+            "false_reject_rate": 0.92708333,
+            "false_rejects": 3.75
+          },
+          "direct": {
+            "balanced": 0.44066273,
+            "false_accept_rate": 0.11867454,
+            "false_accepts": 3.0,
+            "false_reject_rate": 1.0,
+            "false_rejects": 4.33333333
+          },
+          "expected": {
+            "balanced": 0.4862595,
+            "false_accept_rate": 0.08998101,
+            "false_accepts": 2.33333333,
+            "false_reject_rate": 0.9375,
+            "false_rejects": 3.83333333
+          },
+          "none": {
+            "balanced": 0.49050332,
+            "false_accept_rate": 0.01899335,
+            "false_accepts": 0.5,
+            "false_reject_rate": 1.0,
+            "false_rejects": 4.33333333
+          },
+          "oracle": {
+            "balanced": 0.633101,
+            "false_accept_rate": 0.06157577,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.67222222,
+            "false_rejects": 2.66666667
+          },
+          "split": {
+            "balanced": 0.50521011,
+            "false_accept_rate": 0.07349954,
+            "false_accepts": 1.85787037,
+            "false_reject_rate": 0.91608025,
+            "false_rejects": 3.9337963
+          },
+          "uniform": {
+            "balanced": 0.50018492,
+            "false_accept_rate": 0.08446813,
+            "false_accepts": 2.125,
+            "false_reject_rate": 0.91516204,
+            "false_rejects": 3.91666667
+          }
+        },
+        "C04": {
+          "challenge": {
+            "balanced": 0.63284493,
+            "false_accept_rate": 0.11764347,
+            "false_accepts": 2.66666667,
+            "false_reject_rate": 0.61666667,
+            "false_rejects": 4.5
+          },
+          "direct": {
+            "balanced": 0.56733822,
+            "false_accept_rate": 0.13893468,
+            "false_accepts": 3.16666667,
+            "false_reject_rate": 0.72638889,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.82853454,
+            "false_accept_rate": 0.07719017,
+            "false_accepts": 1.91666667,
+            "false_reject_rate": 0.26574074,
+            "false_rejects": 2.0
+          },
+          "none": {
+            "balanced": 0.67312271,
+            "false_accept_rate": 0.09264347,
+            "false_accepts": 2.16666667,
+            "false_reject_rate": 0.56111111,
+            "false_rejects": 4.0
+          },
+          "oracle": {
+            "balanced": 0.8928953,
+            "false_accept_rate": 0.05448718,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.15972222,
+            "false_rejects": 1.33333333
+          },
+          "split": {
+            "balanced": 0.7679484,
+            "false_accept_rate": 0.12220505,
+            "false_accepts": 2.85416667,
+            "false_reject_rate": 0.34189815,
+            "false_rejects": 2.5
+          },
+          "uniform": {
+            "balanced": 0.68840982,
+            "false_accept_rate": 0.0973316,
+            "false_accepts": 2.26388889,
+            "false_reject_rate": 0.52584877,
+            "false_rejects": 3.625
+          }
+        },
+        "C05": {
+          "challenge": {
+            "balanced": 0.75398378,
+            "false_accept_rate": 0.07814355,
+            "false_accepts": 1.83333333,
+            "false_reject_rate": 0.41388889,
+            "false_rejects": 3.16666667
+          },
+          "direct": {
+            "balanced": 0.70501553,
+            "false_accept_rate": 0.09969117,
+            "false_accepts": 2.33333333,
+            "false_reject_rate": 0.49027778,
+            "false_rejects": 3.66666667
+          },
+          "expected": {
+            "balanced": 0.7507695,
+            "false_accept_rate": 0.0873499,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.41111111,
+            "false_rejects": 3.16666667
+          },
+          "none": {
+            "balanced": 0.79202726,
+            "false_accept_rate": 0.08538992,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.33055556,
+            "false_rejects": 2.66666667
+          },
+          "oracle": {
+            "balanced": 0.86065476,
+            "false_accept_rate": 0.05924603,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.21944444,
+            "false_rejects": 1.66666667
+          },
+          "split": {
+            "balanced": 0.74376098,
+            "false_accept_rate": 0.08956138,
+            "false_accepts": 2.03055556,
+            "false_reject_rate": 0.42291667,
+            "false_rejects": 3.21666667
+          },
+          "uniform": {
+            "balanced": 0.75846247,
+            "false_accept_rate": 0.09221859,
+            "false_accepts": 2.125,
+            "false_reject_rate": 0.39085648,
+            "false_rejects": 3.04166667
+          }
+        },
+        "C06": {
+          "challenge": {
+            "balanced": 0.56296169,
+            "false_accept_rate": 0.15281593,
+            "false_accepts": 3.5,
+            "false_reject_rate": 0.72126068,
+            "false_rejects": 4.83333333
+          },
+          "direct": {
+            "balanced": 0.61435058,
+            "false_accept_rate": 0.11328602,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.65801282,
+            "false_rejects": 4.83333333
+          },
+          "expected": {
+            "balanced": 0.72424069,
+            "false_accept_rate": 0.1435058,
+            "false_accepts": 3.16666667,
+            "false_reject_rate": 0.40801282,
+            "false_rejects": 3.66666667
+          },
+          "none": {
+            "balanced": 0.56296169,
+            "false_accept_rate": 0.15281593,
+            "false_accepts": 3.5,
+            "false_reject_rate": 0.72126068,
+            "false_rejects": 4.83333333
+          },
+          "oracle": {
+            "balanced": 0.7867763,
+            "false_accept_rate": 0.13239469,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.29405271,
+            "false_rejects": 2.33333333
+          },
+          "split": {
+            "balanced": 0.7064769,
+            "false_accept_rate": 0.11918117,
+            "false_accepts": 2.73333333,
+            "false_reject_rate": 0.46786503,
+            "false_rejects": 3.48333333
+          },
+          "uniform": {
+            "balanced": 0.62617511,
+            "false_accept_rate": 0.12535931,
+            "false_accepts": 2.86111111,
+            "false_reject_rate": 0.62229048,
+            "false_rejects": 4.20833333
+          }
+        },
+        "C07": {
+          "challenge": {
+            "balanced": 0.58102564,
+            "false_accept_rate": 0.06794872,
+            "false_accepts": 1.7,
+            "false_reject_rate": 0.77,
+            "false_rejects": 4.6
+          },
+          "direct": {
+            "balanced": 0.70525641,
+            "false_accept_rate": 0.07948718,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.51,
+            "false_rejects": 3.2
+          },
+          "expected": {
+            "balanced": 0.75910256,
+            "false_accept_rate": 0.17179487,
+            "false_accepts": 4.4,
+            "false_reject_rate": 0.31,
+            "false_rejects": 2.6
+          },
+          "none": {
+            "balanced": 0.58294872,
+            "false_accept_rate": 0.06410256,
+            "false_accepts": 1.6,
+            "false_reject_rate": 0.77,
+            "false_rejects": 4.6
+          },
+          "oracle": {
+            "balanced": 0.75910256,
+            "false_accept_rate": 0.17179487,
+            "false_accepts": 4.4,
+            "false_reject_rate": 0.31,
+            "false_rejects": 2.6
+          },
+          "split": {
+            "balanced": 0.61572272,
+            "false_accept_rate": 0.10291963,
+            "false_accepts": 2.47142857,
+            "false_reject_rate": 0.66563492,
+            "false_rejects": 3.94761905
+          },
+          "uniform": {
+            "balanced": 0.62197461,
+            "false_accept_rate": 0.100773,
+            "false_accepts": 2.48333333,
+            "false_reject_rate": 0.65527778,
+            "false_rejects": 4.0
+          }
+        },
+        "C08": {
+          "challenge": {
+            "balanced": 0.60076984,
+            "false_accept_rate": 0.1012381,
+            "false_accepts": 2.2,
+            "false_reject_rate": 0.69722222,
+            "false_rejects": 4.6
+          },
+          "direct": {
+            "balanced": 0.49099206,
+            "false_accept_rate": 0.1152381,
+            "false_accepts": 2.6,
+            "false_reject_rate": 0.90277778,
+            "false_rejects": 6.2
+          },
+          "expected": {
+            "balanced": 0.5294127,
+            "false_accept_rate": 0.20561905,
+            "false_accepts": 4.6,
+            "false_reject_rate": 0.73555556,
+            "false_rejects": 5.6
+          },
+          "none": {
+            "balanced": 0.50260317,
+            "false_accept_rate": 0.0892381,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.90555556,
+            "false_rejects": 6.2
+          },
+          "oracle": {
+            "balanced": 0.75954762,
+            "false_accept_rate": 0.10590476,
+            "false_accepts": 2.4,
+            "false_reject_rate": 0.375,
+            "false_rejects": 3.0
+          },
+          "split": {
+            "balanced": 0.58013832,
+            "false_accept_rate": 0.16137415,
+            "false_accepts": 3.50952381,
+            "false_reject_rate": 0.67834921,
+            "false_rejects": 4.88857143
+          },
+          "uniform": {
+            "balanced": 0.57435913,
+            "false_accept_rate": 0.14017063,
+            "false_accepts": 3.11666667,
+            "false_reject_rate": 0.71111111,
+            "false_rejects": 5.1
+          }
+        },
+        "C09": {
+          "challenge": {
+            "balanced": 0.71661637,
+            "false_accept_rate": 0.05893759,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.50782967,
+            "false_rejects": 4.25
+          },
+          "direct": {
+            "balanced": 0.7522644,
+            "false_accept_rate": 0.14258658,
+            "false_accepts": 3.25,
+            "false_reject_rate": 0.35288462,
+            "false_rejects": 3.25
+          },
+          "expected": {
+            "balanced": 0.75598464,
+            "false_accept_rate": 0.1976461,
+            "false_accepts": 4.5,
+            "false_reject_rate": 0.29038462,
+            "false_rejects": 2.75
+          },
+          "none": {
+            "balanced": 0.75201049,
+            "false_accept_rate": 0.10064935,
+            "false_accepts": 2.25,
+            "false_reject_rate": 0.39532967,
+            "false_rejects": 3.5
+          },
+          "oracle": {
+            "balanced": 0.78216159,
+            "false_accept_rate": 0.10957792,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.3260989,
+            "false_rejects": 3.0
+          },
+          "split": {
+            "balanced": 0.74471801,
+            "false_accept_rate": 0.19663149,
+            "false_accepts": 4.46428571,
+            "false_reject_rate": 0.3139325,
+            "false_rejects": 2.96428571
+          },
+          "uniform": {
+            "balanced": 0.73956751,
+            "false_accept_rate": 0.13187117,
+            "false_accepts": 2.9375,
+            "false_reject_rate": 0.38899382,
+            "false_rejects": 3.41666667
+          }
+        },
+        "C10": {
+          "challenge": {
+            "balanced": 0.6580464,
+            "false_accept_rate": 0.08168498,
+            "false_accepts": 1.9,
+            "false_reject_rate": 0.60222222,
+            "false_rejects": 4.0
+          },
+          "direct": {
+            "balanced": 0.68445665,
+            "false_accept_rate": 0.11553114,
+            "false_accepts": 2.6,
+            "false_reject_rate": 0.51555556,
+            "false_rejects": 3.4
+          },
+          "expected": {
+            "balanced": 0.61168498,
+            "false_accept_rate": 0.13996337,
+            "false_accepts": 3.2,
+            "false_reject_rate": 0.63666667,
+            "false_rejects": 4.2
+          },
+          "none": {
+            "balanced": 0.72333944,
+            "false_accept_rate": 0.0510989,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.50222222,
+            "false_rejects": 3.2
+          },
+          "oracle": {
+            "balanced": 0.8054823,
+            "false_accept_rate": 0.07014652,
+            "false_accepts": 1.6,
+            "false_reject_rate": 0.31888889,
+            "false_rejects": 2.4
+          },
+          "split": {
+            "balanced": 0.65999084,
+            "false_accept_rate": 0.11001832,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.57,
+            "false_rejects": 4.0
+          },
+          "uniform": {
+            "balanced": 0.67167175,
+            "false_accept_rate": 0.09758242,
+            "false_accepts": 2.25,
+            "false_reject_rate": 0.55907407,
+            "false_rejects": 3.78333333
+          }
+        },
+        "C11": {
+          "challenge": {
+            "balanced": 0.60073764,
+            "false_accept_rate": 0.09408027,
+            "false_accepts": 2.3,
+            "false_reject_rate": 0.70444444,
+            "false_rejects": 4.8
+          },
+          "direct": {
+            "balanced": 0.62932739,
+            "false_accept_rate": 0.09023411,
+            "false_accepts": 2.2,
+            "false_reject_rate": 0.65111111,
+            "false_rejects": 4.4
+          },
+          "expected": {
+            "balanced": 0.72292828,
+            "false_accept_rate": 0.129699,
+            "false_accepts": 3.2,
+            "false_reject_rate": 0.42444444,
+            "false_rejects": 3.0
+          },
+          "none": {
+            "balanced": 0.57659234,
+            "false_accept_rate": 0.09792642,
+            "false_accepts": 2.4,
+            "false_reject_rate": 0.74888889,
+            "false_rejects": 4.8
+          },
+          "oracle": {
+            "balanced": 0.8377146,
+            "false_accept_rate": 0.11123746,
+            "false_accepts": 2.6,
+            "false_reject_rate": 0.21333333,
+            "false_rejects": 1.6
+          },
+          "split": {
+            "balanced": 0.70733496,
+            "false_accept_rate": 0.09021898,
+            "false_accepts": 2.2,
+            "false_reject_rate": 0.49511111,
+            "false_rejects": 3.42
+          },
+          "uniform": {
+            "balanced": 0.66593761,
+            "false_accept_rate": 0.09719885,
+            "false_accepts": 2.35,
+            "false_reject_rate": 0.57092593,
+            "false_rejects": 3.85
+          }
+        },
+        "C12": {
+          "challenge": {
+            "balanced": 0.55823977,
+            "false_accept_rate": 0.11068096,
+            "false_accepts": 2.61111111,
+            "false_reject_rate": 0.77283951,
+            "false_rejects": 4.63888889
+          },
+          "direct": {
+            "balanced": 0.51181351,
+            "false_accept_rate": 0.1560026,
+            "false_accepts": 3.66666667,
+            "false_reject_rate": 0.82037037,
+            "false_rejects": 5.0
+          },
+          "expected": {
+            "balanced": 0.57742243,
+            "false_accept_rate": 0.15441441,
+            "false_accepts": 3.83333333,
+            "false_reject_rate": 0.69074074,
+            "false_rejects": 4.5
+          },
+          "none": {
+            "balanced": 0.52475211,
+            "false_accept_rate": 0.09679207,
+            "false_accepts": 2.33333333,
+            "false_reject_rate": 0.8537037,
+            "false_rejects": 5.16666667
+          },
+          "oracle": {
+            "balanced": 0.72226119,
+            "false_accept_rate": 0.05732947,
+            "false_accepts": 1.33333333,
+            "false_reject_rate": 0.49814815,
+            "false_rejects": 3.16666667
+          },
+          "split": {
+            "balanced": 0.58316908,
+            "false_accept_rate": 0.09680999,
+            "false_accepts": 2.36388889,
+            "false_reject_rate": 0.73685185,
+            "false_rejects": 4.57222222
+          },
+          "uniform": {
+            "balanced": 0.55576526,
+            "false_accept_rate": 0.10127812,
+            "false_accepts": 2.43055556,
+            "false_reject_rate": 0.78719136,
+            "false_rejects": 4.75
+          }
+        },
+        "C13": {
+          "challenge": {
+            "balanced": 0.70393773,
+            "false_accept_rate": 0.11904762,
+            "false_accepts": 2.5,
+            "false_reject_rate": 0.47307692,
+            "false_rejects": 4.4
+          },
+          "direct": {
+            "balanced": 0.74819139,
+            "false_accept_rate": 0.13630952,
+            "false_accepts": 2.8,
+            "false_reject_rate": 0.36730769,
+            "false_rejects": 3.4
+          },
+          "expected": {
+            "balanced": 0.75116758,
+            "false_accept_rate": 0.15535714,
+            "false_accepts": 3.2,
+            "false_reject_rate": 0.34230769,
+            "false_rejects": 3.2
+          },
+          "none": {
+            "balanced": 0.70631868,
+            "false_accept_rate": 0.11428571,
+            "false_accepts": 2.4,
+            "false_reject_rate": 0.47307692,
+            "false_rejects": 4.4
+          },
+          "oracle": {
+            "balanced": 0.79223901,
+            "false_accept_rate": 0.09821429,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.31730769,
+            "false_rejects": 3.0
+          },
+          "split": {
+            "balanced": 0.74705052,
+            "false_accept_rate": 0.11775794,
+            "false_accepts": 2.4,
+            "false_reject_rate": 0.38814103,
+            "false_rejects": 3.56666667
+          },
+          "uniform": {
+            "balanced": 0.72479968,
+            "false_accept_rate": 0.12395833,
+            "false_accepts": 2.56666667,
+            "false_reject_rate": 0.42644231,
+            "false_rejects": 3.95
+          }
+        },
+        "C14": {
+          "challenge": {
+            "balanced": 0.72925214,
+            "false_accept_rate": 0.04205128,
+            "false_accepts": 1.0,
+            "false_reject_rate": 0.49944444,
+            "false_rejects": 3.5
+          },
+          "direct": {
+            "balanced": 0.72762821,
+            "false_accept_rate": 0.05807692,
+            "false_accepts": 1.4,
+            "false_reject_rate": 0.48666667,
+            "false_rejects": 3.8
+          },
+          "expected": {
+            "balanced": 0.60739927,
+            "false_accept_rate": 0.14020147,
+            "false_accepts": 3.2,
+            "false_reject_rate": 0.645,
+            "false_rejects": 4.4
+          },
+          "none": {
+            "balanced": 0.71869658,
+            "false_accept_rate": 0.05205128,
+            "false_accepts": 1.2,
+            "false_reject_rate": 0.51055556,
+            "false_rejects": 3.4
+          },
+          "oracle": {
+            "balanced": 0.79373932,
+            "false_accept_rate": 0.07974359,
+            "false_accepts": 1.8,
+            "false_reject_rate": 0.33277778,
+            "false_rejects": 2.6
+          },
+          "split": {
+            "balanced": 0.60087149,
+            "false_accept_rate": 0.1310348,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.66722222,
+            "false_rejects": 4.6
+          },
+          "uniform": {
+            "balanced": 0.69562831,
+            "false_accept_rate": 0.08309524,
+            "false_accepts": 1.9,
+            "false_reject_rate": 0.52564815,
+            "false_rejects": 3.71666667
+          }
+        },
+        "C15": {
+          "challenge": {
+            "balanced": 0.69023403,
+            "false_accept_rate": 0.05786528,
+            "false_accepts": 1.4,
+            "false_reject_rate": 0.56166667,
+            "false_rejects": 3.6
+          },
+          "direct": {
+            "balanced": 0.72860399,
+            "false_accept_rate": 0.03112536,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.51166667,
+            "false_rejects": 3.2
+          },
+          "expected": {
+            "balanced": 0.61898352,
+            "false_accept_rate": 0.13647741,
+            "false_accepts": 3.4,
+            "false_reject_rate": 0.62555556,
+            "false_rejects": 3.8
+          },
+          "none": {
+            "balanced": 0.69527066,
+            "false_accept_rate": 0.03112536,
+            "false_accepts": 0.8,
+            "false_reject_rate": 0.57833333,
+            "false_rejects": 3.4
+          },
+          "oracle": {
+            "balanced": 0.82396724,
+            "false_accept_rate": 0.07150997,
+            "false_accepts": 1.8,
+            "false_reject_rate": 0.28055556,
+            "false_rejects": 2.0
+          },
+          "split": {
+            "balanced": 0.61562729,
+            "false_accept_rate": 0.12328246,
+            "false_accepts": 3.03333333,
+            "false_reject_rate": 0.64546296,
+            "false_rejects": 3.9
+          },
+          "uniform": {
+            "balanced": 0.64310287,
+            "false_accept_rate": 0.08110908,
+            "false_accepts": 2.0,
+            "false_reject_rate": 0.63268519,
+            "false_rejects": 3.7
+          }
+        },
+        "C16": {
+          "challenge": {
+            "balanced": 0.55406099,
+            "false_accept_rate": 0.06201691,
+            "false_accepts": 1.5,
+            "false_reject_rate": 0.82986111,
+            "false_rejects": 5.0
+          },
+          "direct": {
+            "balanced": 0.70163043,
+            "false_accept_rate": 0.08979469,
+            "false_accepts": 2.25,
+            "false_reject_rate": 0.50694444,
+            "false_rejects": 4.0
+          },
+          "expected": {
+            "balanced": 0.68039381,
+            "false_accept_rate": 0.23296239,
+            "false_accepts": 5.25,
+            "false_reject_rate": 0.40625,
+            "false_rejects": 3.25
+          },
+          "none": {
+            "balanced": 0.59943136,
+            "false_accept_rate": 0.09627617,
+            "false_accepts": 2.25,
+            "false_reject_rate": 0.70486111,
+            "false_rejects": 4.75
+          },
+          "oracle": {
+            "balanced": 0.73312198,
+            "false_accept_rate": 0.12403382,
+            "false_accepts": 3.0,
+            "false_reject_rate": 0.40972222,
+            "false_rejects": 3.25
+          },
+          "split": {
+            "balanced": 0.68521394,
+            "false_accept_rate": 0.17123879,
+            "false_accepts": 3.9375,
+            "false_reject_rate": 0.45833333,
+            "false_rejects": 3.60416667
+          },
+          "uniform": {
+            "balanced": 0.65157981,
+            "false_accept_rate": 0.13694454,
+            "false_accepts": 3.1875,
+            "false_reject_rate": 0.55989583,
+            "false_rejects": 3.89583333
+          }
+        }
+      },
+      "instances": 84,
+      "means": {
+        "challenge": {
+          "balanced": 0.62509903,
+          "false_accept_rate": 0.08338534,
+          "false_accepts": 1.92881944,
+          "false_reject_rate": 0.66641659,
+          "false_rejects": 4.38923611
+        },
+        "direct": {
+          "balanced": 0.63312433,
+          "false_accept_rate": 0.10589643,
+          "false_accepts": 2.44791667,
+          "false_reject_rate": 0.62785492,
+          "false_rejects": 4.26770833
+        },
+        "expected": {
+          "balanced": 0.66065535,
+          "false_accept_rate": 0.14466746,
+          "false_accepts": 3.36041667,
+          "false_reject_rate": 0.53402183,
+          "false_rejects": 3.7375
+        },
+        "none": {
+          "balanced": 0.62634468,
+          "false_accept_rate": 0.0784876,
+          "false_accepts": 1.82708333,
+          "false_reject_rate": 0.66882304,
+          "false_rejects": 4.390625
+        },
+        "oracle": {
+          "balanced": 0.78231801,
+          "false_accept_rate": 0.09170747,
+          "false_accepts": 2.15416667,
+          "false_reject_rate": 0.34365652,
+          "false_rejects": 2.54270833
+        },
+        "split": {
+          "balanced": 0.64898907,
+          "false_accept_rate": 0.12188327,
+          "false_accepts": 2.79974785,
+          "false_reject_rate": 0.58013858,
+          "false_rejects": 3.91647487
+        },
+        "uniform": {
+          "balanced": 0.64339312,
+          "false_accept_rate": 0.10721066,
+          "false_accepts": 2.47430556,
+          "false_reject_rate": 0.60600309,
+          "false_rejects": 4.04296875
+        }
+      },
+      "raw_errors": {
+        "challenge": [
+          30.86111111,
+          70.22777778
+        ],
+        "direct": [
+          39.16666667,
+          68.28333333
+        ],
+        "expected": [
+          53.76666667,
+          59.8
+        ],
+        "none": [
+          29.23333333,
+          70.25
+        ],
+        "oracle": [
+          34.46666667,
+          40.68333333
+        ],
+        "split": [
+          44.79596561,
+          62.66359788
+        ],
+        "uniform": [
+          39.58888889,
+          64.6875
+        ]
+      },
+      "totals": {
+        "absent": 84,
+        "invalid": 1888,
+        "unanimous": 337,
+        "valid": 548,
+        "wrong": 64
+      }
+    }
+  },
+  "decision": {
+    "challenge": {
+      "advance": false,
+      "controls": [
+        "split"
+      ],
+      "criteria": {
+        "gain": false,
+        "lower": false,
+        "neither_error_increased": false,
+        "sensitivity": false
+      }
+    },
+    "expected": {
+      "advance": false,
+      "controls": [
+        "split"
+      ],
+      "criteria": {
+        "gain": true,
+        "lower": true,
+        "neither_error_increased": false,
+        "sensitivity": true
+      }
+    }
+  }
+}

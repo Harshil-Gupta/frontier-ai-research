@@ -1,0 +1,60 @@
+{
+  "dependencies": "standard library",
+  "id": "2026-12-27-r1",
+  "inputs": {
+    "arms": [
+      [
+        "clean_fp",
+        "clean"
+      ],
+      [
+        "clean",
+        "orig"
+      ],
+      [
+        "clean",
+        "orig_filter"
+      ],
+      [
+        "orig_filter",
+        "orig"
+      ]
+    ],
+    "command": "python -B frontier-ai-research/experiments/reward-transfer/run.py",
+    "control": "Orig, pass-rate filter, Clean without added tests, untrained base for reproduction",
+    "cost": "Local CPU. Zero service spend. No model calls, no training, no new human ratings.",
+    "draws": 10000,
+    "exclusions": "As published, 3 Verified and 4 Pro absent. No local exclusions.",
+    "files": {
+      "analysis.py": "fc8fe6dc3e8225a81b875edbf4a3f48ccd5873f683630911528fac174488b613",
+      "collect.py": "808af9795770f65d2409dba6eb5a3f810656057fe8f1f700e550f2581e704a94",
+      "protocol.md": "be7e41b69c9e13aed0e2877d40c92df99ca5fe82deaa858fe006dbe113c15e20",
+      "run.py": "05d5569de14200d6ed2cbcd55881561b50a1a1d3876b5f2f8849f7c5d00f60ca",
+      "setup.md": "b9f328d031b923f4fb8f7217b783b0514a49c8994bd1b7ede8e0815bcc71cd64",
+      "test_analysis.py": "3e79eacb3cb5018fca8f52da925935206ab6d7667e65156fcaed542326fcdbcf"
+    },
+    "ledger": "Pinned source ledger only. No new attempts. Missing indices used only for counts.",
+    "methods": "Only the public training conditions, checkpoint ties go later",
+    "metric": "Task-weighted percentage-point delta. Repo and matched-seed sensitivity.",
+    "model": "Qwen3.5-9B",
+    "null": "No positive held-out improvement. Decision screens in protocol.md.",
+    "numeric": "f5e7541c86633f26d064383148ff0dd72e6c8bd1be1af0e55a3d119aa6eb2b4a",
+    "objective": "Transfer beyond training repos, primary comparison clean_fp vs clean",
+    "random_seed": 271,
+    "raw": "0d90262dc5b00f7d72d65492baa7c93ae8383b6dc1a05f11796577bc6a96872f",
+    "splits": "100 checkpoint-selection tasks, 397 Verified and 638 Pro v2 scored",
+    "study": "R1 v1, exploratory reanalysis of published aggregate effects. No blind holdout.",
+    "training_seeds": [
+      1,
+      2,
+      3
+    ],
+    "uncertainty": "Paired repository cluster and joint seed draws. No IID episode inference.",
+    "upstream_rows": 76032,
+    "url": "https://raw.githubusercontent.com/Arist12/SWE-Gym-Verified/ecb39c8a31eb1d043cc3f1c7bfff7bb86aa89778/experiments/results/heldout_attempts.jsonl"
+  },
+  "machine": "AMD64",
+  "python": "3.13.5",
+  "started": "2026-12-27T15:58:24.318191+00:00",
+  "system": "Windows"
+}

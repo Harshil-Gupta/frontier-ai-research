@@ -1,0 +1,46 @@
+{
+  "budgets": [
+    10,
+    20,
+    40
+  ],
+  "command": "python -B frontier-ai-research/experiments/web-audit/run_tradeoff.py",
+  "control": "maximum of four A2 cheap methods for each direction separately",
+  "cost": "local CPU only, no paid services, no human time measured",
+  "dependencies": "standard library",
+  "elapsed_seconds": 0.4,
+  "exclusions": "test records only, separate sensitivity without GPT",
+  "id": "2026-12-27-web-a3",
+  "initial": "--record once",
+  "inputs": {
+    "files": {
+      "collect.py": "9ff093f791db014204b198d238fdf0c06affc4dfb6988f2b887d2490c7189d6d",
+      "review.py": "b4280801b5344d22b93406e5321b0461b694b5aad5de7304386de44ee508cd75",
+      "run.py": "2e30bd9c0c879ff20076a78effb425406c9ac8ccdc5dfed6dd1bcbbeeadb8781",
+      "run_tradeoff.py": "8602e619827818bcfebb4d01814648e1d69a3ab6dee636c44c4318aabc042eab",
+      "second.py": "770c6b8fe18cf8b4775db0c6cefbcc21e260f111600b7528cfc7b004e3a8725c",
+      "test_tradeoff.py": "d856c2e68adc88a63be72bf03fcfe8754c762c66e114a0227e70395848a7b794",
+      "tradeoff-protocol.md": "167a83665a7640bea23add7894a52678356f146bf4b9c40574d0c18189bcf552",
+      "tradeoff.py": "37f0bb4486243f14a4b5b65c66792023ef17075c52bf90c3b27fdb04930c9712"
+    },
+    "numeric": "53c39a25047e078d15b7f5a734c162800360eacc732ebfd06d606b2e4529477f",
+    "parent_counts": "609803cd281be586ca96a65e9f37d88906066553b30bd124f6d2f0442656f19d"
+  },
+  "machine": "AMD64",
+  "method": "exact fractions",
+  "metrics": [
+    "expected disputed passes",
+    "expected missed successes"
+  ],
+  "null": "No single fixed ordering strictly beats both cheap expected yields",
+  "os": "Windows",
+  "parent": "2026-12-27-web-a2",
+  "preparation": "A1 and A2 pinned numeric caches and A2 recorded run required",
+  "protocol": "tradeoff-protocol.md",
+  "python": "3.13.5",
+  "random": "none",
+  "scope": "post hoc, exposed data only, no holdouts or training",
+  "source": "b6d17e646009d6cb63d5dd7be78807b680693f61",
+  "started": "2026-12-26T20:32:57.435891+00:00",
+  "uncertainty": "exact finite archive expectations, no uncertainty claim for new samples"
+}

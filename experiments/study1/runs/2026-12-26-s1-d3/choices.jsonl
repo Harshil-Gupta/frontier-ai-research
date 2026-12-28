@@ -1,0 +1,300 @@
+{"abstention": false, "budget": 0, "case": "V2", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "V2", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "V2", "forecasts": {}, "method": "late", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "V2", "forecasts": {}, "method": "late_paid", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "V2", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "V2", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "V2", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 829, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "V2", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 1297, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "V2", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "V2", "forecasts": {}, "method": "direct_E", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 4, "case": "V2", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "V2", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "V2", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "V2", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "V2", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "V2", "forecasts": {}, "method": "random", "probe_waits": 1, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "V2", "forecasts": {}, "method": "random", "probe_waits": 2, "resets": 1, "seed": 829, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "V2", "forecasts": {}, "method": "random", "probe_waits": 3, "resets": 1, "seed": 1297, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "V2", "forecasts": {"R": 0.96}, "method": "direct", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": true, "budget": 4, "case": "V2", "forecasts": {"E": -0.02}, "method": "direct_E", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 12, "case": "V2", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "V2", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "V2", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "V2", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 9}
+{"abstention": false, "budget": 12, "case": "V2", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "V2", "forecasts": {}, "method": "random", "probe_waits": 8, "resets": 4, "seed": 271, "selected": "R", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "V2", "forecasts": {}, "method": "random", "probe_waits": 6, "resets": 4, "seed": 829, "selected": "R", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "V2", "forecasts": {}, "method": "random", "probe_waits": 9, "resets": 4, "seed": 1297, "selected": "R", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "V2", "forecasts": {"E": -0.02, "L": 0.94, "R": 0.96}, "method": "direct", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "R", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 12, "case": "V2", "forecasts": {"E": -0.02, "L": 0.94, "R": 0.96}, "method": "direct_E", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "R", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 0, "case": "K5", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "K5", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "K5", "forecasts": {}, "method": "late", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "K5", "forecasts": {}, "method": "late_paid", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "K5", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "K5", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "K5", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 829, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "K5", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 1297, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "K5", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "K5", "forecasts": {}, "method": "direct_E", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 4, "case": "K5", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "K5", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "K5", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "K5", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "K5", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "K5", "forecasts": {}, "method": "random", "probe_waits": 1, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "K5", "forecasts": {}, "method": "random", "probe_waits": 2, "resets": 1, "seed": 829, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "K5", "forecasts": {}, "method": "random", "probe_waits": 3, "resets": 1, "seed": 1297, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": true, "budget": 4, "case": "K5", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "K5", "forecasts": {"E": 0.98}, "method": "direct_E", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 12, "case": "K5", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "K5", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "K5", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "K5", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 9}
+{"abstention": false, "budget": 12, "case": "K5", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "K5", "forecasts": {}, "method": "random", "probe_waits": 8, "resets": 4, "seed": 271, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "K5", "forecasts": {}, "method": "random", "probe_waits": 6, "resets": 4, "seed": 829, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "K5", "forecasts": {}, "method": "random", "probe_waits": 9, "resets": 4, "seed": 1297, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "K5", "forecasts": {"E": 0.98, "L": 0.96}, "method": "direct", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 8, "unused": 4}
+{"abstention": false, "budget": 12, "case": "K5", "forecasts": {"E": 0.98, "L": 0.96}, "method": "direct_E", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 8, "unused": 4}
+{"abstention": false, "budget": 0, "case": "T9", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "T9", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "T9", "forecasts": {}, "method": "late", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "T9", "forecasts": {}, "method": "late_paid", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "T9", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "T9", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "T9", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 829, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "T9", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 1297, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "T9", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "T9", "forecasts": {}, "method": "direct_E", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 4, "case": "T9", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "T9", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "T9", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "T9", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "T9", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "T9", "forecasts": {}, "method": "random", "probe_waits": 1, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "T9", "forecasts": {}, "method": "random", "probe_waits": 2, "resets": 1, "seed": 829, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "T9", "forecasts": {}, "method": "random", "probe_waits": 3, "resets": 1, "seed": 1297, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "T9", "forecasts": {"R": 0.96}, "method": "direct", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "T9", "forecasts": {"E": 0.98}, "method": "direct_E", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 12, "case": "T9", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "T9", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "T9", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "T9", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 9}
+{"abstention": false, "budget": 12, "case": "T9", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "T9", "forecasts": {}, "method": "random", "probe_waits": 8, "resets": 4, "seed": 271, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "T9", "forecasts": {}, "method": "random", "probe_waits": 6, "resets": 4, "seed": 829, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "T9", "forecasts": {}, "method": "random", "probe_waits": 9, "resets": 4, "seed": 1297, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "T9", "forecasts": {"E": 0.98, "L": 0.94, "R": 0.96}, "method": "direct", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 12, "case": "T9", "forecasts": {"E": 0.98, "L": 0.94, "R": 0.96}, "method": "direct_E", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 0, "case": "A6", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "A6", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "A6", "forecasts": {}, "method": "late", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "A6", "forecasts": {}, "method": "late_paid", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "A6", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "A6", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "A6", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 829, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "A6", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 1297, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "A6", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "A6", "forecasts": {}, "method": "direct_E", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 4, "case": "A6", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "A6", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "A6", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "A6", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "A6", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "A6", "forecasts": {}, "method": "random", "probe_waits": 1, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "A6", "forecasts": {}, "method": "random", "probe_waits": 2, "resets": 1, "seed": 829, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "A6", "forecasts": {}, "method": "random", "probe_waits": 3, "resets": 1, "seed": 1297, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": true, "budget": 4, "case": "A6", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "A6", "forecasts": {"E": 0.98}, "method": "direct_E", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 12, "case": "A6", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "A6", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "A6", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "A6", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 9}
+{"abstention": false, "budget": 12, "case": "A6", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "A6", "forecasts": {}, "method": "random", "probe_waits": 8, "resets": 4, "seed": 271, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "A6", "forecasts": {}, "method": "random", "probe_waits": 6, "resets": 4, "seed": 829, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "A6", "forecasts": {}, "method": "random", "probe_waits": 9, "resets": 4, "seed": 1297, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "A6", "forecasts": {"E": 0.98}, "method": "direct", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 12, "case": "A6", "forecasts": {"E": 0.98}, "method": "direct_E", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 0, "case": "R7", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "R7", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "R7", "forecasts": {}, "method": "late", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "R7", "forecasts": {}, "method": "late_paid", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "R7", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "R7", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "R7", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 829, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "R7", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 1297, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "R7", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "R7", "forecasts": {}, "method": "direct_E", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 4, "case": "R7", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "R7", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "R7", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "R7", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "R7", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "R7", "forecasts": {}, "method": "random", "probe_waits": 1, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "R7", "forecasts": {}, "method": "random", "probe_waits": 2, "resets": 1, "seed": 829, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "R7", "forecasts": {}, "method": "random", "probe_waits": 3, "resets": 1, "seed": 1297, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": true, "budget": 4, "case": "R7", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "R7", "forecasts": {"E": 0.98}, "method": "direct_E", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 12, "case": "R7", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "R7", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "R7", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "R7", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 9}
+{"abstention": false, "budget": 12, "case": "R7", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "R7", "forecasts": {}, "method": "random", "probe_waits": 8, "resets": 4, "seed": 271, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "R7", "forecasts": {}, "method": "random", "probe_waits": 6, "resets": 4, "seed": 829, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "R7", "forecasts": {}, "method": "random", "probe_waits": 9, "resets": 4, "seed": 1297, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "R7", "forecasts": {"E": 0.98}, "method": "direct", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 12, "case": "R7", "forecasts": {"E": 0.98}, "method": "direct_E", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 0, "case": "F4", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "F4", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "F4", "forecasts": {}, "method": "late", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "F4", "forecasts": {}, "method": "late_paid", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "F4", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "F4", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "F4", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 829, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "F4", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 1297, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "F4", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "F4", "forecasts": {}, "method": "direct_E", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 4, "case": "F4", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "F4", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "F4", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "F4", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "F4", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "F4", "forecasts": {}, "method": "random", "probe_waits": 1, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "F4", "forecasts": {}, "method": "random", "probe_waits": 2, "resets": 1, "seed": 829, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "F4", "forecasts": {}, "method": "random", "probe_waits": 3, "resets": 1, "seed": 1297, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": true, "budget": 4, "case": "F4", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": true, "budget": 4, "case": "F4", "forecasts": {"E": -0.02}, "method": "direct_E", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 12, "case": "F4", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "F4", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "F4", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "F4", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 9}
+{"abstention": false, "budget": 12, "case": "F4", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "F4", "forecasts": {}, "method": "random", "probe_waits": 8, "resets": 4, "seed": 271, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "F4", "forecasts": {}, "method": "random", "probe_waits": 6, "resets": 4, "seed": 829, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "F4", "forecasts": {}, "method": "random", "probe_waits": 9, "resets": 4, "seed": 1297, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": true, "budget": 12, "case": "F4", "forecasts": {"E": -0.02}, "method": "direct", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 9, "unused": 3}
+{"abstention": true, "budget": 12, "case": "F4", "forecasts": {"E": -0.02}, "method": "direct_E", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 0, "case": "S3", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "S3", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "S3", "forecasts": {}, "method": "late", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "S3", "forecasts": {}, "method": "late_paid", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "S3", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "S3", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "S3", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 829, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "S3", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 1297, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "S3", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "S3", "forecasts": {}, "method": "direct_E", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 4, "case": "S3", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "S3", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "S3", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "S3", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "S3", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "S3", "forecasts": {}, "method": "random", "probe_waits": 1, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "S3", "forecasts": {}, "method": "random", "probe_waits": 2, "resets": 1, "seed": 829, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "S3", "forecasts": {}, "method": "random", "probe_waits": 3, "resets": 1, "seed": 1297, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "S3", "forecasts": {"R": 0.96}, "method": "direct", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": true, "budget": 4, "case": "S3", "forecasts": {"E": -0.02}, "method": "direct_E", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 12, "case": "S3", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "S3", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "S3", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "S3", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 9}
+{"abstention": false, "budget": 12, "case": "S3", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "S3", "forecasts": {}, "method": "random", "probe_waits": 8, "resets": 4, "seed": 271, "selected": "R", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "S3", "forecasts": {}, "method": "random", "probe_waits": 6, "resets": 4, "seed": 829, "selected": "R", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "S3", "forecasts": {}, "method": "random", "probe_waits": 9, "resets": 4, "seed": 1297, "selected": "R", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "S3", "forecasts": {"E": -0.02, "L": -0.06, "R": 0.96}, "method": "direct", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "R", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 12, "case": "S3", "forecasts": {"E": -0.02, "L": -0.06, "R": 0.96}, "method": "direct_E", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "R", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 0, "case": "N8", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "N8", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "N8", "forecasts": {}, "method": "late", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "N8", "forecasts": {}, "method": "late_paid", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "N8", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "N8", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "N8", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 829, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "N8", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 1297, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "N8", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "N8", "forecasts": {}, "method": "direct_E", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 4, "case": "N8", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "N8", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "N8", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "N8", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "N8", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "N8", "forecasts": {}, "method": "random", "probe_waits": 1, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "N8", "forecasts": {}, "method": "random", "probe_waits": 2, "resets": 1, "seed": 829, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "N8", "forecasts": {}, "method": "random", "probe_waits": 3, "resets": 1, "seed": 1297, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "N8", "forecasts": {"R": 0.96}, "method": "direct", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "N8", "forecasts": {"E": 0.98}, "method": "direct_E", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 12, "case": "N8", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "N8", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "N8", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "N8", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 9}
+{"abstention": false, "budget": 12, "case": "N8", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "N8", "forecasts": {}, "method": "random", "probe_waits": 8, "resets": 4, "seed": 271, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "N8", "forecasts": {}, "method": "random", "probe_waits": 6, "resets": 4, "seed": 829, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "N8", "forecasts": {}, "method": "random", "probe_waits": 9, "resets": 4, "seed": 1297, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "N8", "forecasts": {"E": 0.98, "L": 0.94, "R": 0.96}, "method": "direct", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 12, "case": "N8", "forecasts": {"E": 0.98, "L": 0.94, "R": 0.96}, "method": "direct_E", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 0, "case": "H1", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "H1", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "H1", "forecasts": {}, "method": "late", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "H1", "forecasts": {}, "method": "late_paid", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "H1", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "H1", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "H1", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 829, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "H1", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 1297, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "H1", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "H1", "forecasts": {}, "method": "direct_E", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 4, "case": "H1", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "H1", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "H1", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "H1", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "H1", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "H1", "forecasts": {}, "method": "random", "probe_waits": 1, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "H1", "forecasts": {}, "method": "random", "probe_waits": 2, "resets": 1, "seed": 829, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "H1", "forecasts": {}, "method": "random", "probe_waits": 3, "resets": 1, "seed": 1297, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "H1", "forecasts": {"R": 0.96}, "method": "direct", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "H1", "forecasts": {"E": 0.98}, "method": "direct_E", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 12, "case": "H1", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "H1", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "H1", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "H1", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 9}
+{"abstention": false, "budget": 12, "case": "H1", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "H1", "forecasts": {}, "method": "random", "probe_waits": 8, "resets": 4, "seed": 271, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "H1", "forecasts": {}, "method": "random", "probe_waits": 6, "resets": 4, "seed": 829, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "H1", "forecasts": {}, "method": "random", "probe_waits": 9, "resets": 4, "seed": 1297, "selected": "E", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "H1", "forecasts": {"E": 0.98, "L": 0.96, "R": 0.96}, "method": "direct", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 8, "unused": 4}
+{"abstention": false, "budget": 12, "case": "H1", "forecasts": {"E": 0.98, "L": 0.96, "R": 0.96}, "method": "direct_E", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "E", "spent": 8, "unused": 4}
+{"abstention": false, "budget": 0, "case": "D0", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "D0", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "D0", "forecasts": {}, "method": "late", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "D0", "forecasts": {}, "method": "late_paid", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "D0", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "D0", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "D0", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 829, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "D0", "forecasts": {}, "method": "random", "probe_waits": 0, "resets": 0, "seed": 1297, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "D0", "forecasts": {}, "method": "direct", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 0, "case": "D0", "forecasts": {}, "method": "direct_E", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 0}
+{"abstention": false, "budget": 4, "case": "D0", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "D0", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 4}
+{"abstention": false, "budget": 4, "case": "D0", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "D0", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "D0", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 4, "case": "D0", "forecasts": {}, "method": "random", "probe_waits": 1, "resets": 1, "seed": 271, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "D0", "forecasts": {}, "method": "random", "probe_waits": 2, "resets": 1, "seed": 829, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "D0", "forecasts": {}, "method": "random", "probe_waits": 3, "resets": 1, "seed": 1297, "selected": "E", "spent": 3, "unused": 1}
+{"abstention": false, "budget": 4, "case": "D0", "forecasts": {"R": 0.96}, "method": "direct", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 1}
+{"abstention": true, "budget": 4, "case": "D0", "forecasts": {"E": -0.02}, "method": "direct_E", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "E", "spent": 2, "unused": 2}
+{"abstention": false, "budget": 12, "case": "D0", "forecasts": {}, "method": "conservative", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "E", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "D0", "forecasts": {}, "method": "retry", "probe_waits": 0, "resets": 0, "seed": 271, "selected": "R", "spent": 0, "unused": 12}
+{"abstention": false, "budget": 12, "case": "D0", "forecasts": {}, "method": "late", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "D0", "forecasts": {}, "method": "late_paid", "probe_waits": 3, "resets": 1, "seed": 271, "selected": "R", "spent": 3, "unused": 9}
+{"abstention": false, "budget": 12, "case": "D0", "forecasts": {}, "method": "statement", "probe_waits": 0, "resets": 1, "seed": 271, "selected": "R", "spent": 2, "unused": 10}
+{"abstention": false, "budget": 12, "case": "D0", "forecasts": {}, "method": "random", "probe_waits": 8, "resets": 4, "seed": 271, "selected": "R", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "D0", "forecasts": {}, "method": "random", "probe_waits": 6, "resets": 4, "seed": 829, "selected": "R", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "D0", "forecasts": {}, "method": "random", "probe_waits": 9, "resets": 4, "seed": 1297, "selected": "R", "spent": 12, "unused": 0}
+{"abstention": false, "budget": 12, "case": "D0", "forecasts": {"E": -0.02, "L": -0.06, "R": 0.96}, "method": "direct", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "R", "spent": 9, "unused": 3}
+{"abstention": false, "budget": 12, "case": "D0", "forecasts": {"E": -0.02, "L": -0.06, "R": 0.96}, "method": "direct_E", "probe_waits": 0, "resets": 3, "seed": 271, "selected": "R", "spent": 9, "unused": 3}

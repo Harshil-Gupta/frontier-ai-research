@@ -1,0 +1,66 @@
+# Start here when resuming research
+
+**28 December 2026 IST · C2 screening complete.** No eligible panel in [20 studies](research/curriculum-evidence.md). The [release audit](research/c2-release-audit.md) and [verification record](STATUS.md) explain what was checked and what was exposed. Resume the [conditional queue](TODO.md) only on new evidence. No C2 experiment was run and no holdout was reserved.
+
+**Delivery.** The project now has a local Git repository on `main`. It had no remote when the research snapshot was prepared. Check `git remote` and the [queue](TODO.md) before transfer. On this Windows workspace Git reported an ownership mismatch. Use `git -c "safe.directory=$((Get-Location).Path.Replace('\','/'))" status` from this project if needed. No global setting was changed. The [offline dashboard](dashboard/index.html) opens locally. Rebuild from the project directory with `python -B dashboard/build.py` using markdown-it-py.
+
+**28 December · [C1](experiments/source-choice/results.md) is complete and exposed.** Lead owns shared trackers. Incidental exposure is documented. Check [status](STATUS.md) for reproduction and limitations, then [decisions](DECISIONS.md). The older priorities below apply to commercial work. Do not restart C1 or rerun live diagnostics.
+
+**Two sessions, 27 December.** The [division of work](COORDINATION.md) is complete. The other session owns the [commercial review](market/three-direction-screen.md). The lead has integrated technical results and shared trackers. Preserve both sessions' work. New parallel assignments should claim distinct files first.
+
+**27 December 2026 · Resume after R1, Q1, B1 and two transfer comparisons.** Read [the decision](reports/decision-memo.md), [next action](TODO.md), [first-party reports](market/customer-evidence.md) and [matched comparisons](experiments/specifications/next-comparisons.md). Preserve [the registered results](experiments/README.md). R1 and B1 use archived numeric outcomes. Q1 owners and proposal files are synthetic, shared on disk and now exposed. The menu follow-up and second transfer table are exploratory. No full study held-out cases were used. The [A4 result](experiments/web-audit/runs/2026-12-27-web-a4/results.md) and [D4 conditions](experiments/specifications/provisioning-screen.md) still apply.
+
+Work only in `frontier-ai-research`. The active question is which expensive acceptance decision changed after an ordinary review missed a reward requirement. Evidence of review labor alone is insufficient. Look for a recurring, independently decided case, a cheaper alternative and the person who bears the cost. [Discovery](discovery/field-guide.md) is unsent. Do not revisit known cases to tune a better score, spend, run external models, publish or contact anyone. Keep the booking simulator paused.
+
+## Optional inference tooling
+
+28 December 2026 - Global launcher and skill installed and matched to repository copies. [Groq passed three synthetic tasks](STATUS.md) in normal PowerShell. Restricted shell discovery timed out. Verify the saved batch offline using [the worker contract](inference/README.md). Do not rerun paid or unapproved work. The [research queue](TODO.md) is separate. [New selection evidence](research/curriculum-evidence.md) does not reopen training.
+
+## First five minutes
+
+1. Read [project instructions](AGENTS.md), [founder context](README.md), [status](STATUS.md), [decisions](DECISIONS.md) and [the live task queue](TODO.md). The queue owns the next action. If this summary ever lags, use the latest dated status and task entry.
+2. For experiments, read [experiment rules](experiments/AGENTS.md) and the [specification index](experiments/specifications/README.md). Find the active study and its prerequisites there. Check which files actually exist before assuming implementation has begun.
+3. For the rationale, consult the [founder decision](reports/decision-memo.md) and [independent review](reports/independent-review.md). The reviewer found a rule that matched the toy replay experiment without extra branches. Keep that baseline. The prior blind checker was a single synthetic exercise. Its cases are now public within the project and cannot serve as fresh holdouts.
+
+## Study 1 development through D3
+
+Start with the [equipment comparison](experiments/study1/runs/2026-12-26-s1-d3/results.md). The [design](experiments/study1/d3/design.md), implementation and run already exist. The simple settlement check met the development stop condition. From the YC root verify with `python -B frontier-ai-research/experiments/study1/d3/run.py`. All three development records are exposed. No holdouts consumed.
+
+Read the [D1 smoke and retry matrix](experiments/study1/runs/2026-12-26-s1-d1/results.md) and [D2 fixed check](experiments/study1/runs/2026-12-26-s1-d2/results.md). Both are disclosed exploratory work. Follow the [register](experiments/README.md) for verification commands. Do not re-record, tune on these cases or reuse the development planner as hidden.
+
+## Reproduce the first cycle
+
+From PowerShell in the YC workspace root, run the following commands individually. Use CPython 3.13.5 for the original environment. These scripts use only the standard library. They print to the terminal, require no model or service, and do not launch the proposed studies.
+
+```powershell
+python -B frontier-ai-research/experiments/controls.py
+python -B frontier-ai-research/experiments/transfer.py
+python -B frontier-ai-research/experiments/pilot/evaluate.py
+```
+
+Compare the outputs with [controls](experiments/results.md), [bandit](experiments/transfer-results.md) and [grader comparison](experiments/pilot/findings.md). Elapsed time varies. Preserve discrepancies and record the runtime before considering any change to an old result.
+
+## Which file do I change?
+
+| Need | Authoritative record |
+|---|---|
+| What happened, when and how it was checked | [STATUS](STATUS.md) |
+| First open action, expected outcome and blockers | [TODO](TODO.md) |
+| Why a direction changed | [DECISIONS](DECISIONS.md) |
+| Research horizon and gates | [Plan](RESEARCH_PLAN.md) |
+| What was run vs proposed | [Experiment register](experiments/README.md) |
+| Protocol, interface and acceptance tests | [Specifications](experiments/specifications/README.md) |
+| Literature and commercial evidence | [Source index](references/sources.md) |
+| Hypotheses and reasons to reopen them | [Register](hypotheses/register.md) |
+| Interview preparation, unsent | [Discovery guide](discovery/field-guide.md) |
+
+## Leaving notes
+
+Use the [project closeout checklist](AGENTS.md). A concise entry should let another agent answer these questions without chat history.
+
+- Which dated study, revision, file or decision changed?
+- What exact command, input or public source supports the result?
+- What failed, stayed unknown or remains blocked?
+- Which file should the next agent open first, what should they produce and when should they stop?
+
+Keep labels, latent parameters and reserved cases out of handoff notes. Report their version and exposure status only. No background job advances this programme.

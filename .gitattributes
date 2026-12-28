@@ -1,0 +1,3 @@
+# Preserve the recorded bytes of fixtures, protocols and runs on every checkout.
+experiments/** -text
+market/three-direction-screen.md -text

@@ -1,0 +1,28 @@
+{
+  "arms": "development choice, confidence, candidate order, learned rank, random and ceiling",
+  "choice": {
+    "hits": 322,
+    "joint_ties": 6,
+    "options": 92,
+    "policy": "types:add_answer_completeness_check,add_multihop_decomposition",
+    "steps": 670,
+    "trace_count": 477
+  },
+  "command": "python -B frontier-ai-research/experiments/repair-order/run.py",
+  "cpu": "AMD64",
+  "created": "2026-12-27T16:23:46.329384+00:00",
+  "dev": "617a829443967525f15a311fd72cd6510ac2425e80fd144e1bb3ee16979f98b2",
+  "dev_sha256": "286bb0a522ab104ca4b8e34e3c41e9203be8d73341aed8540931318a96aa859e",
+  "files": {
+    "analysis.py": "b1088fad31be6143d3a1e1bb01f07e6bf7c04b8d8f99fcac748f64aac9674f84",
+    "collect.py": "054c519719008c1fa674a8423db99814b7cf6d0e7ab7e770b0deef711ae86a2a",
+    "protocol.md": "4846dc8c498ccc60d7130a3d9c1d2866e2530b9153e39f338b8ef4d695d82e47",
+    "run.py": "25c0b8df4a2fe853dc16060df6e54f2893f7b02ac537246c9fa4f1584f7187ed",
+    "test_analysis.py": "c25a629ca0d991a5d17e2cac44342ab2a6adcfef38b1ad29f066fe8b6b4b48a8"
+  },
+  "limits": "disjoint HotpotQA-style score rows. No new attempts, price or latency observations.",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "revision": "4763e012fd18234383a0e04592e969f009e8adef",
+  "source": "https://huggingface.co/datasets/Eyerf/agentblackbox-rag-repair-outcomes/resolve/4763e012fd18234383a0e04592e969f009e8adef/evals/qwen3_8b_pairwise_lora_eval_v2_train10k_r32_e3_logodds/repair_scores/",
+  "uncertainty": "10,000 trace draws with replacement, seed 2712, ranks 250 and 9750"
+}

@@ -1,0 +1,121 @@
+{
+  "1": {
+    "cheap": {
+      "attempts": 476,
+      "conditional": 0.7939560439560439,
+      "hits": 289,
+      "mean": 1.0,
+      "rate": 0.6071428571428571
+    },
+    "confidence": {
+      "attempts": 476,
+      "conditional": 0.7774725274725275,
+      "hits": 283,
+      "mean": 1.0,
+      "rate": 0.5945378151260504
+    },
+    "generator": {
+      "attempts": 476,
+      "conditional": 0.7857142857142857,
+      "hits": 286,
+      "mean": 1.0,
+      "rate": 0.6008403361344538
+    },
+    "headroom_pp": 15.756302521008404,
+    "learned": {
+      "attempts": 476,
+      "conditional": 0.8489010989010989,
+      "hits": 309,
+      "mean": 1.0,
+      "rate": 0.6491596638655462
+    },
+    "omissions_pp": {
+      "add_answer_completeness_check": 2.2123893805309733,
+      "add_missing_context": 6.358381502890174,
+      "add_missing_context_with_answer_extraction": 4.166666666666667,
+      "add_reasoning_verification": 5.660377358490566
+    },
+    "paired": {
+      "exact_p": 0.01685819004428113,
+      "gain_pp": 4.201680672268908,
+      "high_pp": 7.563025210084033,
+      "losses": 22,
+      "low_pp": 0.8403361344537815,
+      "ties": 412,
+      "wins": 42
+    },
+    "random": {
+      "attempts": 476.0,
+      "hits": 275.0
+    },
+    "saved_per_trace": 0.0
+  },
+  "2": {
+    "cheap": {
+      "attempts": 663,
+      "conditional": 0.8928571428571429,
+      "hits": 325,
+      "mean": 1.3928571428571428,
+      "rate": 0.6827731092436975
+    },
+    "confidence": {
+      "attempts": 669,
+      "conditional": 0.9148351648351648,
+      "hits": 333,
+      "mean": 1.4054621848739495,
+      "rate": 0.6995798319327731
+    },
+    "generator": {
+      "attempts": 666,
+      "conditional": 0.9148351648351648,
+      "hits": 333,
+      "mean": 1.3991596638655461,
+      "rate": 0.6995798319327731
+    },
+    "headroom_pp": 8.193277310924369,
+    "learned": {
+      "attempts": 643,
+      "conditional": 0.9230769230769231,
+      "hits": 336,
+      "mean": 1.3508403361344539,
+      "rate": 0.7058823529411765
+    },
+    "omissions_pp": {
+      "add_answer_completeness_check": 2.433628318584071,
+      "add_missing_context": 1.1560693641618498,
+      "add_missing_context_with_answer_extraction": 2.5462962962962963,
+      "add_reasoning_verification": 2.4258760107816713
+    },
+    "paired": {
+      "exact_p": 0.03468966484069824,
+      "gain_pp": 2.310924369747899,
+      "high_pp": 4.201680672268908,
+      "losses": 6,
+      "low_pp": 0.42016806722689076,
+      "ties": 453,
+      "wins": 17
+    },
+    "random": {
+      "attempts": 677.0,
+      "hits": 324.8666666666667
+    },
+    "saved_per_trace": 0.04201680672268908
+  },
+  "ceiling": 364,
+  "first_type_counts": {
+    "add_answer_completeness_check": 24,
+    "add_missing_context": 303,
+    "add_missing_context_with_answer_extraction": 44,
+    "add_reasoning_verification": 105
+  },
+  "input": {
+    "sha256": "42610ffc64e9e6089d53a951797559a672c7bccfe13768e2739f49405d962635",
+    "test": "60894f6beacfd58833c7711dbc24c241c1628a57ee9f20444717d4271e0a37f8",
+    "traces": 476
+  },
+  "strata": {
+    "all_positive": 175,
+    "empty": 112,
+    "mixed": 189
+  }
+}

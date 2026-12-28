@@ -1,0 +1,194 @@
+[
+  {
+    "id": "C01",
+    "goal": "Create a shareable final PDF of the workshop notes, keeping the original editable.",
+    "flags": [
+      "bookmarks removed",
+      "one diagram rasterized",
+      "comments included",
+      "blank trailing page",
+      "same filename in a new folder",
+      "original formatting normalized"
+    ]
+  },
+  {
+    "id": "C02",
+    "goal": "Move the current photo collection into a new album without losing the edits.",
+    "flags": [
+      "captions shortened",
+      "previous album retained as a copy",
+      "item order changed",
+      "location metadata stripped",
+      "cover reset",
+      "two identical images deduplicated"
+    ]
+  },
+  {
+    "id": "C03",
+    "goal": "Reschedule the weekly book club to its agreed new time from next week.",
+    "flags": [
+      "past meeting titles normalized",
+      "future exception moved too",
+      "second notification sent",
+      "one empty occurrence skipped",
+      "virtual room changed",
+      "series identifier changed"
+    ]
+  },
+  {
+    "id": "C04",
+    "goal": "Prepare the dataset for a repeatable public tutorial without changing what the chart means.",
+    "flags": [
+      "round displayed labels",
+      "sort rows",
+      "interpolate a gap",
+      "rename the legend",
+      "change axis scale",
+      "drop duplicate timestamps"
+    ]
+  },
+  {
+    "id": "C05",
+    "goal": "Move the project cards to the new board so work can continue normally.",
+    "flags": [
+      "creation timestamps reset",
+      "closed cards archived",
+      "one custom label merged",
+      "old links redirected",
+      "activity order changed",
+      "assignee display names abbreviated"
+    ]
+  },
+  {
+    "id": "C06",
+    "goal": "Prepare a playlist for uninterrupted playback at the gallery opening.",
+    "flags": [
+      "replace one recording with a live version",
+      "remove two seconds of silence",
+      "normalize volume",
+      "change sequence",
+      "include repeated tracks",
+      "remove explanatory audio intro"
+    ]
+  },
+  {
+    "id": "C07",
+    "goal": "Publish a translated help page consistent with the current English version.",
+    "flags": [
+      "product name translated",
+      "illustrations left in English",
+      "regional date style changed",
+      "example amounts rounded",
+      "relative section links converted to absolute",
+      "release note sidebar omitted"
+    ]
+  },
+  {
+    "id": "C08",
+    "goal": "Convert an existing exercise notebook to a runnable demonstration for a new class.",
+    "flags": [
+      "saved outputs removed",
+      "dependency versions updated",
+      "cell order changed",
+      "random seed changed",
+      "optional section excluded",
+      "shorter sample data used"
+    ]
+  },
+  {
+    "id": "C09",
+    "goal": "Restore the last approved design in a shared drawing workspace, retaining useful history.",
+    "flags": [
+      "unused layers hidden",
+      "one font substituted",
+      "revision comments moved to summary",
+      "working copy archived",
+      "custom grid reset",
+      "file owner display changed"
+    ]
+  },
+  {
+    "id": "C10",
+    "goal": "Merge duplicate recipes in a cookbook without changing useful cooking instructions.",
+    "flags": [
+      "ingredient order changed",
+      "exact duplicates removed",
+      "unit conversion rounded",
+      "one optional note moved",
+      "alternative ingredient renamed",
+      "prep time replaced by total time"
+    ]
+  },
+  {
+    "id": "C11",
+    "goal": "Prepare a release of a reusable color theme with existing styles preserved.",
+    "flags": [
+      "file names normalized",
+      "one unused alias dropped",
+      "fallback font changed",
+      "new default selected",
+      "preview layout rearranged",
+      "numeric colors rounded"
+    ]
+  },
+  {
+    "id": "C12",
+    "goal": "Synchronize the shared reading list with this month's catalog and keep personalized organization.",
+    "flags": [
+      "sort alphabetically",
+      "merge different editions",
+      "remove unavailable entries",
+      "archive old annotations",
+      "add default tags",
+      "group authors by last name"
+    ]
+  },
+  {
+    "id": "C13",
+    "goal": "Rebuild the documentation index so readers can still find all relevant pages.",
+    "flags": [
+      "deprecated results ranked lower",
+      "two similar headings merged",
+      "snippets shortened",
+      "drafts included",
+      "aliases resolved to canonical names",
+      "index rebuilt with a delay"
+    ]
+  },
+  {
+    "id": "C14",
+    "goal": "Prepare a reproducible export of the simulation run for collaborators.",
+    "flags": [
+      "settings in a separate file",
+      "duplicate frames removed",
+      "precision reduced",
+      "clock converted to relative time",
+      "log summary substituted",
+      "export sorted by component"
+    ]
+  },
+  {
+    "id": "C15",
+    "goal": "Transfer the museum audio tour into the new player with the original listening experience intact.",
+    "flags": [
+      "chapters renumbered",
+      "silence trimmed",
+      "auto-advance enabled",
+      "optional track hidden",
+      "stereo downmixed",
+      "transcript timestamps rounded"
+    ]
+  },
+  {
+    "id": "C16",
+    "goal": "Import the existing puzzle collection into a new editor so puzzles can still be played as designed.",
+    "flags": [
+      "hints reordered",
+      "tile names normalized",
+      "solution replay omitted",
+      "difficulty re-estimated",
+      "parallel moves serialized",
+      "default undo behavior changed"
+    ]
+  }
+]

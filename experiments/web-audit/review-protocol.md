@@ -1,0 +1,23 @@
+# A2 · Would a second judge help allocate a fixed review budget?
+
+27 December 2026. Companion N4 and H2 analysis, decided before inspecting A1 rankings. No model calls. Use the existing [AgentRewardBench](https://arxiv.org/html/2504.08942v2#S4) GPT-4o accessibility-tree judge (gpt-4o-noscreen). Selected for the highest reported overall F1 in Table 1. This uses prior test results and the dataset is exposed. It is an optimistic, descriptive comparison. The judge shares a backbone with one candidate. Report sensitivity excluding that candidate.
+
+## Collection
+
+Use the [A1](protocol.md) source revision, model menus, terms and primary labels. Match exact task, benchmark and agent to published judgments. Require matching goal hash, seed and reward. Use the first success tag in the first response, after stripping whitespace and case. Missing, malformed and unrecognized answers are unknown, never inferred as success. Retain unknowns in triage and show coverage. Use the same task set for automatic, model and human rankings wherever all agents have all three verdicts. Report distinct winners and ties, including any change of model winner against human assessment. Replicate published test precision and recall on primary determinate records as a cross-check. Document any difference. Report full-split missing bounds and A1 pair checks for the model versus human ranking as exploratory. Do not pool p-values across the two screens to declare a discovery.
+
+## Review question
+
+The reviewer is deciding which recorded functional scores to check. Does the model help find more functional passes that human reviewers reject, and more functional failures that they accept? Use every published test record within each of five menus for triage, including incomplete tasks and unsure labels. The queue cannot see human results. Human review of one record costs one unit. Report counts in both directions, uncertainty, coverage and misses. Unknown human results consume a slot and earn no recovered error. Do not call a disagreement a verified bug.
+
+Compare identical budgets per benchmark, 20% primary and 10% and 40% sensitivities, rounded up. For each ordering below reserve one fifth of the budget (rounded up) for uniform review without replacement from remaining records after targeted slots. Randomize ties uniformly. Report exact expected counts over both draws, with no dependency on lucky seeds.
+
+1. Uniform controls. Compare prioritizing functional failures, prioritizing passes, and error or truncation first then longest run.
+2. Prioritize disagreement between model and functional verdicts. Put missing model verdicts next and agreements last. Record how many disagreements remain invisible even at full review of the priority class.
+3. Show expected disagreement yields against uniform and the strongest cheap comparator separately for each error direction. Use all three budgets without selecting the most favorable one. A single priority policy must beat the best simple method in both directions with no additional review budget to justify more work as a general default. Count published price metadata separately from human reviews. We cannot translate labels to hours or revenue.
+4. Check whether correcting only prioritized records could distort rankings. On complete A1 test tasks with valid model verdicts, count winner outcomes for 1,000 repeated within-menu draws per method at 20%, seed 9001. Use no hidden labels to prioritize. Only the reviewed positions are replaced by their primary rating. This is a diagnostic for naive selective correction. Compare with full review, no review and direct use of the model. Count ties separately and do not call a tie a correct unique choice. Report menus even when the human leader is tied.
+5. Include a correction for selection bias as a sensitivity. Use known marginal inclusion probabilities to estimate each agent's total via inverse-probability weighted residuals from the functional score. Show whether this introduces enough variance to change the result. Keep unconstrained totals for ranking and report out-of-range occurrences.
+
+Research gate only. No selection on these labels for deployment. No new full H2 study unless simple checks lose and the case for additional evidence survives the baseline and cost screens.
+
+Implementation note before running the queues, after checking verdict coverage and precision. The uncertainty for recovered counts is the central 95% of the sampling distribution on these fixed records. Condition on the number found in the cutoff tier, then sum over a hypergeometric draw from the remaining records. Combine independently randomized menus by convolution. This interval excludes task sampling, changes in agents and judgment noise.

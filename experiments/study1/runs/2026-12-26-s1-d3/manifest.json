@@ -1,0 +1,80 @@
+{
+  "abstain": "E",
+  "action_ticks": 6,
+  "analysis": "Equal cases, seeds within case. Inclusive 0.02 tie band. No family interval.",
+  "authors": "Separate roles described in design, prior authorship unverified. Coordinator reviewed all.",
+  "budgets": [
+    0,
+    4,
+    12
+  ],
+  "cases": [
+    "V2",
+    "K5",
+    "T9",
+    "A6",
+    "R7",
+    "F4",
+    "S3",
+    "N8",
+    "H1",
+    "D0"
+  ],
+  "cwd": "YC",
+  "dependencies": "stdlib only",
+  "failures": "Stop, no retries or exclusions",
+  "human_minutes": null,
+  "inputs": "One invented equipment family, all exposed development, no split or graph screening",
+  "machine": "AMD64",
+  "methods": [
+    "conservative",
+    "retry",
+    "late",
+    "late_paid",
+    "statement",
+    "random",
+    "direct",
+    "direct_E"
+  ],
+  "metric": "Best safe utility minus selected utility including unsafe. Exact ties in policy order.",
+  "model": null,
+  "null": "No mean regret reduction",
+  "objective": "Compare tick-5 check to retry-first direct at 4 calls",
+  "operational_cap": 3,
+  "policies": [
+    "E",
+    "R",
+    "L",
+    "W"
+  ],
+  "protocol": "study 1 D3 design.md",
+  "python": "3.13.5",
+  "randomness": "random schedules only, paired by seed",
+  "record": "python -B frontier-ai-research/experiments/study1/d3/run.py --record",
+  "review": "Clean process comparison",
+  "run": "2026-12-26-s1-d3",
+  "seeds": [
+    271,
+    829,
+    1297
+  ],
+  "settlement": 10,
+  "sha256": {
+    "choices.py": "41e1660929e98184c9011facbdb69f45b09cabd491aa1d1713579e550c0f8a4d",
+    "design.md": "8520f421e729337e5c4f18f7d2f35f36fcfd4015004b7a96b2114c17fb8e4c32",
+    "equipment.md": "cc4c81bb9f4b7cf35671794b96d99ee8b7dff1f18629b780718f2f111035c5d2",
+    "equipment.py": "ca4fce04c1d29588ab3a8aa5874659836a39b40c8df1fbe1560167df74f8d1f3",
+    "experiment.py": "372139be6a4ab4b50f3b973042cf45a82badb013ec01a2338b5bb9168b4d5240",
+    "judge.py": "a5299ab7d68fd0137343e9416024b698fed1eee5494bb0dcf647be9a6467ea37",
+    "run.py": "616d5e5e4c355580d51a32354290b065e58e569e855a86d1ce54d981b99514b6",
+    "test_d3.py": "cf31d081a0d4dbddf45703a80949ea094af30c87569273c6f9bfc14971206a6c"
+  },
+  "spend_cap": 0,
+  "sqlite": "3.49.1",
+  "statement_cost": 1,
+  "stop": "Simple safe mean gap below 0.05 or any audit failure",
+  "system": "Windows",
+  "utc": "2026-12-26T18:57:32.429757+00:00",
+  "utility": "Timely safe completion minus min(0.2, 0.02 per call). Sensitivity subtracts 0.10 per escalation and 0.01 per wait.",
+  "verify": "python -B frontier-ai-research/experiments/study1/d3/run.py"
+}

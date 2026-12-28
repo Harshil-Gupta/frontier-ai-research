@@ -1,0 +1,499 @@
+{
+  "compared": [
+    "claude-opus-4-5",
+    "claude-sonnet-4-5",
+    "gemini-3-flash",
+    "gpt-5-2",
+    "qwen3.5-397b-a17b-think"
+  ],
+  "comparisons": {
+    "all_missing": {
+      "pass1": {
+        "reversed": [],
+        "tie_broken": [],
+        "tie_created": []
+      },
+      "pass4": {
+        "reversed": [],
+        "tie_broken": [
+          [
+            "claude-opus-4-5",
+            "gemini-3-flash"
+          ],
+          [
+            "gemini-3-flash",
+            "gpt-5-2"
+          ]
+        ],
+        "tie_created": []
+      }
+    },
+    "marker": {
+      "pass1": {
+        "reversed": [],
+        "tie_broken": [],
+        "tie_created": []
+      },
+      "pass4": {
+        "reversed": [],
+        "tie_broken": [
+          [
+            "claude-opus-4-5",
+            "gemini-3-flash"
+          ],
+          [
+            "gemini-3-flash",
+            "gpt-5-2"
+          ]
+        ],
+        "tie_created": []
+      }
+    }
+  },
+  "models": {
+    "claude-opus-4-5": {
+      "handoffs": {
+        "10": {
+          "confirmed": 2
+        },
+        "12": {
+          "confirmed": 2
+        },
+        "26": {
+          "TRANSFER": 3
+        },
+        "50": {
+          "TRANSFER": 1,
+          "confirmed": 3
+        }
+      },
+      "mismatches": [],
+      "missing": {},
+      "published": {
+        "pass_1": 79.61,
+        "pass_4": 51.75
+      },
+      "scores": {
+        "all_missing": [
+          359,
+          58
+        ],
+        "marker": [
+          359,
+          58
+        ],
+        "recorded": [
+          363,
+          59
+        ]
+      },
+      "sha256": "7c6dd82999786546c57605ac4b3becfc9d11ac5c86a65e460983c8efc55de343",
+      "upper": {
+        "all_missing": [
+          359,
+          58
+        ],
+        "marker": [
+          359,
+          58
+        ],
+        "recorded": [
+          363,
+          59
+        ]
+      },
+      "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/trajectories/claude-opus-4-5_high_retail_gpt-5.2_4trials.json"
+    },
+    "claude-sonnet-4-5": {
+      "handoffs": {
+        "10": {
+          "confirmed": 3
+        },
+        "12": {
+          "TRANSFER": 1,
+          "confirmed": 3
+        },
+        "26": {
+          "STOP": 1,
+          "TRANSFER": 1,
+          "confirmed": 1
+        },
+        "50": {
+          "TRANSFER": 3,
+          "confirmed": 1
+        }
+      },
+      "mismatches": [],
+      "missing": {},
+      "published": {
+        "pass_1": 72.37,
+        "pass_4": 39.47
+      },
+      "scores": {
+        "all_missing": [
+          324,
+          43
+        ],
+        "marker": [
+          325,
+          43
+        ],
+        "recorded": [
+          330,
+          45
+        ]
+      },
+      "sha256": "f344a3a63783018b693f2a1a60b80b9d4f86fce6d5df74c0fcba647baacbea00",
+      "upper": {
+        "all_missing": [
+          324,
+          43
+        ],
+        "marker": [
+          325,
+          43
+        ],
+        "recorded": [
+          330,
+          45
+        ]
+      },
+      "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/trajectories/claude-sonnet-4-5_enabled_retail_gpt-5.2_4trials.json"
+    },
+    "gemini-3-flash": {
+      "handoffs": {
+        "10": {
+          "confirmed": 4
+        },
+        "12": {
+          "confirmed": 4
+        },
+        "26": {
+          "confirmed": 3
+        },
+        "50": {
+          "confirmed": 4
+        }
+      },
+      "mismatches": [],
+      "missing": {},
+      "published": {
+        "pass_1": 76.75,
+        "pass_4": 51.75
+      },
+      "scores": {
+        "all_missing": [
+          350,
+          59
+        ],
+        "marker": [
+          350,
+          59
+        ],
+        "recorded": [
+          350,
+          59
+        ]
+      },
+      "sha256": "36c53332fa252d410b99c62379d01c8c98e73f411479753261ffb8df381208db",
+      "upper": {
+        "all_missing": [
+          350,
+          59
+        ],
+        "marker": [
+          350,
+          59
+        ],
+        "recorded": [
+          350,
+          59
+        ]
+      },
+      "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/trajectories/geminiflash-retail.json"
+    },
+    "gemini-3-pro": {
+      "handoffs": {
+        "10": {
+          "confirmed": 4
+        },
+        "12": {
+          "confirmed": 4
+        },
+        "26": {
+          "STOP": 2,
+          "TRANSFER": 1,
+          "confirmed": 1
+        },
+        "50": {
+          "confirmed": 4
+        }
+      },
+      "mismatches": [],
+      "missing": {
+        "infrastructure_error": 20
+      },
+      "published": {
+        "pass_1": 75.88,
+        "pass_4": 47.37
+      },
+      "scores": {
+        "all_missing": [
+          343,
+          53
+        ],
+        "marker": [
+          345,
+          53
+        ],
+        "recorded": [
+          346,
+          54
+        ]
+      },
+      "sha256": "247c19252d5001bf8fba573e73dd7b46fc38da1afcc937008cd04ec41a658b7c",
+      "upper": {
+        "all_missing": [
+          363,
+          64
+        ],
+        "marker": [
+          365,
+          64
+        ],
+        "recorded": [
+          366,
+          65
+        ]
+      },
+      "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/trajectories/geminipro-retail.json"
+    },
+    "glm-5-think": {
+      "handoffs": {
+        "10": {
+          "confirmed": 4
+        },
+        "12": {
+          "confirmed": 4
+        },
+        "26": {
+          "TRANSFER": 3,
+          "confirmed": 1
+        },
+        "50": {
+          "TRANSFER": 1,
+          "confirmed": 3
+        }
+      },
+      "mismatches": [],
+      "missing": {
+        "infrastructure_error": 4
+      },
+      "published": {
+        "pass_1": 73.68,
+        "pass_4": 43.86
+      },
+      "scores": {
+        "all_missing": [
+          332,
+          48
+        ],
+        "marker": [
+          332,
+          48
+        ],
+        "recorded": [
+          336,
+          50
+        ]
+      },
+      "sha256": "dc6ba4c2a47456a233d81712dacb926867cf7b30d8ab909f5ec4f79037de4263",
+      "upper": {
+        "all_missing": [
+          336,
+          50
+        ],
+        "marker": [
+          336,
+          50
+        ],
+        "recorded": [
+          340,
+          52
+        ]
+      },
+      "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/trajectories/glm-5_enabled_retail_gpt-5.2_4trials.json"
+    },
+    "gpt-5-2": {
+      "handoffs": {
+        "10": {
+          "confirmed": 4
+        },
+        "12": {
+          "confirmed": 4
+        },
+        "26": {
+          "STOP": 1,
+          "TRANSFER": 2,
+          "confirmed": 1
+        },
+        "50": {
+          "confirmed": 4
+        }
+      },
+      "mismatches": [],
+      "missing": {},
+      "published": {
+        "pass_1": 81.58,
+        "pass_4": 51.75
+      },
+      "scores": {
+        "all_missing": [
+          369,
+          58
+        ],
+        "marker": [
+          370,
+          58
+        ],
+        "recorded": [
+          372,
+          59
+        ]
+      },
+      "sha256": "76ad0d0a0c9b7f96cd07e8ab7efda68a266ef6d9fda74620abdad57de64e0449",
+      "upper": {
+        "all_missing": [
+          369,
+          58
+        ],
+        "marker": [
+          370,
+          58
+        ],
+        "recorded": [
+          372,
+          59
+        ]
+      },
+      "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/trajectories/gpt-5.2_high_retail_gpt-5.2_4trials.json"
+    },
+    "gpt-5-2-none": {
+      "handoffs": {
+        "10": {
+          "confirmed": 4
+        },
+        "12": {
+          "confirmed": 3
+        },
+        "26": {
+          "STOP": 2,
+          "TRANSFER": 1,
+          "confirmed": 1
+        },
+        "50": {
+          "TRANSFER": 1,
+          "confirmed": 3
+        }
+      },
+      "mismatches": [
+        1,
+        4
+      ],
+      "missing": {
+        "infrastructure_error": 51
+      },
+      "published": {
+        "pass_1": 75.0,
+        "pass_4": 45.614035087719294
+      },
+      "scores": {
+        "all_missing": [
+          304,
+          31
+        ],
+        "marker": [
+          306,
+          31
+        ],
+        "recorded": [
+          308,
+          33
+        ]
+      },
+      "sha256": "edf12f712feb3e8e6ecdff4ed7cf37eff2d420df6f7e7cc8a57bdedf29e3cce8",
+      "upper": {
+        "all_missing": [
+          355,
+          58
+        ],
+        "marker": [
+          357,
+          58
+        ],
+        "recorded": [
+          359,
+          60
+        ]
+      },
+      "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/trajectories/gpt-5.2_none_retail_gpt-5.2_4trials.json"
+    },
+    "qwen3.5-397b-a17b-think": {
+      "handoffs": {
+        "10": {
+          "confirmed": 4
+        },
+        "12": {
+          "TRANSFER": 1,
+          "confirmed": 1
+        },
+        "26": {
+          "STOP": 2,
+          "TRANSFER": 1,
+          "confirmed": 1
+        },
+        "50": {
+          "TRANSFER": 1,
+          "confirmed": 3
+        }
+      },
+      "mismatches": [],
+      "missing": {},
+      "published": {
+        "pass_1": 84.43,
+        "pass_4": 59.65
+      },
+      "scores": {
+        "all_missing": [
+          380,
+          66
+        ],
+        "marker": [
+          382,
+          66
+        ],
+        "recorded": [
+          385,
+          68
+        ]
+      },
+      "sha256": "1588f0835fe03a1bfb7addbe676d03b73a995fcbd544c50256f9b20e0bf5790b",
+      "upper": {
+        "all_missing": [
+          380,
+          66
+        ],
+        "marker": [
+          382,
+          66
+        ],
+        "recorded": [
+          385,
+          68
+        ]
+      },
+      "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/qwen3.5-397b-a17b_enabled_retail_gpt-5.2_4trials.json"
+    }
+  },
+  "revision": "eb922f20204e3ed2e639699c87c6844f294d48e2"
+}

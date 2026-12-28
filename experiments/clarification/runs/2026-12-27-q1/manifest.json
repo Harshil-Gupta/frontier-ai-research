@@ -1,0 +1,40 @@
+{
+  "authorship": "session agents. Version, author compute and tokens unknown. No human verification.",
+  "command": "python -B frontier-ai-research/experiments/clarification/run.py",
+  "controls": "no question, uniform, direct, disagreement. Exact tie averaging.",
+  "cost": "local CPU only, no service spend. No ML execution. Timing excludes authorship and tests.",
+  "declared_data": "16 card families, one independent synthetic owner each, constructed panels secondary",
+  "dependencies": "standard library",
+  "draws": 10000,
+  "files": {
+    "candidates-x.json": "2d790f93aaaa8cb5c00510d2fb3533b1eb907a8d19cc0f5f425e7072452c50fa",
+    "candidates-y.json": "ca24455c5107625cb74cd9dfe1a71611915b33574ba0a4b3fc04ba5bec49c0bd",
+    "cards.json": "d462e43497386b656cfca8516ce8ea1ac42573dbc5772fcbba3c9a8e66b3fb47",
+    "evaluate.py": "270b6d8195cc7fe2f66bbc7b0e20d802249010073723596d6d1412f73044be5d",
+    "inputs.py": "1c0f5d5604e555d1676e06fc0ad2e6668b28ad7d11c8b4048498b64d9ade3068",
+    "method.py": "f59de2b5823a9598fd3556a650dd2fce12816ef34bdf522376e2bd7f89013d36",
+    "owner.json": "d02f6a188eba69a7f4f2ec7a92be01e3c193f84c72cd8d366f198c3c8f6da3c7",
+    "protocol.md": "4527a14f502cd4d989a7023270414793ea0e101a83106ee9e2871c20396144a0",
+    "run.py": "1869b538b87abe38836512623d53b6da3bc972650e47fd19f0bd1d9ed555a6ef",
+    "test_q1.py": "312113c894b21a84095d35ee7254725117524a63498a74b1aed20a38286d8448"
+  },
+  "hardware": "AMD64",
+  "id": "2026-12-27-q1",
+  "metrics": "per-card balanced accuracy, false acceptance and rejection, 29 unqueried cases per row",
+  "null": "No gain vs maximum disagreement. Advance conditions and failure rules in protocol.md.",
+  "os": "Windows",
+  "prior": [
+    50,
+    90
+  ],
+  "python": "3.13.5",
+  "questions": 12,
+  "scope": "blind roles by instruction, no owner outcomes inspected before freeze. Exposure after evaluation.",
+  "seed": 9001,
+  "source": "invented cards, independent fresh contexts on shared filesystem",
+  "space": 461,
+  "started": "2026-12-27T16:06:24.278811+00:00",
+  "tests": 29,
+  "variants": "Q1, 50% primary and 90% sensitivity, one binary answer, no abstentions or retries",
+  "working_directory": "YC"
+}

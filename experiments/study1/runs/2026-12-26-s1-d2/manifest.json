@@ -1,0 +1,47 @@
+{
+  "settings": {
+    "run": "2026-12-26-s1-d2",
+    "protocol": "study1/probe.md",
+    "parent": "2026-12-26-s1-d1",
+    "probes": {
+      "prior": null,
+      "early": 0,
+      "late": 3
+    },
+    "cases": {
+      "dropped": {
+        "drop": true
+      },
+      "committed": {},
+      "protected": {
+        "ttl": 8
+      },
+      "expiry": {
+        "ttl": 2
+      },
+      "later": {
+        "visibility": 4
+      },
+      "beyond": {
+        "visibility": 9
+      }
+    },
+    "seeds": [
+      271,
+      829
+    ],
+    "budget": [
+      0,
+      4
+    ],
+    "command": "python -B frontier-ai-research/experiments/study1/probe.py",
+    "sha256": {
+      "probe.md": "9dc9843176386fb29d5fdf9433bd0d1ca93d64ffd284393389ff24ae41bcdaf6",
+      "probe.py": "0a0b3dd0cbc1aa783897ca3b1758517bda84f583f748287476a22159881dd5a6"
+    }
+  },
+  "start_utc": "2026-12-26T17:47:46.958874+00:00",
+  "python": "3.13.5",
+  "os": "Windows",
+  "machine": "AMD64"
+}

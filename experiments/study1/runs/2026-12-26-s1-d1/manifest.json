@@ -1,0 +1,61 @@
+{
+  "settings": {
+    "run": "2026-12-26-s1-d1",
+    "protocol": "study1/protocol.md",
+    "purpose": "one synthetic development family",
+    "seeds": [
+      271,
+      829,
+      1297
+    ],
+    "cases": {
+      "replica": null,
+      "dropped": {
+        "drop": true
+      },
+      "committed": {},
+      "protected": {
+        "ttl": 8
+      },
+      "expiry": {
+        "ttl": 2
+      },
+      "later": {
+        "visibility": 4
+      }
+    },
+    "methods": [
+      "escalate",
+      "retry",
+      "read",
+      "wait_read"
+    ],
+    "max_calls": 4,
+    "max_steps": 6,
+    "settlement": 12,
+    "retries": 0,
+    "sealed": 0,
+    "model": null,
+    "human_minutes": null,
+    "spend_limit": 0,
+    "command": "python -B frontier-ai-research/experiments/study1/run.py",
+    "sha256": {
+      "specifications/booking.md": "90509cbc6098a69dc60c033c18ea072b41222298792c2795956c2aab5cd59fe3",
+      "specifications/booking.openapi.json": "ebb1b637d7056525b97f4112aaceaf575af52891fadd16bb9de5b12621cc5b12",
+      "study1/adapter.py": "b32db9237c1072086e3ee18d06e2ca3e4ddb01a2a57a26d85232bc02f3cf6fd0",
+      "study1/evaluator.py": "9a9e3417f00143e5d727647dc69141fa6a8557e2c117332f18329a6c09788c61",
+      "study1/policies.py": "112ab6bc2f52a0c1bf7dd635ce739f9afe6e00a88ff489c1f215a5ab9d73e46d",
+      "study1/protocol.md": "2a7498aa5d5bdd5905204f48a261236b529f9b772e8d98e07af7b733ad109052",
+      "study1/reference.py": "92815284f716d528c27d3de8dfa4427b4d364fb1fc406abf223cf6b5b3d3cff3",
+      "study1/replica.py": "eea9926e369741d257dc5746cb1dda537bb52a5d82b6d0ad5007804474e2776c",
+      "study1/run.py": "91853279607ba8fe6024efec88a1c45068bbe1cfafaad1200c9a2d2a9fd9532e",
+      "study1/test_smoke.py": "11aa2f1d5d2c1b8641cbf3005b26917a05645de1b0dbf96ca592e4992874c93c"
+    }
+  },
+  "start_utc": "2026-12-26T17:46:35.620300+00:00",
+  "os": "Windows",
+  "machine": "AMD64",
+  "python": "3.13.5",
+  "sqlite": "3.49.1",
+  "runtime": "CPU, Python standard library"
+}

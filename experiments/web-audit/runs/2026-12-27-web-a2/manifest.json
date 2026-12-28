@@ -1,0 +1,40 @@
+{
+  "acquisition_errors": [],
+  "command": "python -B frontier-ai-research/experiments/web-audit/run_review.py",
+  "controls": "Functional passes, failures, uniform, flags. Budget and tie rules in spec.",
+  "cost": "count human slots. Archived judge prices are historical metadata only.",
+  "cwd": "YC",
+  "dependencies": "stdlib",
+  "exposure": "All public, selected judge using published F1. No blind outcomes.",
+  "id": "2026-12-27-web-a2",
+  "initial": "add --record once",
+  "inputs": "A1 tables, terms, 1302 paired verdicts. All primary test labels for review.",
+  "judge": "gpt-4o-noscreen",
+  "machine": "AMD64",
+  "metrics": "reviewed functional disagreements and recovered human leader",
+  "null": "No improvement over simple queues on both disagreement directions",
+  "omissions": "No live attempts. Retain aggregates and local numeric fingerprints only.",
+  "os": "Windows",
+  "parent": "2026-12-27-web-a1",
+  "preparation": "after A1 run python -B frontier-ai-research/experiments/web-audit/second.py",
+  "python": "3.13.5",
+  "random": "seed 9001, 1000 draws per queue, 10000 bootstrap resamples per pair",
+  "separation": "Public archive, no new adjudication or unexposed cases. No customer data.",
+  "signatures": {
+    "files": {
+      "review-protocol.md": "e7c2c7a93b17f00efbc171309fb25df21d942da7dbc2121929b6f5b17c800b35",
+      "review.py": "b4280801b5344d22b93406e5321b0461b694b5aad5de7304386de44ee508cd75",
+      "run_review.py": "579319db34b47f4bc6b9d87aa9dddcf3774f5fa4ac2488bfd845b2a1f2364746",
+      "second.py": "770c6b8fe18cf8b4775db0c6cefbcc21e260f111600b7528cfc7b004e3a8725c",
+      "test_review.py": "56367d76f3d5540708892d7c8a50f68be206357fd8846c90e47248efa77f5159",
+      "uncertainty.py": "3ab8a0d8667d21df9aaa4ff11dc137abd7d543dc4ddfd3af71945f71a9d13c30"
+    },
+    "judgments": "04f428edc2c3f028a878adaf6e8555b9bc9d0527e098916bbdc8e99bb4806dcf",
+    "numeric": "53c39a25047e078d15b7f5a734c162800360eacc732ebfd06d606b2e4529477f"
+  },
+  "source": "b6d17e646009d6cb63d5dd7be78807b680693f61",
+  "spec": "review-protocol.md",
+  "spend": 0,
+  "started": "2026-12-26T20:05:53.125011+00:00",
+  "variation": "central 95% of randomized review yields on the fixed data, independent menus"
+}

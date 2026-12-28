@@ -1,0 +1,34 @@
+{
+  "command": "python -B frontier-ai-research/experiments/web-audit/run_mixture.py",
+  "cost": "local CPU, no paid services, human time unmeasured",
+  "dependencies": "standard library",
+  "elapsed_seconds": 0.177,
+  "id": "2026-12-27-web-a4",
+  "inputs": {
+    "files": {
+      "collect.py": "9ff093f791db014204b198d238fdf0c06affc4dfb6988f2b887d2490c7189d6d",
+      "mixture-protocol.md": "8fd4309203e5c74f17fba9b739290d9ff2ea6b09fd84a77367ea3b13b1a4d412",
+      "review.py": "b4280801b5344d22b93406e5321b0461b694b5aad5de7304386de44ee508cd75",
+      "run.py": "2e30bd9c0c879ff20076a78effb425406c9ac8ccdc5dfed6dd1bcbbeeadb8781",
+      "run_mixture.py": "82fac1bdd4f006c9a716421e6a4cc698a985d8f67887fdc3f6af3477e5b89ea3",
+      "run_tradeoff.py": "8602e619827818bcfebb4d01814648e1d69a3ab6dee636c44c4318aabc042eab",
+      "second.py": "770c6b8fe18cf8b4775db0c6cefbcc21e260f111600b7528cfc7b004e3a8725c",
+      "test_tradeoff.py": "d856c2e68adc88a63be72bf03fcfe8754c762c66e114a0227e70395848a7b794",
+      "tradeoff-protocol.md": "167a83665a7640bea23add7894a52678356f146bf4b9c40574d0c18189bcf552",
+      "tradeoff.py": "37f0bb4486243f14a4b5b65c66792023ef17075c52bf90c3b27fdb04930c9712",
+      "uncertainty.py": "3ab8a0d8667d21df9aaa4ff11dc137abd7d543dc4ddfd3af71945f71a9d13c30"
+    },
+    "numeric": "53c39a25047e078d15b7f5a734c162800360eacc732ebfd06d606b2e4529477f",
+    "parent_counts": "ee37efa211b9697f00d0b6657d1ae188267e3086ca57f6abefcde642eb2ab03b"
+  },
+  "machine": "AMD64",
+  "method": "rational expectations and floating-point enumeration, no sampling or model calls",
+  "null": "one or both expected counts do not exceed the respective cheap maximum at 20%",
+  "os": "Windows",
+  "parent": "2026-12-27-web-a3",
+  "protocol": "mixture-protocol.md",
+  "python": "3.13.5",
+  "scope": "post hoc on exposed A2 test rows, no holdouts, exclusions and budgets per protocol",
+  "source": "b6d17e646009d6cb63d5dd7be78807b680693f61",
+  "started": "2026-12-26T20:36:17.524714+00:00"
+}

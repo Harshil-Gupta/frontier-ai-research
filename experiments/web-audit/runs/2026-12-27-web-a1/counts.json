@@ -1,0 +1,2633 @@
+{
+  "adjusted_tests": 54,
+  "groups": {
+    "assistantbench": {
+      "agents": [
+        "Claude",
+        "GPT",
+        "Llama",
+        "Qwen"
+      ],
+      "all_tasks": 33,
+      "bounds": {
+        "auto": {
+          "ranges": {
+            "Claude": [
+              0,
+              0
+            ],
+            "GPT": [
+              1,
+              1
+            ],
+            "Llama": [
+              2,
+              2
+            ],
+            "Qwen": [
+              1,
+              1
+            ]
+          },
+          "secure": [
+            "Llama"
+          ]
+        },
+        "human": {
+          "ranges": {
+            "Claude": [
+              3,
+              3
+            ],
+            "GPT": [
+              4,
+              4
+            ],
+            "Llama": [
+              1,
+              1
+            ],
+            "Qwen": [
+              0,
+              0
+            ]
+          },
+          "secure": [
+            "GPT"
+          ]
+        }
+      },
+      "decision": "fragile",
+      "error_test_records": 4,
+      "missing_test_records": 0,
+      "pairs": [
+        {
+          "auto": {
+            "ci95_counts": [
+              -3,
+              0
+            ],
+            "delta": -1,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 0
+          },
+          "human": {
+            "ci95_counts": [
+              -5,
+              2
+            ],
+            "delta": -1,
+            "holm": 1.0,
+            "losses": 2,
+            "p": 1.0,
+            "wins": 1
+          },
+          "pair": [
+            "Claude",
+            "GPT"
+          ],
+          "shift": {
+            "ci95_counts": [
+              -4,
+              4
+            ],
+            "delta": 0
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -5,
+              0
+            ],
+            "delta": -2,
+            "holm": 1.0,
+            "losses": 2,
+            "p": 0.5,
+            "wins": 0
+          },
+          "human": {
+            "ci95_counts": [
+              -2,
+              6
+            ],
+            "delta": 2,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 0.625,
+            "wins": 3
+          },
+          "pair": [
+            "Claude",
+            "Llama"
+          ],
+          "shift": {
+            "ci95_counts": [
+              1,
+              8
+            ],
+            "delta": 4
+          },
+          "strict_after_one_removed": 27
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -3,
+              0
+            ],
+            "delta": -1,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 0
+          },
+          "human": {
+            "ci95_counts": [
+              0,
+              7
+            ],
+            "delta": 3,
+            "holm": 1.0,
+            "losses": 0,
+            "p": 0.25,
+            "wins": 3
+          },
+          "pair": [
+            "Claude",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              1,
+              8
+            ],
+            "delta": 4
+          },
+          "strict_after_one_removed": 26
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -4,
+              2
+            ],
+            "delta": -1,
+            "holm": 1.0,
+            "losses": 2,
+            "p": 1.0,
+            "wins": 1
+          },
+          "human": {
+            "ci95_counts": [
+              -1,
+              7
+            ],
+            "delta": 3,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 0.375,
+            "wins": 4
+          },
+          "pair": [
+            "GPT",
+            "Llama"
+          ],
+          "shift": {
+            "ci95_counts": [
+              0,
+              9
+            ],
+            "delta": 4
+          },
+          "strict_after_one_removed": 25
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              0,
+              0
+            ],
+            "delta": 0,
+            "holm": 1.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "human": {
+            "ci95_counts": [
+              1,
+              8
+            ],
+            "delta": 4,
+            "holm": 1.0,
+            "losses": 0,
+            "p": 0.125,
+            "wins": 4
+          },
+          "pair": [
+            "GPT",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              1,
+              8
+            ],
+            "delta": 4
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -2,
+              4
+            ],
+            "delta": 1,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 2
+          },
+          "human": {
+            "ci95_counts": [
+              0,
+              3
+            ],
+            "delta": 1,
+            "holm": 1.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 1
+          },
+          "pair": [
+            "Llama",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              -3,
+              3
+            ],
+            "delta": 0
+          }
+        }
+      ],
+      "per_agent": {
+        "Claude": {
+          "auto_only": 0,
+          "human_only": 3,
+          "n": 27
+        },
+        "GPT": {
+          "auto_only": 1,
+          "human_only": 4,
+          "n": 27
+        },
+        "Llama": {
+          "auto_only": 1,
+          "human_only": 0,
+          "n": 27
+        },
+        "Qwen": {
+          "auto_only": 1,
+          "human_only": 0,
+          "n": 27
+        }
+      },
+      "primary": {
+        "auto": {
+          "Claude": 0,
+          "GPT": 1,
+          "Llama": 2,
+          "Qwen": 1
+        },
+        "auto_leaders": [
+          "Llama"
+        ],
+        "human": {
+          "Claude": 3,
+          "GPT": 4,
+          "Llama": 1,
+          "Qwen": 0
+        },
+        "human_leaders": [
+          "GPT"
+        ],
+        "n": 27,
+        "result": "change",
+        "reversals": [
+          [
+            "Claude",
+            "Llama"
+          ],
+          [
+            "Claude",
+            "Qwen"
+          ],
+          [
+            "GPT",
+            "Llama"
+          ]
+        ]
+      },
+      "records": 132,
+      "sensitivity": {
+        "both_splits": {
+          "auto": {
+            "Claude": 0,
+            "GPT": 1,
+            "Llama": 2,
+            "Qwen": 1
+          },
+          "auto_leaders": [
+            "Llama"
+          ],
+          "human": {
+            "Claude": 3,
+            "GPT": 5,
+            "Llama": 2,
+            "Qwen": 0
+          },
+          "human_leaders": [
+            "GPT"
+          ],
+          "n": 33,
+          "result": "change",
+          "reversals": [
+            [
+              "Claude",
+              "Llama"
+            ],
+            [
+              "Claude",
+              "Qwen"
+            ],
+            [
+              "GPT",
+              "Llama"
+            ]
+          ]
+        },
+        "no_disagreement": {
+          "auto": {
+            "Claude": 0,
+            "GPT": 1,
+            "Llama": 2,
+            "Qwen": 1
+          },
+          "auto_leaders": [
+            "Llama"
+          ],
+          "human": {
+            "Claude": 3,
+            "GPT": 4,
+            "Llama": 1,
+            "Qwen": 0
+          },
+          "human_leaders": [
+            "GPT"
+          ],
+          "n": 27,
+          "result": "change",
+          "reversals": [
+            [
+              "Claude",
+              "Llama"
+            ],
+            [
+              "Claude",
+              "Qwen"
+            ],
+            [
+              "GPT",
+              "Llama"
+            ]
+          ]
+        },
+        "no_errors": {
+          "auto": {
+            "Claude": 0,
+            "GPT": 1,
+            "Llama": 2,
+            "Qwen": 1
+          },
+          "auto_leaders": [
+            "Llama"
+          ],
+          "human": {
+            "Claude": 3,
+            "GPT": 4,
+            "Llama": 1,
+            "Qwen": 0
+          },
+          "human_leaders": [
+            "GPT"
+          ],
+          "n": 26,
+          "result": "change",
+          "reversals": [
+            [
+              "Claude",
+              "Llama"
+            ],
+            [
+              "Claude",
+              "Qwen"
+            ],
+            [
+              "GPT",
+              "Llama"
+            ]
+          ]
+        },
+        "same_goal": {
+          "auto": {
+            "Claude": 0,
+            "GPT": 1,
+            "Llama": 2,
+            "Qwen": 1
+          },
+          "auto_leaders": [
+            "Llama"
+          ],
+          "human": {
+            "Claude": 3,
+            "GPT": 4,
+            "Llama": 1,
+            "Qwen": 0
+          },
+          "human_leaders": [
+            "GPT"
+          ],
+          "n": 27,
+          "result": "change",
+          "reversals": [
+            [
+              "Claude",
+              "Llama"
+            ],
+            [
+              "Claude",
+              "Qwen"
+            ],
+            [
+              "GPT",
+              "Llama"
+            ]
+          ]
+        },
+        "same_goal_seed": {
+          "auto": {
+            "Claude": 0,
+            "GPT": 1,
+            "Llama": 2,
+            "Qwen": 1
+          },
+          "auto_leaders": [
+            "Llama"
+          ],
+          "human": {
+            "Claude": 3,
+            "GPT": 4,
+            "Llama": 1,
+            "Qwen": 0
+          },
+          "human_leaders": [
+            "GPT"
+          ],
+          "n": 27,
+          "result": "change",
+          "reversals": [
+            [
+              "Claude",
+              "Llama"
+            ],
+            [
+              "Claude",
+              "Qwen"
+            ],
+            [
+              "GPT",
+              "Llama"
+            ]
+          ]
+        }
+      },
+      "test_tasks": 27,
+      "triage": {
+        "available": {
+          "auto_only": 3,
+          "human_only": 7,
+          "n": 108
+        },
+        "per_seed": [
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 3,
+              "n": 22
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 0,
+              "n": 22
+            },
+            "random": {
+              "auto_only": 0,
+              "human_only": 3,
+              "n": 22
+            },
+            "seed": 271
+          },
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 0,
+              "n": 22
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 0,
+              "n": 22
+            },
+            "random": {
+              "auto_only": 0,
+              "human_only": 0,
+              "n": 22
+            },
+            "seed": 829
+          },
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 2,
+              "n": 22
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 0,
+              "n": 22
+            },
+            "random": {
+              "auto_only": 0,
+              "human_only": 2,
+              "n": 22
+            },
+            "seed": 1297
+          }
+        ]
+      },
+      "unsure_test_records": 0
+    },
+    "visualwebarena": {
+      "agents": [
+        "Claude",
+        "GPT",
+        "Qwen"
+      ],
+      "all_tasks": 100,
+      "bounds": {
+        "auto": {
+          "ranges": {
+            "Claude": [
+              22,
+              22
+            ],
+            "GPT": [
+              16,
+              16
+            ],
+            "Qwen": [
+              16,
+              16
+            ]
+          },
+          "secure": [
+            "Claude"
+          ]
+        },
+        "human": {
+          "ranges": {
+            "Claude": [
+              26,
+              26
+            ],
+            "GPT": [
+              33,
+              33
+            ],
+            "Qwen": [
+              20,
+              20
+            ]
+          },
+          "secure": [
+            "GPT"
+          ]
+        }
+      },
+      "decision": "fragile",
+      "error_test_records": 0,
+      "missing_test_records": 0,
+      "pairs": [
+        {
+          "auto": {
+            "ci95_counts": [
+              -4,
+              16
+            ],
+            "delta": 6,
+            "holm": 1.0,
+            "losses": 10,
+            "p": 0.32693958282470703,
+            "wins": 16
+          },
+          "human": {
+            "ci95_counts": [
+              -18,
+              4
+            ],
+            "delta": -7,
+            "holm": 1.0,
+            "losses": 20,
+            "p": 0.296206368599087,
+            "wins": 13
+          },
+          "pair": [
+            "Claude",
+            "GPT"
+          ],
+          "shift": {
+            "ci95_counts": [
+              -23,
+              -3
+            ],
+            "delta": -13
+          },
+          "strict_after_one_removed": 92
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -3,
+              16
+            ],
+            "delta": 6,
+            "holm": 1.0,
+            "losses": 9,
+            "p": 0.30745625495910645,
+            "wins": 15
+          },
+          "human": {
+            "ci95_counts": [
+              -5,
+              17
+            ],
+            "delta": 6,
+            "holm": 1.0,
+            "losses": 13,
+            "p": 0.37708558747544885,
+            "wins": 19
+          },
+          "pair": [
+            "Claude",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              -8,
+              8
+            ],
+            "delta": 0
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -8,
+              8
+            ],
+            "delta": 0,
+            "holm": 1.0,
+            "losses": 9,
+            "p": 1.0,
+            "wins": 9
+          },
+          "human": {
+            "ci95_counts": [
+              3,
+              23
+            ],
+            "delta": 13,
+            "holm": 1.0,
+            "losses": 8,
+            "p": 0.0241195447742939,
+            "wins": 21
+          },
+          "pair": [
+            "GPT",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              5,
+              22
+            ],
+            "delta": 13
+          }
+        }
+      ],
+      "per_agent": {
+        "Claude": {
+          "auto_only": 5,
+          "human_only": 9,
+          "n": 92
+        },
+        "GPT": {
+          "auto_only": 0,
+          "human_only": 17,
+          "n": 92
+        },
+        "Qwen": {
+          "auto_only": 3,
+          "human_only": 7,
+          "n": 92
+        }
+      },
+      "primary": {
+        "auto": {
+          "Claude": 22,
+          "GPT": 16,
+          "Qwen": 16
+        },
+        "auto_leaders": [
+          "Claude"
+        ],
+        "human": {
+          "Claude": 26,
+          "GPT": 33,
+          "Qwen": 20
+        },
+        "human_leaders": [
+          "GPT"
+        ],
+        "n": 92,
+        "result": "change",
+        "reversals": [
+          [
+            "Claude",
+            "GPT"
+          ]
+        ]
+      },
+      "records": 300,
+      "sensitivity": {
+        "both_splits": {
+          "auto": {
+            "Claude": 27,
+            "GPT": 20,
+            "Qwen": 19
+          },
+          "auto_leaders": [
+            "Claude"
+          ],
+          "human": {
+            "Claude": 30,
+            "GPT": 38,
+            "Qwen": 23
+          },
+          "human_leaders": [
+            "GPT"
+          ],
+          "n": 100,
+          "result": "change",
+          "reversals": [
+            [
+              "Claude",
+              "GPT"
+            ]
+          ]
+        },
+        "no_disagreement": {
+          "auto": {
+            "Claude": 22,
+            "GPT": 16,
+            "Qwen": 16
+          },
+          "auto_leaders": [
+            "Claude"
+          ],
+          "human": {
+            "Claude": 26,
+            "GPT": 33,
+            "Qwen": 20
+          },
+          "human_leaders": [
+            "GPT"
+          ],
+          "n": 92,
+          "result": "change",
+          "reversals": [
+            [
+              "Claude",
+              "GPT"
+            ]
+          ]
+        },
+        "no_errors": {
+          "auto": {
+            "Claude": 22,
+            "GPT": 16,
+            "Qwen": 16
+          },
+          "auto_leaders": [
+            "Claude"
+          ],
+          "human": {
+            "Claude": 26,
+            "GPT": 33,
+            "Qwen": 20
+          },
+          "human_leaders": [
+            "GPT"
+          ],
+          "n": 92,
+          "result": "change",
+          "reversals": [
+            [
+              "Claude",
+              "GPT"
+            ]
+          ]
+        },
+        "same_goal": {
+          "auto": {
+            "Claude": 10,
+            "GPT": 10,
+            "Qwen": 7
+          },
+          "auto_leaders": [
+            "Claude",
+            "GPT"
+          ],
+          "human": {
+            "Claude": 15,
+            "GPT": 21,
+            "Qwen": 12
+          },
+          "human_leaders": [
+            "GPT"
+          ],
+          "n": 62,
+          "result": "tie",
+          "reversals": []
+        },
+        "same_goal_seed": {
+          "auto": {
+            "Claude": 10,
+            "GPT": 10,
+            "Qwen": 7
+          },
+          "auto_leaders": [
+            "Claude",
+            "GPT"
+          ],
+          "human": {
+            "Claude": 15,
+            "GPT": 21,
+            "Qwen": 12
+          },
+          "human_leaders": [
+            "GPT"
+          ],
+          "n": 62,
+          "result": "tie",
+          "reversals": []
+        }
+      },
+      "test_tasks": 92,
+      "triage": {
+        "available": {
+          "auto_only": 8,
+          "human_only": 33,
+          "n": 276
+        },
+        "per_seed": [
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 7,
+              "n": 56
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 2,
+              "n": 56
+            },
+            "random": {
+              "auto_only": 2,
+              "human_only": 4,
+              "n": 56
+            },
+            "seed": 271
+          },
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 6,
+              "n": 56
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 2,
+              "n": 56
+            },
+            "random": {
+              "auto_only": 2,
+              "human_only": 4,
+              "n": 56
+            },
+            "seed": 829
+          },
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 8,
+              "n": 56
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 3,
+              "n": 56
+            },
+            "random": {
+              "auto_only": 2,
+              "human_only": 6,
+              "n": 56
+            },
+            "seed": 1297
+          }
+        ]
+      },
+      "unsure_test_records": 0
+    },
+    "webarena": {
+      "agents": [
+        "Claude",
+        "GPT",
+        "Llama",
+        "Qwen"
+      ],
+      "all_tasks": 100,
+      "bounds": {
+        "auto": {
+          "ranges": {
+            "Claude": [
+              24,
+              24
+            ],
+            "GPT": [
+              20,
+              20
+            ],
+            "Llama": [
+              14,
+              16
+            ],
+            "Qwen": [
+              23,
+              23
+            ]
+          },
+          "secure": [
+            "Claude"
+          ]
+        },
+        "human": {
+          "ranges": {
+            "Claude": [
+              43,
+              43
+            ],
+            "GPT": [
+              33,
+              33
+            ],
+            "Llama": [
+              17,
+              19
+            ],
+            "Qwen": [
+              26,
+              26
+            ]
+          },
+          "secure": [
+            "Claude"
+          ]
+        }
+      },
+      "decision": "same",
+      "error_test_records": 1,
+      "missing_test_records": 2,
+      "pairs": [
+        {
+          "auto": {
+            "ci95_counts": [
+              -3,
+              11
+            ],
+            "delta": 4,
+            "holm": 1.0,
+            "losses": 5,
+            "p": 0.4239501953125,
+            "wins": 9
+          },
+          "human": {
+            "ci95_counts": [
+              2,
+              19
+            ],
+            "delta": 10,
+            "holm": 1.0,
+            "losses": 5,
+            "p": 0.04138946533203125,
+            "wins": 15
+          },
+          "pair": [
+            "Claude",
+            "GPT"
+          ],
+          "shift": {
+            "ci95_counts": [
+              -3,
+              15
+            ],
+            "delta": 6
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              2,
+              18
+            ],
+            "delta": 10,
+            "holm": 1.0,
+            "losses": 4,
+            "p": 0.0308837890625,
+            "wins": 14
+          },
+          "human": {
+            "ci95_counts": [
+              17,
+              35
+            ],
+            "delta": 26,
+            "holm": 4.68716025352478e-05,
+            "losses": 2,
+            "p": 8.67992639541626e-07,
+            "wins": 28
+          },
+          "pair": [
+            "Claude",
+            "Llama"
+          ],
+          "shift": {
+            "ci95_counts": [
+              6,
+              26
+            ],
+            "delta": 16
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -7,
+              9
+            ],
+            "delta": 1,
+            "holm": 1.0,
+            "losses": 8,
+            "p": 1.0,
+            "wins": 9
+          },
+          "human": {
+            "ci95_counts": [
+              9,
+              27
+            ],
+            "delta": 18,
+            "holm": 0.01468956470489502,
+            "losses": 3,
+            "p": 0.0002771615982055664,
+            "wins": 21
+          },
+          "pair": [
+            "Claude",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              8,
+              26
+            ],
+            "delta": 17
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -2,
+              14
+            ],
+            "delta": 6,
+            "holm": 1.0,
+            "losses": 5,
+            "p": 0.210113525390625,
+            "wins": 11
+          },
+          "human": {
+            "ci95_counts": [
+              6,
+              26
+            ],
+            "delta": 16,
+            "holm": 0.2715897262096405,
+            "losses": 7,
+            "p": 0.005222879350185394,
+            "wins": 23
+          },
+          "pair": [
+            "GPT",
+            "Llama"
+          ],
+          "shift": {
+            "ci95_counts": [
+              1,
+              19
+            ],
+            "delta": 10
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -11,
+              5
+            ],
+            "delta": -3,
+            "holm": 1.0,
+            "losses": 9,
+            "p": 0.60723876953125,
+            "wins": 6
+          },
+          "human": {
+            "ci95_counts": [
+              -2,
+              18
+            ],
+            "delta": 8,
+            "holm": 1.0,
+            "losses": 10,
+            "p": 0.1849333420395851,
+            "wins": 18
+          },
+          "pair": [
+            "GPT",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              1,
+              21
+            ],
+            "delta": 11
+          },
+          "strict_after_one_removed": 76
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -16,
+              -2
+            ],
+            "delta": -9,
+            "holm": 1.0,
+            "losses": 12,
+            "p": 0.03515625,
+            "wins": 3
+          },
+          "human": {
+            "ci95_counts": [
+              -16,
+              0
+            ],
+            "delta": -8,
+            "holm": 1.0,
+            "losses": 13,
+            "p": 0.09625244140625,
+            "wins": 5
+          },
+          "pair": [
+            "Llama",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              -7,
+              9
+            ],
+            "delta": 1
+          }
+        }
+      ],
+      "per_agent": {
+        "Claude": {
+          "auto_only": 3,
+          "human_only": 22,
+          "n": 76
+        },
+        "GPT": {
+          "auto_only": 4,
+          "human_only": 17,
+          "n": 76
+        },
+        "Llama": {
+          "auto_only": 2,
+          "human_only": 5,
+          "n": 76
+        },
+        "Qwen": {
+          "auto_only": 8,
+          "human_only": 10,
+          "n": 76
+        }
+      },
+      "primary": {
+        "auto": {
+          "Claude": 24,
+          "GPT": 20,
+          "Llama": 14,
+          "Qwen": 23
+        },
+        "auto_leaders": [
+          "Claude"
+        ],
+        "human": {
+          "Claude": 43,
+          "GPT": 33,
+          "Llama": 17,
+          "Qwen": 25
+        },
+        "human_leaders": [
+          "Claude"
+        ],
+        "n": 76,
+        "result": "same",
+        "reversals": [
+          [
+            "GPT",
+            "Qwen"
+          ]
+        ]
+      },
+      "records": 398,
+      "sensitivity": {
+        "both_splits": {
+          "auto": {
+            "Claude": 32,
+            "GPT": 24,
+            "Llama": 17,
+            "Qwen": 27
+          },
+          "auto_leaders": [
+            "Claude"
+          ],
+          "human": {
+            "Claude": 51,
+            "GPT": 39,
+            "Llama": 21,
+            "Qwen": 31
+          },
+          "human_leaders": [
+            "Claude"
+          ],
+          "n": 97,
+          "result": "same",
+          "reversals": [
+            [
+              "GPT",
+              "Qwen"
+            ]
+          ]
+        },
+        "no_disagreement": {
+          "auto": {
+            "Claude": 21,
+            "GPT": 15,
+            "Llama": 13,
+            "Qwen": 20
+          },
+          "auto_leaders": [
+            "Claude"
+          ],
+          "human": {
+            "Claude": 37,
+            "GPT": 27,
+            "Llama": 15,
+            "Qwen": 23
+          },
+          "human_leaders": [
+            "Claude"
+          ],
+          "n": 67,
+          "result": "same",
+          "reversals": [
+            [
+              "GPT",
+              "Qwen"
+            ]
+          ]
+        },
+        "no_errors": {
+          "auto": {
+            "Claude": 24,
+            "GPT": 20,
+            "Llama": 14,
+            "Qwen": 23
+          },
+          "auto_leaders": [
+            "Claude"
+          ],
+          "human": {
+            "Claude": 43,
+            "GPT": 33,
+            "Llama": 17,
+            "Qwen": 25
+          },
+          "human_leaders": [
+            "Claude"
+          ],
+          "n": 75,
+          "result": "same",
+          "reversals": [
+            [
+              "GPT",
+              "Qwen"
+            ]
+          ]
+        },
+        "same_goal": {
+          "auto": {
+            "Claude": 24,
+            "GPT": 20,
+            "Llama": 14,
+            "Qwen": 23
+          },
+          "auto_leaders": [
+            "Claude"
+          ],
+          "human": {
+            "Claude": 43,
+            "GPT": 33,
+            "Llama": 17,
+            "Qwen": 25
+          },
+          "human_leaders": [
+            "Claude"
+          ],
+          "n": 76,
+          "result": "same",
+          "reversals": [
+            [
+              "GPT",
+              "Qwen"
+            ]
+          ]
+        },
+        "same_goal_seed": {
+          "auto": {
+            "Claude": 24,
+            "GPT": 20,
+            "Llama": 14,
+            "Qwen": 23
+          },
+          "auto_leaders": [
+            "Claude"
+          ],
+          "human": {
+            "Claude": 43,
+            "GPT": 33,
+            "Llama": 17,
+            "Qwen": 25
+          },
+          "human_leaders": [
+            "Claude"
+          ],
+          "n": 76,
+          "result": "same",
+          "reversals": [
+            [
+              "GPT",
+              "Qwen"
+            ]
+          ]
+        }
+      },
+      "test_tasks": 78,
+      "triage": {
+        "available": {
+          "auto_only": 17,
+          "human_only": 54,
+          "n": 304
+        },
+        "per_seed": [
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 14,
+              "n": 61
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 2,
+              "n": 61
+            },
+            "random": {
+              "auto_only": 1,
+              "human_only": 12,
+              "n": 61
+            },
+            "seed": 271
+          },
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 17,
+              "n": 61
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 1,
+              "n": 61
+            },
+            "random": {
+              "auto_only": 2,
+              "human_only": 14,
+              "n": 61
+            },
+            "seed": 829
+          },
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 16,
+              "n": 61
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 3,
+              "n": 61
+            },
+            "random": {
+              "auto_only": 1,
+              "human_only": 13,
+              "n": 61
+            },
+            "seed": 1297
+          }
+        ]
+      },
+      "unsure_test_records": 0
+    },
+    "workarena_l1": {
+      "agents": [
+        "Claude",
+        "GPT",
+        "Llama",
+        "Qwen"
+      ],
+      "all_tasks": 18,
+      "bounds": {
+        "auto": {
+          "ranges": {
+            "Claude": [
+              8,
+              8
+            ],
+            "GPT": [
+              8,
+              8
+            ],
+            "Llama": [
+              9,
+              9
+            ],
+            "Qwen": [
+              9,
+              9
+            ]
+          },
+          "secure": []
+        },
+        "human": {
+          "ranges": {
+            "Claude": [
+              11,
+              11
+            ],
+            "GPT": [
+              8,
+              8
+            ],
+            "Llama": [
+              9,
+              9
+            ],
+            "Qwen": [
+              9,
+              9
+            ]
+          },
+          "secure": [
+            "Claude"
+          ]
+        }
+      },
+      "decision": "tie",
+      "error_test_records": 0,
+      "missing_test_records": 0,
+      "pairs": [
+        {
+          "auto": {
+            "ci95_counts": [
+              -3,
+              3
+            ],
+            "delta": 0,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 1
+          },
+          "human": {
+            "ci95_counts": [
+              0,
+              6
+            ],
+            "delta": 3,
+            "holm": 1.0,
+            "losses": 0,
+            "p": 0.25,
+            "wins": 3
+          },
+          "pair": [
+            "Claude",
+            "GPT"
+          ],
+          "shift": {
+            "ci95_counts": [
+              0,
+              6
+            ],
+            "delta": 3
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -4,
+              2
+            ],
+            "delta": -1,
+            "holm": 1.0,
+            "losses": 2,
+            "p": 1.0,
+            "wins": 1
+          },
+          "human": {
+            "ci95_counts": [
+              -2,
+              6
+            ],
+            "delta": 2,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 0.625,
+            "wins": 3
+          },
+          "pair": [
+            "Claude",
+            "Llama"
+          ],
+          "shift": {
+            "ci95_counts": [
+              0,
+              6
+            ],
+            "delta": 3
+          },
+          "strict_after_one_removed": 14
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -4,
+              2
+            ],
+            "delta": -1,
+            "holm": 1.0,
+            "losses": 2,
+            "p": 1.0,
+            "wins": 1
+          },
+          "human": {
+            "ci95_counts": [
+              -2,
+              6
+            ],
+            "delta": 2,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 0.625,
+            "wins": 3
+          },
+          "pair": [
+            "Claude",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              0,
+              6
+            ],
+            "delta": 3
+          },
+          "strict_after_one_removed": 14
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -3,
+              0
+            ],
+            "delta": -1,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 0
+          },
+          "human": {
+            "ci95_counts": [
+              -3,
+              0
+            ],
+            "delta": -1,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 0
+          },
+          "pair": [
+            "GPT",
+            "Llama"
+          ],
+          "shift": {
+            "ci95_counts": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -3,
+              0
+            ],
+            "delta": -1,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 0
+          },
+          "human": {
+            "ci95_counts": [
+              -3,
+              0
+            ],
+            "delta": -1,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 0
+          },
+          "pair": [
+            "GPT",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              0,
+              0
+            ],
+            "delta": 0,
+            "holm": 1.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "human": {
+            "ci95_counts": [
+              0,
+              0
+            ],
+            "delta": 0,
+            "holm": 1.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "pair": [
+            "Llama",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        }
+      ],
+      "per_agent": {
+        "Claude": {
+          "auto_only": 0,
+          "human_only": 3,
+          "n": 16
+        },
+        "GPT": {
+          "auto_only": 0,
+          "human_only": 0,
+          "n": 16
+        },
+        "Llama": {
+          "auto_only": 0,
+          "human_only": 0,
+          "n": 16
+        },
+        "Qwen": {
+          "auto_only": 0,
+          "human_only": 0,
+          "n": 16
+        }
+      },
+      "primary": {
+        "auto": {
+          "Claude": 8,
+          "GPT": 8,
+          "Llama": 9,
+          "Qwen": 9
+        },
+        "auto_leaders": [
+          "Llama",
+          "Qwen"
+        ],
+        "human": {
+          "Claude": 11,
+          "GPT": 8,
+          "Llama": 9,
+          "Qwen": 9
+        },
+        "human_leaders": [
+          "Claude"
+        ],
+        "n": 16,
+        "result": "tie",
+        "reversals": [
+          [
+            "Claude",
+            "Llama"
+          ],
+          [
+            "Claude",
+            "Qwen"
+          ]
+        ]
+      },
+      "records": 72,
+      "sensitivity": {
+        "both_splits": {
+          "auto": {
+            "Claude": 9,
+            "GPT": 9,
+            "Llama": 10,
+            "Qwen": 10
+          },
+          "auto_leaders": [
+            "Llama",
+            "Qwen"
+          ],
+          "human": {
+            "Claude": 12,
+            "GPT": 9,
+            "Llama": 10,
+            "Qwen": 10
+          },
+          "human_leaders": [
+            "Claude"
+          ],
+          "n": 18,
+          "result": "tie",
+          "reversals": [
+            [
+              "Claude",
+              "Llama"
+            ],
+            [
+              "Claude",
+              "Qwen"
+            ]
+          ]
+        },
+        "no_disagreement": {
+          "auto": {
+            "Claude": 8,
+            "GPT": 8,
+            "Llama": 9,
+            "Qwen": 9
+          },
+          "auto_leaders": [
+            "Llama",
+            "Qwen"
+          ],
+          "human": {
+            "Claude": 11,
+            "GPT": 8,
+            "Llama": 9,
+            "Qwen": 9
+          },
+          "human_leaders": [
+            "Claude"
+          ],
+          "n": 16,
+          "result": "tie",
+          "reversals": [
+            [
+              "Claude",
+              "Llama"
+            ],
+            [
+              "Claude",
+              "Qwen"
+            ]
+          ]
+        },
+        "no_errors": {
+          "auto": {
+            "Claude": 8,
+            "GPT": 8,
+            "Llama": 9,
+            "Qwen": 9
+          },
+          "auto_leaders": [
+            "Llama",
+            "Qwen"
+          ],
+          "human": {
+            "Claude": 11,
+            "GPT": 8,
+            "Llama": 9,
+            "Qwen": 9
+          },
+          "human_leaders": [
+            "Claude"
+          ],
+          "n": 16,
+          "result": "tie",
+          "reversals": [
+            [
+              "Claude",
+              "Llama"
+            ],
+            [
+              "Claude",
+              "Qwen"
+            ]
+          ]
+        },
+        "same_goal": {
+          "auto": {
+            "Claude": 8,
+            "GPT": 8,
+            "Llama": 9,
+            "Qwen": 9
+          },
+          "auto_leaders": [
+            "Llama",
+            "Qwen"
+          ],
+          "human": {
+            "Claude": 10,
+            "GPT": 8,
+            "Llama": 9,
+            "Qwen": 9
+          },
+          "human_leaders": [
+            "Claude"
+          ],
+          "n": 15,
+          "result": "tie",
+          "reversals": [
+            [
+              "Claude",
+              "Llama"
+            ],
+            [
+              "Claude",
+              "Qwen"
+            ]
+          ]
+        },
+        "same_goal_seed": {
+          "auto": {
+            "Claude": 8,
+            "GPT": 8,
+            "Llama": 9,
+            "Qwen": 9
+          },
+          "auto_leaders": [
+            "Llama",
+            "Qwen"
+          ],
+          "human": {
+            "Claude": 10,
+            "GPT": 8,
+            "Llama": 9,
+            "Qwen": 9
+          },
+          "human_leaders": [
+            "Claude"
+          ],
+          "n": 15,
+          "result": "tie",
+          "reversals": [
+            [
+              "Claude",
+              "Llama"
+            ],
+            [
+              "Claude",
+              "Qwen"
+            ]
+          ]
+        }
+      },
+      "test_tasks": 16,
+      "triage": {
+        "available": {
+          "auto_only": 0,
+          "human_only": 3,
+          "n": 64
+        },
+        "per_seed": [
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 1,
+              "n": 13
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 0,
+              "n": 13
+            },
+            "random": {
+              "auto_only": 0,
+              "human_only": 0,
+              "n": 13
+            },
+            "seed": 271
+          },
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 3,
+              "n": 13
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 0,
+              "n": 13
+            },
+            "random": {
+              "auto_only": 0,
+              "human_only": 2,
+              "n": 13
+            },
+            "seed": 829
+          },
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 1,
+              "n": 13
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 0,
+              "n": 13
+            },
+            "random": {
+              "auto_only": 0,
+              "human_only": 1,
+              "n": 13
+            },
+            "seed": 1297
+          }
+        ]
+      },
+      "unsure_test_records": 0
+    },
+    "workarena_l2": {
+      "agents": [
+        "Claude",
+        "GPT",
+        "Llama",
+        "Qwen"
+      ],
+      "all_tasks": 100,
+      "bounds": {
+        "auto": {
+          "ranges": {
+            "Claude": [
+              7,
+              7
+            ],
+            "GPT": [
+              4,
+              4
+            ],
+            "Llama": [
+              3,
+              3
+            ],
+            "Qwen": [
+              10,
+              10
+            ]
+          },
+          "secure": [
+            "Qwen"
+          ]
+        },
+        "human": {
+          "ranges": {
+            "Claude": [
+              16,
+              16
+            ],
+            "GPT": [
+              16,
+              16
+            ],
+            "Llama": [
+              8,
+              8
+            ],
+            "Qwen": [
+              12,
+              12
+            ]
+          },
+          "secure": []
+        }
+      },
+      "decision": "tie",
+      "error_test_records": 0,
+      "missing_test_records": 0,
+      "pairs": [
+        {
+          "auto": {
+            "ci95_counts": [
+              -1,
+              8
+            ],
+            "delta": 3,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 0.375,
+            "wins": 4
+          },
+          "human": {
+            "ci95_counts": [
+              -4,
+              4
+            ],
+            "delta": 0,
+            "holm": 1.0,
+            "losses": 2,
+            "p": 1.0,
+            "wins": 2
+          },
+          "pair": [
+            "Claude",
+            "GPT"
+          ],
+          "shift": {
+            "ci95_counts": [
+              -9,
+              2
+            ],
+            "delta": -3
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              1,
+              8
+            ],
+            "delta": 4,
+            "holm": 1.0,
+            "losses": 0,
+            "p": 0.125,
+            "wins": 4
+          },
+          "human": {
+            "ci95_counts": [
+              2,
+              14
+            ],
+            "delta": 8,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 0.021484375,
+            "wins": 9
+          },
+          "pair": [
+            "Claude",
+            "Llama"
+          ],
+          "shift": {
+            "ci95_counts": [
+              0,
+              9
+            ],
+            "delta": 4
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -9,
+              3
+            ],
+            "delta": -3,
+            "holm": 1.0,
+            "losses": 6,
+            "p": 0.5078125,
+            "wins": 3
+          },
+          "human": {
+            "ci95_counts": [
+              0,
+              9
+            ],
+            "delta": 4,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 0.21875,
+            "wins": 5
+          },
+          "pair": [
+            "Claude",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              2,
+              13
+            ],
+            "delta": 7
+          },
+          "strict_after_one_removed": 87
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -2,
+              5
+            ],
+            "delta": 1,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 2
+          },
+          "human": {
+            "ci95_counts": [
+              3,
+              14
+            ],
+            "delta": 8,
+            "holm": 0.3984375,
+            "losses": 0,
+            "p": 0.0078125,
+            "wins": 8
+          },
+          "pair": [
+            "GPT",
+            "Llama"
+          ],
+          "shift": {
+            "ci95_counts": [
+              2,
+              13
+            ],
+            "delta": 7
+          }
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -12,
+              -1
+            ],
+            "delta": -6,
+            "holm": 1.0,
+            "losses": 7,
+            "p": 0.0703125,
+            "wins": 1
+          },
+          "human": {
+            "ci95_counts": [
+              0,
+              9
+            ],
+            "delta": 4,
+            "holm": 1.0,
+            "losses": 1,
+            "p": 0.21875,
+            "wins": 5
+          },
+          "pair": [
+            "GPT",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              4,
+              17
+            ],
+            "delta": 10
+          },
+          "strict_after_one_removed": 87
+        },
+        {
+          "auto": {
+            "ci95_counts": [
+              -13,
+              -2
+            ],
+            "delta": -7,
+            "holm": 1.0,
+            "losses": 8,
+            "p": 0.0390625,
+            "wins": 1
+          },
+          "human": {
+            "ci95_counts": [
+              -9,
+              0
+            ],
+            "delta": -4,
+            "holm": 1.0,
+            "losses": 5,
+            "p": 0.21875,
+            "wins": 1
+          },
+          "pair": [
+            "Llama",
+            "Qwen"
+          ],
+          "shift": {
+            "ci95_counts": [
+              -2,
+              8
+            ],
+            "delta": 3
+          }
+        }
+      ],
+      "per_agent": {
+        "Claude": {
+          "auto_only": 1,
+          "human_only": 10,
+          "n": 87
+        },
+        "GPT": {
+          "auto_only": 1,
+          "human_only": 13,
+          "n": 87
+        },
+        "Llama": {
+          "auto_only": 0,
+          "human_only": 5,
+          "n": 87
+        },
+        "Qwen": {
+          "auto_only": 2,
+          "human_only": 4,
+          "n": 87
+        }
+      },
+      "primary": {
+        "auto": {
+          "Claude": 7,
+          "GPT": 4,
+          "Llama": 3,
+          "Qwen": 10
+        },
+        "auto_leaders": [
+          "Qwen"
+        ],
+        "human": {
+          "Claude": 16,
+          "GPT": 16,
+          "Llama": 8,
+          "Qwen": 12
+        },
+        "human_leaders": [
+          "Claude",
+          "GPT"
+        ],
+        "n": 87,
+        "result": "tie",
+        "reversals": [
+          [
+            "Claude",
+            "Qwen"
+          ],
+          [
+            "GPT",
+            "Qwen"
+          ]
+        ]
+      },
+      "records": 400,
+      "sensitivity": {
+        "both_splits": {
+          "auto": {
+            "Claude": 11,
+            "GPT": 5,
+            "Llama": 4,
+            "Qwen": 13
+          },
+          "auto_leaders": [
+            "Qwen"
+          ],
+          "human": {
+            "Claude": 22,
+            "GPT": 19,
+            "Llama": 11,
+            "Qwen": 15
+          },
+          "human_leaders": [
+            "Claude"
+          ],
+          "n": 100,
+          "result": "change",
+          "reversals": [
+            [
+              "Claude",
+              "Qwen"
+            ],
+            [
+              "GPT",
+              "Qwen"
+            ]
+          ]
+        },
+        "no_disagreement": {
+          "auto": {
+            "Claude": 7,
+            "GPT": 4,
+            "Llama": 3,
+            "Qwen": 10
+          },
+          "auto_leaders": [
+            "Qwen"
+          ],
+          "human": {
+            "Claude": 16,
+            "GPT": 16,
+            "Llama": 8,
+            "Qwen": 12
+          },
+          "human_leaders": [
+            "Claude",
+            "GPT"
+          ],
+          "n": 87,
+          "result": "tie",
+          "reversals": [
+            [
+              "Claude",
+              "Qwen"
+            ],
+            [
+              "GPT",
+              "Qwen"
+            ]
+          ]
+        },
+        "no_errors": {
+          "auto": {
+            "Claude": 7,
+            "GPT": 4,
+            "Llama": 3,
+            "Qwen": 10
+          },
+          "auto_leaders": [
+            "Qwen"
+          ],
+          "human": {
+            "Claude": 16,
+            "GPT": 16,
+            "Llama": 8,
+            "Qwen": 12
+          },
+          "human_leaders": [
+            "Claude",
+            "GPT"
+          ],
+          "n": 87,
+          "result": "tie",
+          "reversals": [
+            [
+              "Claude",
+              "Qwen"
+            ],
+            [
+              "GPT",
+              "Qwen"
+            ]
+          ]
+        },
+        "same_goal": {
+          "auto": {
+            "Claude": 3,
+            "GPT": 2,
+            "Llama": 1,
+            "Qwen": 3
+          },
+          "auto_leaders": [
+            "Claude",
+            "Qwen"
+          ],
+          "human": {
+            "Claude": 4,
+            "GPT": 5,
+            "Llama": 1,
+            "Qwen": 4
+          },
+          "human_leaders": [
+            "GPT"
+          ],
+          "n": 11,
+          "result": "tie",
+          "reversals": [
+            [
+              "Claude",
+              "GPT"
+            ],
+            [
+              "GPT",
+              "Qwen"
+            ]
+          ]
+        },
+        "same_goal_seed": {
+          "auto": {
+            "Claude": 3,
+            "GPT": 2,
+            "Llama": 1,
+            "Qwen": 3
+          },
+          "auto_leaders": [
+            "Claude",
+            "Qwen"
+          ],
+          "human": {
+            "Claude": 4,
+            "GPT": 5,
+            "Llama": 1,
+            "Qwen": 4
+          },
+          "human_leaders": [
+            "GPT"
+          ],
+          "n": 11,
+          "result": "tie",
+          "reversals": [
+            [
+              "Claude",
+              "GPT"
+            ],
+            [
+              "GPT",
+              "Qwen"
+            ]
+          ]
+        }
+      },
+      "test_tasks": 87,
+      "triage": {
+        "available": {
+          "auto_only": 4,
+          "human_only": 32,
+          "n": 348
+        },
+        "per_seed": [
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 8,
+              "n": 70
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 7,
+              "n": 70
+            },
+            "random": {
+              "auto_only": 1,
+              "human_only": 7,
+              "n": 70
+            },
+            "seed": 271
+          },
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 8,
+              "n": 70
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 6,
+              "n": 70
+            },
+            "random": {
+              "auto_only": 0,
+              "human_only": 7,
+              "n": 70
+            },
+            "seed": 829
+          },
+          {
+            "failures": {
+              "auto_only": 0,
+              "human_only": 5,
+              "n": 70
+            },
+            "flags": {
+              "auto_only": 0,
+              "human_only": 2,
+              "n": 70
+            },
+            "random": {
+              "auto_only": 1,
+              "human_only": 5,
+              "n": 70
+            },
+            "seed": 1297
+          }
+        ]
+      },
+      "unsure_test_records": 0
+    }
+  },
+  "secondary": {
+    "agree": 93,
+    "disagree": 12,
+    "uncertain": 1
+  }
+}
