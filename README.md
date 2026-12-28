@@ -2,7 +2,7 @@
 
 **New agent or returning researcher?** Start with the [28 December checkpoint](HANDOFF.md#resume-from-the-28-december-2026-checkpoint) and [conditional queue](TODO.md). The [specification index](experiments/specifications/README.md) records the designs and prerequisites.
 
-**28 December 2026 · Scientific update.** The [C2 screen](research/curriculum-evidence.md) found no complete, independent comparison across 20 papers. The effect of choosing a training source by its starting score remains unknown. See the [release audit](research/c2-release-audit.md), [offline dashboard](dashboard/index.html) and [next actions](TODO.md).
+**28 December 2026 · Scientific update.** The [C2 screen](research/curriculum-evidence.md) found no complete, independent comparison in the original 20 papers or [four supplementary checks](research/curriculum-evidence.md#supplementary-checks-on-training-choices). The effect of choosing a training source by its starting score remains unknown. See the [release audit](research/c2-release-audit.md), [offline dashboard](dashboard/index.html) and [next actions](TODO.md).
 
 Independent research programme · started 26 December 2026 · first cycle
 

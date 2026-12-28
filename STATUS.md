@@ -1,5 +1,19 @@
 # Status · updated 28 December 2026
 
+## 28 December 2026 IST · Private publication workflow
+
+The [standing instructions](AGENTS.md#publish-every-completed-analysis) now cover every completed analysis across both sessions. This update includes the [four C2 checks](research/curriculum-evidence.md#supplementary-checks-on-training-choices) and the refreshed [reader](dashboard/index.html). The new read-only check flagged a stale HTML reader after an instruction changed. Rebuild with `python -B dashboard/build.py`, then verify with `python -B dashboard/build.py --check` before pushing. See the [handoff](HANDOFF.md) for the paused scientific work.
+
+## 28 December 2026 IST · C2 session reconciliation
+
+The other session's paused checkpoint `78d7ecb` includes the 20-paper screen. Recorded [four supplementary checks](research/curriculum-evidence.md#supplementary-checks-on-training-choices) separately. Nine original pins matched and [four additional release trees](research/c2-release-audit.md#supplementary-releases) are documented. The planning row previously disclosed was Dyeworks avg@3. Public caption claims were visible. No target values from those rows used, no reserved cases, no protocol change and no new study. The two CUA-Gym pooled totals recomputed to approximately 23,040 and 61,440 GPU-hours. Individual source costs remain unknown.
+
+Updated the [registry](research/paper-registry.md), [sources](references/sources.md), [decision](DECISIONS.md), [H5](hypotheses/register.md), [plan](RESEARCH_PLAN.md), [coordination](COORDINATION.md), [entry point](HANDOFF.md) and [queue](TODO.md). The pause remains in effect. No experimental reruns were needed for a documentation update. No model inference, delegated work, purchases, customer contact or publication.
+
+**Local checks.** Matched 24 distinct paper IDs to the registry (9 + 4 + 7 original, 4 supplementary) and 14 + 4 direct GitHub snapshots, excluding two setup links. All 145 experiment files and the commercial comparison matched the paused commit byte for byte. From this directory, verify with `git diff --exit-code 78d7ecb -- experiments/ market/three-direction-screen.md` and check for untracked additions with `git status --short -- experiments/ market/three-direction-screen.md`. Use the per-command Git option in the handoff if needed. The earlier 142-file digest also matched.
+
+Validated paths and tables in 100 tracked Markdown files and parsed 66 Python files without running the experiments. Rebuilt with `python -B dashboard/build.py` using the existing user-installed Markdown renderer. Verified links and section anchors in 172 offline reader files. All four embedded downloads matched their local reports. The checks cover local navigation and content, without a fresh browser test or a complete retest of external URLs. No dependencies installed. At this checkpoint the notes and dashboard were still local.
+
 ## 28 December 2026 IST · Documentation handoff
 
 The owner paused work after the [research checkpoint](https://github.com/Harshil-Gupta/frontier-ai-research/commit/c1352345a885fc389b8511090bc9b6e2ccb3c10e). All 209 tracked paths, modes and Git object IDs matched private GitHub at that commit. Anonymous access returned 404 and the source machine's backup verified. The [handoff table](HANDOFF.md#resume-from-the-28-december-2026-checkpoint) now collects the findings, exposure limits, remaining uncertainties and evidence needed to resume. The [README](README.md) and [queue](TODO.md) point to it. Rebuilt the offline dashboard and checked local links and protected file hashes. This documentation update required no experiment reruns, inference or workers.

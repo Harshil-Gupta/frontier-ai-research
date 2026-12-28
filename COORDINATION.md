@@ -1,5 +1,7 @@
 # Shared brief for the two Codex sessions
 
+**28 December 2026 IST · Reconciled at `78d7ecb`.** The lead preserved the paused checkpoint and recorded [four supplementary checks](research/curriculum-evidence.md#supplementary-checks-on-training-choices). No active assignments. Keep the [resume conditions](HANDOFF.md#resume-from-the-28-december-2026-checkpoint) and [delegation policy](AGENTS.md) in force.
+
 **28 December 2026 IST · C2 follow-up.** Lead completed the [evidence review](research/curriculum-evidence.md) and [release checks](research/c2-release-audit.md) without parallel assignments or worker dispatch. Consult the [live queue](TODO.md) before reopening. The commercial and gateway tracks remain separate.
 
 **28 December 2026 IST.** Lead owns C2 metadata screening, research notes, eligibility specification and trackers. The earlier split is complete. No parallel scoring or worker assignment. Follow the [mandatory delegation policy](AGENTS.md) and [live queue](TODO.md). Preserve the separate gateway work and commercial review.
@@ -24,4 +26,4 @@ Own `experiments/reward-transfer/`, research notes, study specifications, indepe
 
 **Handoff received, 27 December 2026 IST.** The second session marked its [commercial screen](market/three-direction-screen.md) complete at 21:44 IST. Its file stays with its author. The lead has integrated that review into the [decision memo](reports/decision-memo.md), added [first-party reports](market/customer-evidence.md) separately and owns the technical comparisons. Use [TODO](TODO.md) for the next open assignment. Announce a new division of work here before changing owners.
 
-Public sources and small local CPU checks only. No outreach, purchases, provider calls, account changes, disclosure of raw data, private configuration or employer data, deployment or publishing. No changes outside this research project. Preserve other sessions’ inference integration and completed runs. No secrets or private files in handoff notes.
+Public sources and small local CPU checks only. No outreach, purchases, provider calls, account changes, disclosure of raw data, private configuration or employer data, deployment or public release. The lead [updates the dashboard and pushes each completed analysis](AGENTS.md#publish-every-completed-analysis) to the private repository. Report finished work to the lead before publication. No changes outside this research project. Preserve other sessions’ inference integration and completed runs. No secrets or private files in handoff notes.

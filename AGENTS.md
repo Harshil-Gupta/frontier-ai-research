@@ -30,3 +30,12 @@ Start at [HANDOFF.md](HANDOFF.md). Read [README](README.md), [current status](ST
 3. Put the first unfinished action, file path, expected output and stop condition in [TODO.md](TODO.md). Keep blocked actions separate. Update [HANDOFF.md](HANDOFF.md) if the entry point, workflow or resume instructions changed.
 4. Record material decisions and what could reverse them in [DECISIONS.md](DECISIONS.md). Update [the source index](references/sources.md) for new evidence or study records. Update the plan if the order of work changes. Do not invent activity for unchanged sections.
 5. Verify changed links and rerun relevant checks. Summarize touched files and uncertainties for the next agent. In parallel work, each contributor returns these notes to the coordinator, who updates shared trackers once.
+
+## Publish every completed analysis
+
+The owner authorizes publication of each completed analysis and its refreshed dashboard to the existing **private** [frontier-ai-research repository](https://github.com/Harshil-Gupta/frontier-ai-research) on `origin/main`. This includes negative results, corrections and inconclusive reviews. The lead handles publication for both sessions. The scientific pause and restrictions on public release, deployment, external messages and spending still apply.
+
+1. Finish the handoff checklist above. Add a dated `##` entry in `STATUS.md` for the analysis with the finding, limitations, next action and a link to the evidence. Keep the day's dashboard summary current if one is defined in `dashboard/build.py`.
+2. From the project directory run `python -B dashboard/build.py` and `python -B dashboard/build.py --check`. Inspect the daily report, combined report and offline reader. Repeat after any edits. The reader embeds project Markdown and linked files. Exclude private, untracked and unrelated work from the published snapshot, including other sessions' unfinished edits.
+3. Confirm the private destination and fetch `origin`. Review the diff, stage only the analysis, trackers and matching dashboard outputs, then commit them together. Push with `git push origin HEAD:main` and verify that `git ls-remote origin refs/heads/main` matches `git rev-parse HEAD`. Never force-push or change visibility. Preserve concurrent work and rebuild after integrating changes.
+4. Report the verified commit and dashboard link. If blocked, preserve the work locally and state what remains unpublished. A local build alone does not complete publication.

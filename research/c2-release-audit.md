@@ -2,7 +2,7 @@
 
 28 December 2026 IST · [Selection requirements](../experiments/specifications/c2-evidence-screen.md) · [Decisions by paper](curriculum-evidence.md) · [Version registry](paper-registry.md)
 
-Each repository link freezes the public tree inspected on 28 December in India. Dates are commit dates in UTC. These identifiers establish what was available to inspect. They cannot establish which build produced the published runs. Checks used public file listings, documentation and selected recipe fields. No downloaded code was executed. The earlier session's reported pins were unavailable in the project and were checked afresh.
+Each repository link freezes the public tree inspected on 28 December in India. Dates are commit dates in UTC. These identifiers establish what was available to inspect. They cannot establish which build produced the published runs. Checks used public file listings, documentation and selected recipe fields. No downloaded code was executed. The original audit reconstructed the earlier session's pins independently. See [reconciliation](#supplementary-releases).
 
 ## Games and agents
 
@@ -46,9 +46,22 @@ Confidence is high for the named revisions and the statements attributed to each
 | [Witness release](https://github.com/fleet-ai/witnessbench/blob/01169746652e4a2bb0d614dd252e105de33ee5c8/README.md) · 17 Dec 2026 | The [common file](https://github.com/fleet-ai/witnessbench/blob/01169746652e4a2bb0d614dd252e105de33ee5c8/configs/rl_common.yaml) sets seed 42, batch 22 and eight samples per prompt. Both model configurations exist. [Appendix A.3](https://arxiv.org/html/2609.32208v1) reports about 119 hours on eight B300s for 30 steps at 27B. The [release guide](https://github.com/fleet-ai/witnessbench/blob/01169746652e4a2bb0d614dd252e105de33ee5c8/README.md#L165-L171) reports about 45 hours for that nominal scale. It links a [Miles revision](https://github.com/radixark/miles/commit/cd464a1c4c91546ea43abb2233b97bc1bc90eb97) and separately [documents v2 observations](https://github.com/fleet-ai/witnessbench/blob/01169746652e4a2bb0d614dd252e105de33ee5c8/README.md#L219-L225) versus v1 in the paper. Exact runtime causes are unknown. Do not substitute times or combine scores. No request for access or evaluation. |
 | [Omni-Thinker v3](https://arxiv.org/html/2507.14783v3) and [Local Conflict v2](https://arxiv.org/html/2606.02398v2) · inspected 28 Dec 2026 | Data and framework links in the manuscripts do not establish per-source training logs for the missing starts. Stopped at the design exclusions in the evidence table. |
 
+## Supplementary releases
+
+28 December 2026 IST · [Four related comparisons](curriculum-evidence.md#supplementary-checks-on-training-choices). The original review's 14 repository snapshots are unchanged. This supplement adds four dated GitHub trees for three papers. File listings were complete according to the GitHub tree responses. The checks cover metadata and selected documentation, with no downloaded code executed. Absence of an identifiable run record in these checks cannot establish that the authors never performed a run.
+
+| Artifact and UTC commit date | What was established |
+|---|---|
+| [TAC single-domain launcher](https://github.com/YangYongJin/transfer-aware-curriculum/blob/26c4150db34c29255c8ce7c554c983f97f233aae/scripts/train/train_random_singledomain.sh) · 25 Jun 2026 | Names Qwen3-4B-Base. The tree also includes random and adaptive launchers. No verified mapping from the single-domain example to Figure 1 or to two completed, matched single-domain sweeps. |
+| [State2State](https://github.com/THUNLP-MT/State2State/tree/a866f6b1ce9c43d56f71e241d2afe4b63129b65d) · 5 Aug 2026 | The pinned tree lists one README. It supplies no separate run files to resolve which mid-training comparisons were repeated at each scale. |
+| [CUA-Gym](https://github.com/xlang-ai/CUA-Gym/tree/1e50b797200f8afd6f11ca8e3ee04412de97b0f2) · 26 May 2026 and [CUA-Gym-Hub](https://github.com/xlang-ai/CUA-Gym-Hub/tree/3b1ab93b141bd2fd141ea30a2fb7f6a5bf5012b1) · 9 Jul 2026 | The project describes [the full dataset](https://huggingface.co/datasets/xlangai/CUA-Gym) of 32,112 tuples. The Hub tree includes mock websites. The [paper's §3.1](https://arxiv.org/html/2605.25624v2) gives the smaller training sample and 3,578 warm-up trajectories. Neither a site's files nor the number of dataset entries identifies a completed single-site RL arm. |
+| [RITE v2](https://arxiv.org/abs/2510.11184v2) · checked 28 Dec | No author run archive verified in the manuscript and title search. No repository attributed or counted. |
+
+**Reconciliation.** The earlier session's 11 GitHub revisions are now accounted for. Nine matched the original audit exactly (CAST, GamingAgent, Orak, Reasoning Gym, AgentGym-RL, Hu, M2RL, Reasoning360 and Yu Li). The other two are TAC and State2State above. The two CUA-Gym snapshots were checked separately. Do not double-count papers, revisions or setup dependencies.
+
 ## Search and verification
 
-The [20 decisions](curriculum-evidence.md) count each study once across manuscript versions, paper appendices, runs and repositories. The 14 inspected repository trees include the competition benchmark. The two additional upstream revision links for AgentGym and Miles are setup references. The earlier session's exact pin list was unavailable.
+The [20 decisions](curriculum-evidence.md) count each study once across manuscript versions, paper appendices, runs and repositories. The 14 inspected repository trees include the competition benchmark. The two additional upstream revision links for AgentGym and Miles are setup references. The later supplement is counted separately.
 
 The first pass covered game and agent training. For the continuation, I searched arXiv titles and full text for cross-domain RL, training on individual games, transfer matrices, specialist versus generalist training, cross-task selection and RLVR costs. I also checked December 2026 cs.AI, cs.CL and cs.LG title listings for the planning study. I followed original paper links, author pages, conference proceedings, GitHub release trees and Hugging Face cards. Study counts describe this targeted review. They do not estimate how often a suitable release exists.
 

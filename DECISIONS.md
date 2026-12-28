@@ -1,5 +1,13 @@
 # Decision record
 
+## 28 December 2026 · Publish the dashboard with each analysis
+
+The owner requested publication after each analysis. The lead publishes findings, updated trackers and the offline dashboard together to the [existing private repository](https://github.com/Harshil-Gupta/frontier-ai-research). Follow the [project checklist](AGENTS.md#publish-every-completed-analysis). Public hosting would require a separate decision.
+
+## 28 December 2026 · Keep comparisons of different training decisions separate
+
+The [supplement](research/curriculum-evidence.md#supplementary-checks-on-training-choices) changes no eligibility decision. A mixture's breadth, an objective within one source and an online schedule each vary a different choice. CUA-Gym documents the expense of running a finer comparison. Equally dividing its pooled bill across environments cannot recover what separate runs would cost. Preserve the pause and the [original eligibility criteria](experiments/specifications/c2-evidence-screen.md). Reconsider H5 only on a fixed menu with a clear change in the leading source, paired controls, selection-inclusive costs and unseen independent tests.
+
 ## 28 December 2026 · Compare the original grader with itself
 
 For [previously graded work](research/benchmarks.md#what-the-fixed-outputs-establish), check the same saved submission with the same verifier before attributing a disagreement to a missing requirement. Keep missing evidence and instability separate. Reopen H2 when a residual error affects a documented decision with independent evidence. Neither [selected disputes](research/benchmarks.md#what-a-public-defect-archive-can-establish) nor a review confined to changed scores supplies the pass and failure coverage required for N4. Existing results and protocols stand.

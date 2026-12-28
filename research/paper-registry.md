@@ -1,5 +1,15 @@
 # Paper registry for agent learning and verification
 
+## Supplementary material for C2
+
+28 December 2026 IST · [Eligibility and exposure](curriculum-evidence.md#supplementary-checks-on-training-choices) · [Release audit](c2-release-audit.md#supplementary-releases). Three additions plus the existing Yang et al. entry below. Read the indicated sections for design and resource claims. These are manuscript versions, with peer review unverified here. Confidence is medium for the reported designs and low for inferences about unlisted runs.
+
+| Paper and revision | Evidence reviewed and missing comparison |
+|---|---|
+| Xuanyu Lei et al., [State2State: Environment-Derived Mid-Training for LLM Agents](https://arxiv.org/abs/2608.04934v1), 5 Aug 2026 v1, work in progress | §§4.1–4.3 and 5.4, Tables 1 and 5 labels. Varying the objective on ScienceWorld holds the source fixed. Need other source environments under the same objective. |
+| Zhengyu Chen et al., [Reinforcement Learning for Tool-Integrated Interleaved Thinking towards Cross-Domain Generalization](https://arxiv.org/abs/2510.11184v2), 7 Jan 2026 v2, preprint | §§5.1–5.2, baseline definitions and input filters. Two model sizes use math. Separate costed sources would be required to test selection. |
+| Bowen Wang et al., [CUA-Gym: Scaling Verifiable Training Environments and Tasks for Computer-Use Agents](https://arxiv.org/abs/2605.25624v2), 8 Jun 2026 v2, preprint | §§3.1, 4.2 and C.4.1–3. Pooled RL and a smaller teacher-distillation comparison. The reported GPU-hours apply to full RL runs. Individual choice costs remain unknown. |
+
 ## 28 December 2026 · C2 additional transfer studies
 
 [Design, exposure and eligibility](curriculum-evidence.md#additional-transfer-studies) · [Release details](c2-release-audit.md#additional-transfer-studies). Dates identify the inspected manuscripts. Preprint indicates the evidence used here where a peer-reviewed version was not verified.
@@ -41,7 +51,7 @@
 ## 28 December - Training source and online curriculum evidence
 
 - Yu Wang et al., [CAST: Game Solvers as Turn-Level Teachers for LLM Agents](https://arxiv.org/abs/2607.25308), 28 July 2026. Preprint, venue unverified. Read sections 3.1-3.3, Tables 1-2 and appendix B.2. Medium confidence in the reported comparison. [C1 data, replication requirements and local arithmetic](../experiments/source-choice/results.md). Unequal source budgets prevent a cost conclusion.
-- Yongjin Yang et al., [Transferability for General Reasoning: An Automated Curriculum for Multi-Domain RLVR](https://arxiv.org/abs/2606.25178), 23 June 2026. Preprint, venue unverified. Read sections 3-4, Table 1 and appendix C.2. Medium confidence in the within-study comparison. [Timing caveat and scope](curriculum-evidence.md).
+- Yongjin Yang et al., [Transferability for General Reasoning: An Automated Curriculum for Multi-Domain RLVR](https://arxiv.org/abs/2606.25178), 23 June 2026, [v2 revised 27 June](https://arxiv.org/abs/2606.25178v2). Preprint, venue unverified. Read sections 3-4, Table 1 and appendix C.2. Medium confidence in the within-study comparison. [Timing caveat and scope](curriculum-evidence.md). For [C2](curriculum-evidence.md#supplementary-checks-on-training-choices), checked Figure 1, §4.1, the seed description and the single-domain example separately.
 
 ## 28 December 2026 - Multi-environment selection
 

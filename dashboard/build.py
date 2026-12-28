@@ -1,4 +1,5 @@
-"""Build an offline journal from public project trackers. Run with python -B build.py."""
+"""Build the offline journal, or use --check to detect stale files without writing."""
+import argparse
 from pathlib import Path
 from datetime import datetime, date
 from html import escape
@@ -10,6 +11,18 @@ from collections import Counter
 
 here = Path(__file__).resolve().parent
 root = here.parent
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--check', action='store_true', help='fail if a dashboard output is missing or stale')
+check = parser.parse_args().check
+
+def output(name, content):
+    path = here / name
+    if check:
+        if not path.is_file() or path.read_text(encoding='utf-8') != content:
+            raise SystemExit(f'Missing or stale {name}. Run python -B dashboard/build.py')
+    else:
+        path.write_text(content, encoding='utf-8')
+
 md = MarkdownIt('commonmark', {'html':False, 'maxNesting':50}).enable('table').disable('image')
 def route(path, anchor=''):
     return '#read/'+quote(path)+('#'+quote(anchor) if anchor else '')
@@ -42,7 +55,7 @@ def render_doc(path, source):
 briefs = {
     '2026-12-28': ('Can starting scores guide training?',
         'In CAST, choosing the game with the biggest training gain left the agent below its starting performance in 6 of 10 decisions. Choosing the strongest starting game always picked Sokoban.',
-        'None of 20 studies could test the rule independently at matched cost. Miconic led both planning models. Two tasks changed order in another study, but three other choices lacked starting scores.',
+        'The original 20 studies and four supplementary checks leave the benefit unknown. CUA-Gym reports the cost of pooled training. It does not establish the cost of choosing each environment separately.',
         'Reopen C2 when the leader changes across checkpoints on the same menu, every choice has comparable costs including selection, and independent tests remain unseen. The benefit is still unknown.',
         'research/curriculum-evidence.md'),
     '2026-12-27': ('When does a scoring change alter the winner?',
@@ -95,13 +108,13 @@ for i,key in enumerate(sorted(days,reverse=True)):
         cards += f'<details><summary><small>{kind}</small>{escape(t)}</summary><div class="body">{escape(plain(body))}</div><a href="../{name}">Open {name} ↗</a></details>'
     report = re.sub(r'\]\((?![a-z]+:|#|/)', '](../', report)
     reports.append(report)
-    (here/f'{key}.md').write_text(report,encoding='utf-8')
+    output(f'{key}.md', report)
     points = ''.join(f'<div><b>{escape(k)}</b><p>{escape(v)}</p></div>' for k,v in notes)
     articles.append(f'''<article id="d{key}" {"hidden" if i else ""}>
     <div class="line"><strong>{stamp} · IST</strong><a download href="{key}.md">Download day ↓</a></div>
     <h1>{escape(title)}</h1><section>{points}<a href="../{link}">Read the research ↗</a></section>
     <h2>Daily record <em>{len(records)}</em></h2>{cards}</article>''')
-(here/'report.md').write_text('# Frontier AI research · daily reports\n\n'+'\n---\n\n'.join(reports),encoding='utf-8')
+output('report.md', '# Frontier AI research · daily reports\n\n'+'\n---\n\n'.join(reports))
 documents = {p for p in root.rglob('*.md') if p.resolve()==p and not any(
     x.startswith('.') or x in ('node_modules','__pycache__') for x in p.relative_to(root).parts)}
 for p in list(documents):
@@ -125,5 +138,5 @@ exports['report.md'] = (here/'report.md').read_text(encoding='utf-8')
 page = page.replace('/*reports*/',json.dumps(exports).replace('<',r'\u003c'))
 page = page.replace('<!--dates-->',''.join(nav)).replace('<!--days-->',''.join(articles))
 page = re.sub(r'href="\.\./([^"]+\.md)"',lambda m:'href="'+route(m[1])+'"',page)
-(here/'index.html').write_text(page,encoding='utf-8')
+output('index.html', page)
 print(len(days),'days,',sum(map(len,days.values())),'records')

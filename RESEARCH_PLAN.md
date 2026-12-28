@@ -1,6 +1,6 @@
 # Working plan · started 26 December 2026
 
-**28 December 2026 · C2.** [C1](experiments/source-choice/results.md) is complete. All [20 papers](research/curriculum-evidence.md) remain descriptive after [release checks](research/c2-release-audit.md). Follow [the queue](TODO.md) for any new release. No new training or external inference.
+**28 December 2026 · C2.** [C1](experiments/source-choice/results.md) is complete. The [original 20 studies](research/curriculum-evidence.md) and [four supplementary checks](research/curriculum-evidence.md#supplementary-checks-on-training-choices) remain descriptive after [release checks](research/c2-release-audit.md). Follow [the queue](TODO.md) for any new release. No new training or external inference.
 
 **28 December · Earlier scientific priority C.** The [bounded source-choice check](experiments/source-choice/protocol.md) is complete. Keep the commercial question separate. Require matched costs and fresh targets before predictor development.
 

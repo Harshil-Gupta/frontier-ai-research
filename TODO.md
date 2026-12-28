@@ -2,13 +2,13 @@
 
 **Paused at the owner's request.** On resumption, use the [handoff table](HANDOFF.md#resume-from-the-28-december-2026-checkpoint) to match new evidence to a question. Start with [post-review acceptance](#conditional-commercial-and-simulation-work) if a new account is available. C2 screening and offline verification are complete.
 
-## Private delivery complete
+## After every analysis
 
-The [private GitHub repository](https://github.com/Harshil-Gupta/frontier-ai-research) is connected as `origin`. The complete project is on `main`. See [handoff](HANDOFF.md) for synchronization and offline verification. Private caches and local secrets remain outside Git.
+Follow the [publication checklist](AGENTS.md#publish-every-completed-analysis). Refresh and verify the [dashboard](dashboard/index.html), then push it with the findings to [private main](https://github.com/Harshil-Gupta/frontier-ai-research/tree/main). Confirm the remote commit. The research pause remains in place.
 
 ## Scientific work after C2
 
-**Screen complete, 28 December 2026.** None of [20 papers](research/curriculum-evidence.md) meets all [C2 requirements](experiments/specifications/c2-evidence-screen.md). No unblocked experiment remains. No new release means stop.
+**C2 closed, 28 December 2026.** The [original 20 papers](research/curriculum-evidence.md) and [four supplementary checks](research/curriculum-evidence.md#supplementary-checks-on-training-choices) leave no eligible panel. The checks include TAC, State2State, RITE and CUA-Gym. Do not repeat these searches or divide pooled costs among sources. Without new evidence, stop.
 
 1. **First conditional action.** When a genuinely new paper, revision or run archive appears, compare it with the [registry](research/paper-registry.md) and [pinned releases](research/c2-release-audit.md). Record a dated row or version update in `research/curriculum-evidence.md`. Include exposure, checkpoints, generators, all pre-training source values, precision, denominator, uncertainty, top choice, unchanged controls, target independence, all individual arms, paired seeds, actual time to a fixed target and measured costs including selection. Link the release and record access limits.
 2. Stop before extracting target results if a condition fails. Keep a partial ordering, tie or previously exposed comparison descriptive. Do not trim the menu or fit another rule on [C1](experiments/source-choice/results.md).

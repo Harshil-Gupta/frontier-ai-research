@@ -6,7 +6,7 @@
 In CAST, choosing the game with the biggest training gain left the agent below its starting performance in 6 of 10 decisions. Choosing the strongest starting game always picked Sokoban.
 
 ## Evidence and limits
-None of 20 studies could test the rule independently at matched cost. Miconic led both planning models. Two tasks changed order in another study, but three other choices lacked starting scores.
+The original 20 studies and four supplementary checks leave the benefit unknown. CUA-Gym reports the cost of pooled training. It does not establish the cost of choosing each environment separately.
 
 ## Next question
 Reopen C2 when the leader changes across checkpoints on the same menu, every choice has comparable costs including selection, and independent tests remain unseen. The benefit is still unknown.
@@ -14,6 +14,20 @@ Reopen C2 when the leader changes across checkpoints on the same menu, every cho
 Source in project folder — research/curriculum-evidence.md
 
 ## Daily record
+
+### Activity · Private publication workflow (STATUS.md)
+
+The [standing instructions](../AGENTS.md#publish-every-completed-analysis) now cover every completed analysis across both sessions. This update includes the [four C2 checks](../research/curriculum-evidence.md#supplementary-checks-on-training-choices) and the refreshed [reader](../dashboard/index.html). The new read-only check flagged a stale HTML reader after an instruction changed. Rebuild with `python -B dashboard/build.py`, then verify with `python -B dashboard/build.py --check` before pushing. See the [handoff](../HANDOFF.md) for the paused scientific work.
+
+### Activity · C2 session reconciliation (STATUS.md)
+
+The other session's paused checkpoint `78d7ecb` includes the 20-paper screen. Recorded [four supplementary checks](../research/curriculum-evidence.md#supplementary-checks-on-training-choices) separately. Nine original pins matched and [four additional release trees](../research/c2-release-audit.md#supplementary-releases) are documented. The planning row previously disclosed was Dyeworks avg@3. Public caption claims were visible. No target values from those rows used, no reserved cases, no protocol change and no new study. The two CUA-Gym pooled totals recomputed to approximately 23,040 and 61,440 GPU-hours. Individual source costs remain unknown.
+
+Updated the [registry](../research/paper-registry.md), [sources](../references/sources.md), [decision](../DECISIONS.md), [H5](../hypotheses/register.md), [plan](../RESEARCH_PLAN.md), [coordination](../COORDINATION.md), [entry point](../HANDOFF.md) and [queue](../TODO.md). The pause remains in effect. No experimental reruns were needed for a documentation update. No model inference, delegated work, purchases, customer contact or publication.
+
+**Local checks.** Matched 24 distinct paper IDs to the registry (9 + 4 + 7 original, 4 supplementary) and 14 + 4 direct GitHub snapshots, excluding two setup links. All 145 experiment files and the commercial comparison matched the paused commit byte for byte. From this directory, verify with `git diff --exit-code 78d7ecb -- experiments/ market/three-direction-screen.md` and check for untracked additions with `git status --short -- experiments/ market/three-direction-screen.md`. Use the per-command Git option in the handoff if needed. The earlier 142-file digest also matched.
+
+Validated paths and tables in 100 tracked Markdown files and parsed 66 Python files without running the experiments. Rebuilt with `python -B dashboard/build.py` using the existing user-installed Markdown renderer. Verified links and section anchors in 172 offline reader files. All four embedded downloads matched their local reports. The checks cover local navigation and content, without a fresh browser test or a complete retest of external URLs. No dependencies installed. At this checkpoint the notes and dashboard were still local.
 
 ### Activity · Documentation handoff (STATUS.md)
 
@@ -120,6 +134,14 @@ Both invocations targeted synthetic route-fixtures v1 via groq:openai/gpt-oss-12
 No model answers received or rejected live. The five route expectations were written independently and checked offline. No listener visible on port 3001. Docker API denied access. Windows denied both global directories. Staged install and repeat install succeeded under a disposable profile inside .local. Unsupported task refused before dispatch. Global discovery and live completion remain unverified.
 
 From the project root run `python -B -m unittest discover -s inference -t .` (28 passed including mocked rejection, fallback, credential isolation and audit checks). Live reproduction only after resolving [blockers](../TODO.md) via `python -B -m inference.worker route-fixtures --confirm-synthetic`. New local links checked.
+
+### Decision · Publish the dashboard with each analysis (DECISIONS.md)
+
+The owner requested publication after each analysis. The lead publishes findings, updated trackers and the offline dashboard together to the [existing private repository](https://github.com/Harshil-Gupta/frontier-ai-research). Follow the [project checklist](../AGENTS.md#publish-every-completed-analysis). Public hosting would require a separate decision.
+
+### Decision · Keep comparisons of different training decisions separate (DECISIONS.md)
+
+The [supplement](../research/curriculum-evidence.md#supplementary-checks-on-training-choices) changes no eligibility decision. A mixture's breadth, an objective within one source and an online schedule each vary a different choice. CUA-Gym documents the expense of running a finer comparison. Equally dividing its pooled bill across environments cannot recover what separate runs would cost. Preserve the pause and the [original eligibility criteria](../experiments/specifications/c2-evidence-screen.md). Reconsider H5 only on a fixed menu with a clear change in the leading source, paired controls, selection-inclusive costs and unseen independent tests.
 
 ### Decision · Compare the original grader with itself (DECISIONS.md)
 
