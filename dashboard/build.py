@@ -53,9 +53,14 @@ def render_doc(path, source):
                 c.attrs.pop('href',None)
     return md.renderer.render(tokens,md.options,{})
 briefs = {
+    '2026-12-29': ('How much did the fallback matter?',
+        'In our four-game Gym-V comparison, the entire 0.30-point average advantage came from one case where the usual training game was unavailable.',
+        'A fixed backup chosen after seeing the results tied the adaptive rule. Only one starting model was compared.',
+        'Choose the backup before testing. Compare the rules again only on fresh, cost-matched evidence.',
+        'research/curriculum-evidence.md'),
     '2026-12-28': ('Can starting scores guide training?',
         'In CAST, choosing the game with the biggest training gain left the agent below its starting performance in 6 of 10 decisions. Choosing the strongest starting game always picked Sokoban.',
-        'The original 20 studies and four supplementary checks leave the benefit unknown. CUA-Gym reports the cost of pooled training. It does not establish the cost of choosing each environment separately.',
+        'The original 20 studies and four supplementary checks leave the benefit unknown. In a separate four-game Gym-V check, the entire 0.30 point edge over fixed Sokoban came from the fallback on one game.',
         'Reopen C2 when the leader changes across checkpoints on the same menu, every choice has comparable costs including selection, and independent tests remain unseen. The benefit is still unknown.',
         'research/curriculum-evidence.md'),
     '2026-12-27': ('When does a scoring change alter the winner?',

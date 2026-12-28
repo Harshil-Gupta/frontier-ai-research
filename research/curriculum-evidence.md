@@ -1,5 +1,39 @@
 # Which generated experiences transfer?
 
+## Gym-V and the fallback choice
+
+28 December 2026 IST. Exploratory arithmetic on an exposed panel requested by the owner. [Registry](paper-registry.md) and [Table 4(b)](https://arxiv.org/html/2603.15432v1#S4.SS3). One baseline vector across four games cannot show a switch between starting models. No fresh evaluation or matched cost comparison. Separate from the original 20 and four supplementary checks.
+
+Exclude the target from training. With the highest eligible initial score, Sokoban wins three times. When Sokoban is the target, Minesweeper wins. A fixed Sokoban rule needs a fallback. Uniform selection among the remaining three reproduces the supplied figure. This convention was inferred after exposure.
+
+| Target | Highest initial gain | Uniform expected gain | Sokoban with uniform fallback |
+|---|---:|---:|---:|
+| FrozenLake | 35.4 | 35.37 | 35.4 |
+| Game2048 | 0.9 | -0.27 | 0.9 |
+| Minesweeper | 5.1 | 5.10 | 5.1 |
+| Sokoban | 9.6 | 8.40 | 8.4 |
+| Equal target mean | 12.75 | 12.15 | 12.45 |
+
+The entire 0.30 gap comes from (9.6 - 8.4) / 4. A fixed priority order of Sokoban then Minesweeper ties exactly. This is a diagnostic equivalence chosen after inspection. A fresh study needs different leaders on identical menus across starts, a frozen fallback, unseen families and measured selection costs. Score units across games may have different practical value.
+
+Reproduce with Python 3 using the printed deltas. Rows train, columns evaluate in table order.
+
+```python
+from statistics import mean
+base = [0.3, 0.2, 1.1, 5.5]
+gain = [[None,-2.7,6.5,8.6],[25.7,None,3.7,7.0],
+        [45.0,1.0,None,9.6],[35.4,0.9,5.1,None]]
+rows = []
+for t in range(4):
+    eligible = [s for s in range(4) if s != t]
+    uniform = mean(gain[s][t] for s in eligible)
+    top = max(eligible, key=base.__getitem__)
+    rows.append((gain[top][t], uniform, gain[3][t] if t != 3 else uniform))
+assert [round(mean(c), 2) for c in zip(*rows)] == [12.75,12.15,12.45]
+```
+
+[AgentGym-RL](https://github.com/WooooDyy/AgentGym-RL) is a metadata lead. The authors list Qwen2.5-3B and 7B across five scenarios. The README alone does not establish a leader switch, full cross-training matrix or costs. Check overlap with Xi before counting it. No target scores recorded for this lead.
+
 ## C2 · Can the leading source change without looking at the target?
 
 28 December 2026 IST · [Eligibility rules](../experiments/specifications/c2-evidence-screen.md) · [C1, already exposed](../experiments/source-choice/results.md) · [Publication and inspection notes](paper-registry.md).

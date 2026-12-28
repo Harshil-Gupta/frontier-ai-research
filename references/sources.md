@@ -1,5 +1,7 @@
 # Source index · updated 28 December 2026
 
+28 December 2026 IST. [Gym-V v1 registry](../research/paper-registry.md#exposed-c2-example) and [comparison plus AgentGym-RL lead](../research/curriculum-evidence.md#gym-v-and-the-fallback-choice).
+
 28 December · [C2 supplement and exposure](../research/curriculum-evidence.md#supplementary-checks-on-training-choices), [four additional repository revisions](../research/c2-release-audit.md#supplementary-releases) and [manuscripts](../research/paper-registry.md#supplementary-material-for-c2). The original study count is unchanged.
 
 28 December · [MultiOn spinout account and Mechanize reporting](../market/competitor-analysis.md#supplier-continuity). Ownership and delivery terms remain open.

@@ -4,7 +4,7 @@
 
 Research paused at the owner's request after commit `c135234`. Start from the latest private `main` including the documentation follow-up. Read [AGENTS.md](AGENTS.md), [README](README.md), [status](STATUS.md), [decisions](DECISIONS.md) and [the queue](TODO.md). The [two-session assignment](COORDINATION.md) is complete. The lead owns shared trackers. All current research questions require fresh evidence.
 
-**C2 follow-up to `78d7ecb`.** The [supplement](research/curriculum-evidence.md#supplementary-checks-on-training-choices) and [release reconciliation](research/c2-release-audit.md#supplementary-releases) leave the pause in place. After every analysis follow the [private publication checklist](AGENTS.md#publish-every-completed-analysis). The lead refreshes the dashboard and publishes the findings and reader together to private `origin/main`.
+**C2 follow-up to `78d7ecb`.** The [supplement](research/curriculum-evidence.md#supplementary-checks-on-training-choices) and [release reconciliation](research/c2-release-audit.md#supplementary-releases) leave the pause in place. After every analysis follow the [private publication checklist](AGENTS.md#publish-every-completed-analysis). The lead refreshes the dashboard and publishes the findings and reader together to private `origin/main`. After each verified push, share the short X draft in chat under the same checklist.
 
 | Question | Where the work stopped | Evidence that would justify the next step |
 |---|---|---|

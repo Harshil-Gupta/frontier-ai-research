@@ -1,5 +1,7 @@
 # Next actions - 28 December 2026
 
+On C2 resumption check [AgentGym-RL](research/curriculum-evidence.md#gym-v-and-the-fallback-choice) against Xi and record metadata in research/c2-release-audit.md. Stop before target outcomes if duplicate or missing any eligibility condition.
+
 **Paused at the owner's request.** On resumption, use the [handoff table](HANDOFF.md#resume-from-the-28-december-2026-checkpoint) to match new evidence to a question. Start with [post-review acceptance](#conditional-commercial-and-simulation-work) if a new account is available. C2 screening and offline verification are complete.
 
 ## After every analysis

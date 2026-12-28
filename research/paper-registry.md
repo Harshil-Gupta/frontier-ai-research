@@ -1,5 +1,9 @@
 # Paper registry for agent learning and verification
 
+## Exposed C2 example
+
+28 December 2026 IST. Meng et al., [Gym-V: A Unified Vision Environment System for Agentic Vision Research](https://arxiv.org/abs/2603.15432v1), 16 March 2026 v1 preprint. Inspected section 4.3 Table 4(b) and accompanying interpretation. High confidence in [four-game arithmetic](curriculum-evidence.md#gym-v-and-the-fallback-choice), low confidence in generalization. One reported baseline vector. Later revisions unassessed.
+
 ## Supplementary material for C2
 
 28 December 2026 IST · [Eligibility and exposure](curriculum-evidence.md#supplementary-checks-on-training-choices) · [Release audit](c2-release-audit.md#supplementary-releases). Three additions plus the existing Yang et al. entry below. Read the indicated sections for design and resource claims. These are manuscript versions, with peer review unverified here. Confidence is medium for the reported designs and low for inferences about unlisted runs.

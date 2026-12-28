@@ -1,12 +1,33 @@
 # Frontier AI research · daily reports
 
+# 29 December 2026 — How much did the fallback matter?
+
+## Finding
+In our four-game Gym-V comparison, the entire 0.30-point average advantage came from one case where the usual training game was unavailable.
+
+## Evidence and limits
+A fixed backup chosen after seeing the results tied the adaptive rule. Only one starting model was compared.
+
+## Next question
+Choose the backup before testing. Compare the rules again only on fresh, cost-matched evidence.
+
+Source in project folder — research/curriculum-evidence.md
+
+## Daily record
+
+### Activity · Gym-V verification and X drafts (STATUS.md)
+
+Checked the [Gym-V calculation](../research/curriculum-evidence.md#gym-v-and-the-fallback-choice) against [Table 4(b)](https://arxiv.org/html/2603.15432v1#S4.SS3). The 0.30-point difference depends entirely on the fallback for Sokoban. A fixed second choice selected after inspection gives a tie. This example cannot establish a general advantage. The [next research action](../TODO.md) remains conditional. The [publication checklist](../AGENTS.md#publish-every-completed-analysis) now includes an X draft in chat after every verified push. No social post sent.
+
+---
+
 # 28 December 2026 — Can starting scores guide training?
 
 ## Finding
 In CAST, choosing the game with the biggest training gain left the agent below its starting performance in 6 of 10 decisions. Choosing the strongest starting game always picked Sokoban.
 
 ## Evidence and limits
-The original 20 studies and four supplementary checks leave the benefit unknown. CUA-Gym reports the cost of pooled training. It does not establish the cost of choosing each environment separately.
+The original 20 studies and four supplementary checks leave the benefit unknown. In a separate four-game Gym-V check, the entire 0.30 point edge over fixed Sokoban came from the fallback on one game.
 
 ## Next question
 Reopen C2 when the leader changes across checkpoints on the same menu, every choice has comparable costs including selection, and independent tests remain unseen. The benefit is still unknown.
@@ -14,6 +35,10 @@ Reopen C2 when the leader changes across checkpoints on the same menu, every cho
 Source in project folder — research/curriculum-evidence.md
 
 ## Daily record
+
+### Activity · Gym-V fallback sensitivity (STATUS.md)
+
+[Exposed four-game check](../research/curriculum-evidence.md#gym-v-and-the-fallback-choice). The 0.30 advantage over fixed Sokoban with uniform fallback comes entirely from one fallback. One start, no replication. Reproduce from the project root with python -B -c "from pathlib import Path; exec(Path('research/curriculum-evidence.md').read_text(encoding='utf8').split(chr(96)*3+'python')[1].split(chr(96)*3)[0])". Arithmetic and dashboard checks passed. No training or live inference. Next check AgentGym-RL metadata on resumption. Private sync blocked by Git metadata permissions, DNS and unverified destination access.
 
 ### Activity · Private publication workflow (STATUS.md)
 

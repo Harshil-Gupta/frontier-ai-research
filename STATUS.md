@@ -1,4 +1,12 @@
-# Status · updated 28 December 2026
+# Status · updated 29 December 2026
+
+## 29 December 2026 IST · Gym-V verification and X drafts
+
+Checked the [Gym-V calculation](research/curriculum-evidence.md#gym-v-and-the-fallback-choice) against [Table 4(b)](https://arxiv.org/html/2603.15432v1#S4.SS3). The 0.30-point difference depends entirely on the fallback for Sokoban. A fixed second choice selected after inspection gives a tie. This example cannot establish a general advantage. The [next research action](TODO.md) remains conditional. The [publication checklist](AGENTS.md#publish-every-completed-analysis) now includes an X draft in chat after every verified push. No social post sent.
+
+## 28 December 2026 IST - Gym-V fallback sensitivity
+
+[Exposed four-game check](research/curriculum-evidence.md#gym-v-and-the-fallback-choice). The 0.30 advantage over fixed Sokoban with uniform fallback comes entirely from one fallback. One start, no replication. Reproduce from the project root with python -B -c "from pathlib import Path; exec(Path('research/curriculum-evidence.md').read_text(encoding='utf8').split(chr(96)*3+'python')[1].split(chr(96)*3)[0])". Arithmetic and dashboard checks passed. No training or live inference. Next check AgentGym-RL metadata on resumption. Private sync blocked by Git metadata permissions, DNS and unverified destination access.
 
 ## 28 December 2026 IST · Private publication workflow
 
