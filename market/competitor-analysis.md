@@ -1,5 +1,25 @@
 # Who already builds agent environments, checks rewards and replays failures?
 
+## Supplier continuity
+
+28 December 2026 IST · Supplements the 26 December observations below.
+
+* **MultiOn.** In an [interview on 30 April 2026](https://www.entrepreneur.com/entrepreneurs/i-turned-down-a-near-million-dollar-job-offer-from-openai), founder Div Garg describes AGI, Inc. as a lab spun out of MultiOn. [AGI's own history](https://theagi.company/about) dates its founding to 2025. Its [beta terms](https://theagi.company/terms) describe internal, noncommercial evaluation. The spinout account does not establish who owns MultiOn, whether old contracts transferred or whether the original API is available.
+* **Mechanize.** [Business Insider in September](https://www.businessinsider.com/google-completes-deal-for-ai-agents-startup-mechanize-2026-9) reports staff moving to Google. [PitchBook on 22 December](https://pitchbook.com/news/articles/ai-acqui-hires-timeline-2026) reports continued operation under new leadership. Both are secondary sources. [Mechanize's release page](https://www.mechanize.work/press-releases/) lists financing and launch announcements. The transaction terms, present ownership and ability to supply new projects remain unverified.
+
+Keep both as research references. Require current terms from the contracting entity before relying on either for delivery or reuse.
+
+## Who sells an audit separately?
+
+28 December 2026 IST · Delphik advertises two vendor arrangements. The [earlier commercial review](three-direction-screen.md) examined the first. Count the provider once.
+
+| Arrangement | Who would pay and what they would receive | What competes with it |
+|---|---|---|
+| [Korean resale channel](https://acceptance-test.posttrain.dev/) | Delphik pays the supplier for a license. It checks samples and deliveries. The supplier owes fixes or replacements for severe defects under the agreement and pays no inspection fee. | A lab can require remediation as part of purchasing tasks. The supplier may still bear labor costs. |
+| [Open Market](https://openmarket.posttrain.dev/about) | Direct sale with free listing and no deal fee. A vendor can pay separately for review of a random draw. Delphik gives the vendor the findings before publishing them with a badge. The vendor cannot edit them. | A supplier can list without a badge and use its own review. A lab can rerun the reference and deliberately incomplete submissions before buying. A public badge could be worth buying for sales reasons even if it saves no rework. |
+
+The [public catalog documentation](https://openmarket.posttrain.dev/llms.txt) links to a [five-task draw](https://posttrain.dev/dataset_draw?n=5). A new audit is possible after 30 days and replaces the previous findings. A vendor changing the public sample keeps the badge. Neither a sample change nor the existence of a badge proves renewal. The [catalog check](customer-evidence.md#vendor-paid-audits) found no published example in the visible listings. The price of an audit remains unknown.
+
 ## P1 alternatives
 
 27 December 2026. [Workflow screen](../reports/decision-memo.md). Capabilities below come from maintainers, vendors or study authors. Limits are inferences to test. No purchasing or benchmarking.

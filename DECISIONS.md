@@ -1,5 +1,13 @@
 # Decision record
 
+## 28 December 2026 · Compare the original grader with itself
+
+For [previously graded work](research/benchmarks.md#what-the-fixed-outputs-establish), check the same saved submission with the same verifier before attributing a disagreement to a missing requirement. Keep missing evidence and instability separate. Reopen H2 when a residual error affects a documented decision with independent evidence. Neither [selected disputes](research/benchmarks.md#what-a-public-defect-archive-can-establish) nor a review confined to changed scores supplies the pass and failure coverage required for N4. Existing results and protocols stand.
+
+## 28 December 2026 · Distinguish public certification from avoiding rework
+
+Keep A conditional. A vendor can [buy an audit separately](market/competitor-analysis.md#who-sells-an-audit-separately) and show findings to prospective customers. [No listing in this snapshot](market/customer-evidence.md#vendor-paid-audits) established a purchase. A verified receipt would change the payment finding. To support prevention, also require repeated decisions after ordinary review, independent resolution and net savings for the payer over the cheapest adequate check. Do not equate a task price with inspection cost or a supplier's loss.
+
 ## 28 December 2026 · Keep the complete research history private
 
 Use the owner's [private repository](https://github.com/Harshil-Gupta/frontier-ai-research) for collaboration and backup. The recorded attempts, working notes and offline dashboard belong together in this history. Any future public release would need a separate review of the files, their embedded copies and their history, including [the aggregate-only rule for B1](experiments/repair-order/AGENTS.md).

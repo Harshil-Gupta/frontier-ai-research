@@ -1,5 +1,11 @@
 # The experiment I would fund with a month of evenings
 
+## 28 December 2026 IST · What did the review change?
+
+**Keep A first for investigation. Hold product work.** [Snorkel sent previously cleared tasks back](../market/customer-evidence.md#tasks-returned-after-review) after checking solvability. [Delphik separately offers vendors a public audit](../market/customer-evidence.md#vendor-paid-audits). These observations come from different workflows. Neither tells us that the same payer faced repeated avoidable losses. A vendor seeking a public badge might be buying credibility even when its own checks are sufficient.
+
+The strongest inexpensive alternative for previously run work is to regrade the saved outputs, including a repeat with the unchanged verifier. In the [Terminal-Bench review](../research/benchmarks.md#what-the-fixed-outputs-establish), 28 of 162 initial differences were attributed to measurement discrepancies. Charging for every difference would reward noise. For an omitted obligation, also test an otherwise valid submission missing just that effect. Count a gain only if the independent owner upholds a different action after these checks and the payer saves enough to cover the review. Two comparable paid batches and a separate commitment remain open. See [next actions](../TODO.md).
+
 ## 27 December 2026 IST · Decide who pays for a wrong reward before building
 
 **My pick is an independent check on a batch of training tasks before a buyer accepts it. Keep it as a research and discovery question. None of the three directions earns a company commitment yet.** Start with the lab's post-training or data quality lead who already buys executable tasks. Find an important defect that survived normal inspection. Show two outcomes the grader confuses, the missing evidence and which decision changes. If the deciding fact is private intent, ask for it or withhold judgment. Generating more tests from the same incomplete description cannot establish that fact.

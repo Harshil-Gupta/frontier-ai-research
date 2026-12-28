@@ -1,4 +1,6 @@
-# Hypotheses and rejection record · reviewed 27 December 2026
+# Hypotheses and rejection record · reviewed 28 December 2026
+
+**28 December 2026 · H2 and N4.** [Returns after review](../market/customer-evidence.md#tasks-returned-after-review) support investigating an acceptance error. [Regrading](../research/benchmarks.md#what-the-fixed-outputs-establish) adds an inexpensive check for existing submissions. Repeat the original verifier on the same artifacts to measure instability. The [public defect collections](../research/benchmarks.md#what-a-public-defect-archive-can-establish) do not establish independently reviewed, routine clean cases. Keep H2 conditional and the N4 replication closed until the [archive conditions](../experiments/specifications/archive-screen.md) are met.
 
 **27 December 2026 · Latest evidence.** Use [the decision memo](../reports/decision-memo.md) and [next comparisons](../experiments/specifications/next-comparisons.md) to interpret H2, H3 and H5. [A1–A4](../experiments/README.md) remain frozen. N4's gains fail [the omission check](../experiments/web-audit/runs/2026-12-27-web-a4/results.md). N1 remains a prerequisite.
 

@@ -1,5 +1,11 @@
 # Source index · updated 28 December 2026
 
+28 December · [MultiOn spinout account and Mechanize reporting](../market/competitor-analysis.md#supplier-continuity). Ownership and delivery terms remain open.
+
+28 December · [Post-review task returns and payment policy](../market/customer-evidence.md#tasks-returned-after-review), [fixed-output regrade](../research/benchmarks.md#what-the-fixed-outputs-establish) and [Task Verification Bench and Open Defect selection rules](../research/benchmarks.md#what-a-public-defect-archive-can-establish). The Terminal-Bench sources overlap.
+
+28 December · [Two Delphik sales arrangements](../market/competitor-analysis.md#who-sells-an-audit-separately) and [public audit flags, counting method and limitations](../market/customer-evidence.md#vendor-paid-audits).
+
 28 December · [C2 additional studies and partial reversal](../research/curriculum-evidence.md#additional-transfer-studies) with [paper versus release settings](../research/c2-release-audit.md#additional-transfer-studies).
 
 28 December · [Game and agent release inventory](../research/c2-release-audit.md#games-and-agents) including source recipes, environment references and access limitations.

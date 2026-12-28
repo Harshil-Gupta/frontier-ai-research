@@ -1,5 +1,23 @@
 # Status · updated 28 December 2026
 
+## 28 December 2026 IST · Private checkpoint
+
+Checked [supplier continuity](market/competitor-analysis.md#supplier-continuity) and updated the [source index](references/sources.md) and [queue](TODO.md). The founder described a spinout. The Mechanize reports remain secondary. No commercial access verified. [Harbor issue 4270](https://github.com/harbor-framework/harbor/issues/4270) was still open. Only [release metadata](https://github.com/harbor-framework/harbor/releases/tag/v0.31.0) was checked for v0.31.0. Current retry behavior remains unverified. No new evidence to reopen D4. Preserved all experiments and the original commercial comparison.
+
+## 28 December 2026 IST · Acceptance and regrading evidence screened
+
+Read the [return and payment accounts](market/customer-evidence.md#tasks-returned-after-review), [4.1 release, Harbor requirements and versioned audit methods](research/benchmarks.md#screening-task-defects-against-acceptance-decisions). Checked 134 + 28 = 162, 134 / 11,550 = 1.16% and 28 / 162 = 17.28%. Verified the four Task Verification Bench method pages against revision `5bb20c2`. This release splits the methodology into four pages. The cached default-branch view used a different organization. The audit and regrade partly cover the same tasks. The public overview displayed defect examples and aggregate results. They are exposed. No individual outcome files inspected, code from those sources executed, holdouts used or new scores calculated.
+
+Updated [hypotheses](hypotheses/register.md), [memo](reports/decision-memo.md), [sources](references/sources.md), [decision](DECISIONS.md), [handoff](HANDOFF.md) and [queue](TODO.md). No post-review payer and repeat loss verified. No new test protocol or implementation. No external inference, worker assignment or outreach.
+
+## 28 December 2026 IST · Vendor audit offer checked
+
+Compared the [resale and direct channels](market/competitor-analysis.md#who-sells-an-audit-separately) and counted flags in Delphik's [public catalog](market/customer-evidence.md#vendor-paid-audits). The full and filtered endpoints agreed on zero badges across 30 listings. An advertised separate service leaves payment, repeat corrections and net savings unverified. No qualifying delivery records, sign-in, sample downloads or outreach. Preserved the other session's comparison. See [sources](references/sources.md), [decision](DECISIONS.md) and [next action](TODO.md).
+
+## 28 December 2026 IST · Saved batch verified offline
+
+On the source machine, `python -B -m inference.verify_batch da2828d0198846c58a1f0a9ee541c903` verified all three synthetic tasks. The hashes, routing fields and aggregate totals matched the earlier record (342.010 ms discovery, 1,538.767 ms completion and 970 tokens including 513 reasoning tokens). This checks the saved records only. The ignored ledger is absent from a fresh clone. No gateway call, worker assignment or experiment. Marked this step complete in the [queue](TODO.md) and [handoff](HANDOFF.md).
+
 ## 28 December 2026 IST · Private GitHub delivery verified
 
 Changed the empty [GitHub repository](https://github.com/Harshil-Gupta/frontier-ai-research) to private at the owner's request before uploading. GitHub returned private visibility. Unauthenticated Git access failed and anonymous API access returned 404. Pushed the original two commits without rewriting them. Local `main` now tracks `origin/main`. The initial tip `0d721fc` and all 209 paths, file modes and object IDs matched the authenticated remote. No secrets, local exports or private input caches were included. The [handoff](HANDOFF.md) and [queue](TODO.md) now reflect the completed transfer. No research results changed and no workers or inference services were used.

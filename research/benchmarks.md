@@ -1,5 +1,41 @@
 # Which agent benchmark would reveal a failure?
 
+## Screening task defects against acceptance decisions
+
+28 December 2026 IST · [Archive criteria](../experiments/specifications/archive-screen.md) and [comparison A](../experiments/specifications/next-comparisons.md). The relevant unit for A is a reviewed task whose final disposition an independent owner can settle. A defect, a disputed claim, a replayed submission and a purchased task can all refer to the same underlying work.
+
+### What the fixed outputs establish
+
+The [9 November release statement](https://www.tbench.ai/news/terminal-bench-4-1) documents regrading saved 4.0 submissions. This is distinct from [registry entry 35](paper-registry.md#regrading-selective-review-and-attribution--27-december-2026), which compared fresh runs on different task versions. [Version 4.1.0](https://github.com/harbor-framework/terminal-bench/releases/tag/v4.1.0) modified 66 tasks. The 63-task CPU subset is separate. [Snorkel's account](https://snorkel.ai/blog/terminal-bench-4-1-hardens-the-verifiers-behind-the-scores/) describes several simultaneous grading and reproducibility changes. There is no isolation of missing obligations.
+
+| Stage | Count | Interpretation |
+|---|---:|---|
+| All 4.0 leaderboard trials | 11,550 | The denominator for impact on the published board. Failed regrades and unavailable artifacts kept the original scores. The successful regrade denominator is unknown here. |
+| Changed on comparison | 162 | 1.40% of the board before manual disposition. |
+| Original score restored | 28 | Reviewers attributed 17.28% of the 162 differences to measurement discrepancies. Counting all discordant pairs as corrections would overstate the accepted changes. |
+| Change retained | 134 | 1.16% of all trials. The team judged these changes consistent with its revisions. This does not identify how many actual customer errors were prevented. |
+
+The authors report that the updated scores of all 35 entries fell inside their respective original 95% intervals. That observation cannot establish statistical equivalence, stable ordering or an unchanged decision at a specific release threshold. No threshold, tie rule, independently verified winner or subsequent deployment decision was established. The reported $116,000 in inference for original submissions measures prior spending. Regrading added $0 in inference, with compute for the verifier and human review still unpriced. There is no demonstrated $116,000 saving.
+
+**Test the cheapest control first.** The team found instability by rerunning its original verifier on saved work. [Harbor's regrade documentation](https://docs.harborframework.com/jobs/regrade) requires a readable trial result and manifest and the retained inputs required by the new verifier. For a future comparison, match the exact source trial, goal, seed and output before scoring. Replay the original verifier against itself. Keep unstable or unavailable cases separate, then adjudicate disagreements and a sample of unchanged decisions independently. Only an upheld, costly change attributable to the missed requirement can count toward A. No new run here.
+
+### What a public defect archive can establish
+
+The [Open Defect collection procedure](https://posttrain.dev/open-defect/how-it-works) groups repeat reports of one cause. Its [README at 1e3c727](https://github.com/delphik-ai/open-defect/blob/1e3c72787646688ce71d2d8f5945e037a2ba84b8/README.md#limits) reports model judgments subject to maintainer decisions and incomplete public coverage. A quiet repository supplies no clean control group. [Fixed cases can feed Task Verification Bench](https://posttrain.dev/open-defect). Avoid double counting them as independent replications.
+
+Delphik's [Task Verification Bench 1.0](https://github.com/delphik-ai/task-verification-bench/tree/5bb20c29ae31b21950bb57fd33b391ee9be75b38#dataset-of-levels-1-and-3) documents the following coverage. We checked the project overview and the four method pages at that revision. Only author-reported aggregates appear here.
+
+| Unit | What was checked | Why it cannot answer A |
+|---|---|---|
+| [1. Finding defects](https://github.com/delphik-ai/task-verification-bench/blob/5bb20c29ae31b21950bb57fd33b391ee9be75b38/docs/LEVEL1.md) | 138 scored labels on 57 tasks from 156 labels on 65 tasks. Maintainer fixes across Terminal-Bench 2.0 to 2.1, 3.0 to 4.0 and 4.0 to 4.1. | Selection starts from known defects. Other pinned tasks without a candidate lack an independently established clean verdict. The last pair overlaps the regrade above. |
+| [2. Judging claims](https://github.com/delphik-ai/task-verification-bench/blob/5bb20c29ae31b21950bb57fd33b391ee9be75b38/docs/LEVEL2.md) | 47 defects and 19 non-defects on 46 tasks. The task author had the final word. At least one of two models had to disagree with that author for inclusion. | Even with both label classes, all 66 claims were selected on disagreement. Agreement cases are missing. This cannot estimate routine error frequency or the gain over ordinary review. |
+| [3. Proving defects](https://github.com/delphik-ai/task-verification-bench/blob/5bb20c29ae31b21950bb57fd33b391ee9be75b38/docs/LEVEL3.md) | Proofs on old and fixed releases for 90 labels on 46 tasks. | This is a subset of Level 1. A reachable counterexample establishes possibility. Its frequency in use and the payer's decision remain unknown. |
+| [4. Checking repairs](https://github.com/delphik-ai/task-verification-bench/blob/5bb20c29ae31b21950bb57fd33b391ee9be75b38/docs/LEVEL4.md) | 36 problems on 33 tasks with 56 defects. Forty derive from Level 3. Prepared submissions check the repair. | The authors describe corrections and exclusions after inspecting patches. Unrepresented regressions can pass. Require fresh independent cases for any new study. |
+
+**Stop at documentation.** No independent acceptance panel, matched clean deliveries or review times established. The leaderboard review covers changed scores. Neither source establishes the independent pass and failure labels on the full sampling frame needed for N4. The [license section](https://github.com/delphik-ai/task-verification-bench/tree/5bb20c29ae31b21950bb57fd33b391ee9be75b38#license) separates code, labels and upstream tasks. Recheck rights before any reuse. Public summaries included recent defect descriptions, a worked example and aggregate scores. Treat those examples as exposed. No task package, per-run labels or proofs were collected or executed. No holdout was reserved.
+
+## Original benchmark survey
+
 Public source review on 26 December 2026. Counts refer to the cited paper or release. Code and documentation were read online. No benchmark was installed, run or independently scored here. License labels below describe the linked repository's code unless specified. Check the selected revision, data, images, external services and embedded tasks separately before reuse.
 
 **First choice for a small offline control** is an original two-tool fixture with AppWorld-style checks for collateral changes and ToolSandbox-style checks for forbidden intermediate events. Both checks can use the same trajectory. A later test on a second implementation could show whether the result depends on one simulator. Start with a scripted user. Add a second actor when the task requires coordination. [Simulation design and evidence](simulation-environments.md) explains how to run that comparison.

@@ -1,5 +1,9 @@
 # Start here when resuming research
 
+**28 December · Private checkpoint.** [Supplier continuity](market/competitor-analysis.md#supplier-continuity) remains unverified for procurement. See [status](STATUS.md) for the Harbor metadata check. Follow the [conditional queue](TODO.md) on new evidence only. The saved offline batch passed.
+
+**28 December 2026 IST · Acceptance evidence screened.** Read the [decision memo](reports/decision-memo.md), [post-review returns](market/customer-evidence.md#tasks-returned-after-review), [vendor audit offer](market/customer-evidence.md#vendor-paid-audits) and [conditional queue](TODO.md). The two accounts do not establish a common payer. Preserve the earlier [commercial review](market/three-direction-screen.md). The [archive screen](research/benchmarks.md#screening-task-defects-against-acceptance-decisions) records overlapping sources, exposure and missing independent judgments. No A, H2 or N4 run is ready.
+
 **28 December 2026 IST · C2 screening complete.** No eligible panel in [20 studies](research/curriculum-evidence.md). The [release audit](research/c2-release-audit.md) and [verification record](STATUS.md) explain what was checked and what was exposed. Resume the [conditional queue](TODO.md) only on new evidence. No C2 experiment was run and no holdout was reserved.
 
 **Private repository.** [Harshil-Gupta/frontier-ai-research](https://github.com/Harshil-Gupta/frontier-ai-research) holds the complete project history on `main`. The initial research and handoff commits are `e02b648` and `0d721fc`. Run `git fetch origin` and `git status --short --branch` before resuming. Use the latest `origin/main`. The working records and dashboard include individual experiment decisions. Keep this history private. The `.env` file, private caches and local exports are excluded.
@@ -16,7 +20,7 @@ Work only in `frontier-ai-research`. The active question is which expensive acce
 
 ## Optional inference tooling
 
-28 December 2026 - Global launcher and skill installed and matched to repository copies. [Groq passed three synthetic tasks](STATUS.md) in normal PowerShell. Restricted shell discovery timed out. Verify the saved batch offline using [the worker contract](inference/README.md). Do not rerun paid or unapproved work. The [research queue](TODO.md) is separate. [New selection evidence](research/curriculum-evidence.md) does not reopen training.
+28 December 2026 - Global launcher and skill installed and matched to repository copies. [Groq passed three synthetic tasks](STATUS.md) in normal PowerShell. Restricted shell discovery timed out. Offline verification is complete. The [saved batch check](inference/README.md) requires the source machine's ignored ledger. No live rerun is due. The [research queue](TODO.md) is separate. [New selection evidence](research/curriculum-evidence.md) does not reopen training.
 
 ## First five minutes
 

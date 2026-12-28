@@ -1,5 +1,27 @@
 # Customer evidence ledger · updated 28 December 2026
 
+## Tasks returned after review
+
+28 December 2026 IST · **A team sent tasks back to authors after routine checks.** The team reports a concrete decision after review. The reports below concern one benchmark across revisions and one separate contributor policy. They supply no pair of paid deliveries.
+
+| Source and stage | Decision and final disposition | Baseline, independent proof, time and payer |
+|---|---|---|
+| [Snorkel, 28 August 2026](https://research.snorkel.ai/thoughts/terminal-bench-4-continuous-qa/) · Terminal-Bench 4.0 | An additional solvability review sent some previously cleared tasks back to authors. The report mentions conflicting requirements and inadequate runtime. The number returned, individual causes and final disposition are unknown. | Static and rubric checks, reference and empty submissions, live and adversarial trials and human review had already run. No independent owner decision, repair time or payer identified. The [release's 19 fixes and eight removals](https://www.tbench.ai/news/terminal-bench-4-0) cover several causes. Neither number is a count of these returns. |
+| [Terminal-Bench, 9 November 2026](https://www.tbench.ai/news/terminal-bench-4-1) · same task set regraded | Maintainers retained 134 score changes and reversed 28 after reviewing 162 differences on saved submissions. They kept old scores on errors or absent artifacts. No reported purchase or deployment reversal. | Replaying the original verifier exposed instability. The team reviewed differences. Independent verdicts on unchanged cases and reviewer time are unknown. Regrading required $0 of new inference. Verification costs and payer remain unknown. |
+| [Shipd, contributor terms §8, 26 November 2026](https://router.shipd.ai/terms) · policy only | Describes conditions under which contributor payments can be withheld or reversed for quality. No actual task rejection or chargeback documented here. | Contributor compensation is different from a lab paying a supplier. Review evidence, labor and amounts for any affected batch are unknown. |
+
+**Practical consequence.** On retained outputs, compare the original grader with itself before crediting a new check. Verify whether any real decision would change after accounting for unstable grades, missing artifacts and independent disagreements. The [denominators and archive limitations](../research/benchmarks.md#screening-task-defects-against-acceptance-decisions) explain why neither regrades nor published defect counts give a customer loss rate. No qualifying paid batch rows added. Apply the [archive stop rule](../experiments/specifications/archive-screen.md).
+
+## Vendor-paid audits
+
+28 December 2026, 11:14 IST · **A supplier can buy an audit separately. No purchase was visible.** Delphik's [Open Market terms](https://openmarket.posttrain.dev/about) distinguish this optional service from the [resale arrangement](competitor-analysis.md#who-sells-an-audit-separately). Listings can go live without inspection.
+
+**Local count of public metadata.** The [catalog](https://openmarket.posttrain.dev/api/om/datasets) returned 30 unique listings under 18 distinct vendor names. Eight listings shared one name. All 30 had `audited=false` and a null `audited_at`. The [audited-only query](https://openmarket.posttrain.dev/api/om/datasets?audited=1) also returned an empty list from the same service. Several listings can represent one seller. Only currently visible datasets are counted. The count says nothing about private orders, audits in progress, how long each listing has been eligible or willingness to pay.
+
+**To repeat the count**, read only the two public lists in the [API description](https://openmarket.posttrain.dev/llms.txt). Check unique `id` values, group by exact `vendor.name`, count audit flags and dates and compare flagged IDs with the filter result. At 05:44:06 UTC both requests returned HTTP 200. SHA-256 of sorted arrays `[id, audited, audited_at]` encoded as one compact UTF-8 JSON array was `ebbb0d0e9a507658ba6e4f6eb6847a371d5b3a26cc2745455bb5d13437cdb73e`. This fingerprints the observed flags only. The live list can change. No account, samples or individual contacts accessed.
+
+**Decision.** A listing, a published audit, a payment and a corrected delivery are four separate events. A seller might pay for a badge to reassure buyers. Require independent evidence of the missed obligation, the acceptance decision, final remedy, time and net cost on two reviewed deliveries before attributing savings. Zero qualifying batch rows. Keep the [existing checklist](three-direction-screen.md) as the first alternative.
+
 ## 28 December 2026 IST - Who pays for a second repair?
 
 [DataRSI's procurement guide, 21 December](https://www.datamining.cloud/en/insights/2026-12-21-task-data-procurement-10-questions.html) recommends contractual sampling and returning a batch after a failed sample. This describes a proposed acceptance process. A sample failure alone cannot establish how many tasks were replaced or whether a supplier absorbed the cost.
