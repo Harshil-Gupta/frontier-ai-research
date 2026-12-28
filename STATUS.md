@@ -1,8 +1,12 @@
 # Status · updated 28 December 2026
 
-## 28 December 2026 IST · Local Git snapshot verified, remote push pending
+## 28 December 2026 IST · Private GitHub delivery verified
 
-The baseline commit `e02b648` captured 209 project files. A local clone of its Git bundle reproduced all 209 files byte for byte with conversion off. Checked Windows conversion separately with Git's checkout filters. All 145 files under `experiments/` and the commercial comparison stayed byte-identical under `.gitattributes`. Other differences were limited to line endings. Verified all project Markdown links to local files, two identical dashboard builds, four matching downloadable reports and desktop and mobile navigation. The protected studies were not rerun. No gateway diagnostics, worker calls or external publication. See the [handoff](HANDOFF.md) for the export path and [delivery queue](TODO.md) for the missing destination.
+Changed the empty [GitHub repository](https://github.com/Harshil-Gupta/frontier-ai-research) to private at the owner's request before uploading. GitHub returned private visibility. Unauthenticated Git access failed and anonymous API access returned 404. Pushed the original two commits without rewriting them. Local `main` now tracks `origin/main`. The initial tip `0d721fc` and all 209 paths, file modes and object IDs matched the authenticated remote. No secrets, local exports or private input caches were included. The [handoff](HANDOFF.md) and [queue](TODO.md) now reflect the completed transfer. No research results changed and no workers or inference services were used.
+
+## 28 December 2026 IST · Earlier local snapshot verified
+
+The baseline commit `e02b648` captured 209 project files. A local clone of its Git bundle reproduced all 209 files byte for byte with conversion off. Checked Windows conversion separately with Git's checkout filters. All 145 files under `experiments/` and the commercial comparison stayed byte-identical under `.gitattributes`. Other differences were limited to line endings. Verified all project Markdown links to local files, two identical dashboard builds, four matching downloadable reports and desktop and mobile navigation. The protected studies were not rerun. No gateway diagnostics, worker calls or external publication. See the [handoff](HANDOFF.md) for the source machine's export path.
 
 ## 28 December 2026 IST · C2 verification and delivery
 
@@ -10,7 +14,7 @@ Closed [C2 evidence screening](research/curriculum-evidence.md) with 0 eligible 
 
 Verified counts of 9, 4 and 7 studies against the [registry](research/paper-registry.md), initial scores and costs against the cited tables, and repository paths against pinned trees. Clarified test counts and distinguished Reasoning Gym's four-GPU example from the paper's total A6000-hours. The public URL check returned 81 successful HEAD responses. GURU's run listing was readable separately, and GIFT's anonymous repository remained inaccessible. All 142 protected experiment files, the eligibility specification and the commercial comparison matched the starting SHA-256 values. Only the two experiment indexes changed. No experimental code or inputs changed.
 
-Updated this [handoff](HANDOFF.md), [decisions](DECISIONS.md), [plan](RESEARCH_PLAN.md), [coordination](COORDINATION.md), [sources](references/sources.md), [indexes](experiments/README.md) and [dashboard](dashboard/index.html). Rebuild the dashboard with `python -B dashboard/build.py` from the project directory. Verified the offline reader on desktop and mobile widths, including navigation to both C2 documents and internal links. Git was initialized inside this project only. The requested push awaits a destination. The snapshot excludes `.env`, `.local/` and bytecode. The two credential-pattern matches were the same localhost rejection fixture in a test and its rendered copy. No global Git configuration change.
+Updated this [handoff](HANDOFF.md), [decisions](DECISIONS.md), [plan](RESEARCH_PLAN.md), [coordination](COORDINATION.md), [sources](references/sources.md), [indexes](experiments/README.md) and [dashboard](dashboard/index.html). Rebuild the dashboard with `python -B dashboard/build.py` from the project directory. Verified the offline reader on desktop and mobile widths, including navigation to both C2 documents and internal links. Git was initialized inside this project only. At that point the destination had yet to be supplied. The snapshot excludes `.env`, `.local/` and bytecode. The two credential-pattern matches were the same localhost rejection fixture in a test and its rendered copy. No global Git configuration change.
 
 ## 28 December 2026 IST · C2 additional comparisons screened
 

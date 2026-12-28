@@ -1,8 +1,8 @@
 # Next actions - 28 December 2026
 
-## Delivery awaiting a destination
+## Private delivery complete
 
-The requested push needs a repository URL. Check local `main` in `frontier-ai-research/` and the [bundle instructions](HANDOFF.md). Use the user-specified destination once supplied. Preserve any existing history. Compare the intended remote branch to the committed tip after pushing. Keep secrets, private caches, local exports and unrelated projects out. No publication or new hosted repository was requested. Do not publish the individual experiment records.
+The [private GitHub repository](https://github.com/Harshil-Gupta/frontier-ai-research) is connected as `origin`. The complete project is on `main`. See [handoff](HANDOFF.md) for synchronization and offline verification. Private caches and local secrets remain outside Git.
 
 ## Scientific work after C2
 

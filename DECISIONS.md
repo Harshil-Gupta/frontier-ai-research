@@ -1,5 +1,9 @@
 # Decision record
 
+## 28 December 2026 · Keep the complete research history private
+
+Use the owner's [private repository](https://github.com/Harshil-Gupta/frontier-ai-research) for collaboration and backup. The recorded attempts, working notes and offline dashboard belong together in this history. Any future public release would need a separate review of the files, their embedded copies and their history, including [the aggregate-only rule for B1](experiments/repair-order/AGENTS.md).
+
 ## 28 December 2026 · C2 eligibility after 20 papers
 
 The [two measured sources in Yu Li et al.](research/curriculum-evidence.md#additional-transfer-studies) change order between Base and Instruct. Three more datasets were separate choices, so the highest source remains unknown. Preserve the full menu. [Release differences](research/c2-release-audit.md#additional-transfer-studies) also preclude silently substituting current recipe settings for observed run costs. Only a documented unique leader switch on a fixed menu, complete costed arms and fresh independent tests can reopen protocol design. This decision concerns identifiability. It does not reject the proposed selector.
