@@ -1,5 +1,7 @@
 # Next actions - 28 December 2026
 
+**Paused at the owner's request.** On resumption, use the [handoff table](HANDOFF.md#resume-from-the-28-december-2026-checkpoint) to match new evidence to a question. Start with [post-review acceptance](#conditional-commercial-and-simulation-work) if a new account is available. C2 screening and offline verification are complete.
+
 ## Private delivery complete
 
 The [private GitHub repository](https://github.com/Harshil-Gupta/frontier-ai-research) is connected as `origin`. The complete project is on `main`. See [handoff](HANDOFF.md) for synchronization and offline verification. Private caches and local secrets remain outside Git.

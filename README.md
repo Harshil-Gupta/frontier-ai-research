@@ -1,12 +1,12 @@
 # Can simulated success predict the better agent?
 
-**New agent or returning researcher?** Start with the [handoff](HANDOFF.md), then the [specification index](experiments/specifications/README.md).
+**New agent or returning researcher?** Start with the [28 December checkpoint](HANDOFF.md#resume-from-the-28-december-2026-checkpoint) and [conditional queue](TODO.md). The [specification index](experiments/specifications/README.md) records the designs and prerequisites.
 
 **28 December 2026 · Scientific update.** The [C2 screen](research/curriculum-evidence.md) found no complete, independent comparison across 20 papers. The effect of choosing a training source by its starting score remains unknown. See the [release audit](research/c2-release-audit.md), [offline dashboard](dashboard/index.html) and [next actions](TODO.md).
 
 Independent research programme · started 26 December 2026 · first cycle
 
-**Current decision · 27 December 2026.** Investigate whether an independent check on a purchased training task prevents a costly acceptance error after ordinary review. No company commitment. Read [the decision and independent challenge](reports/decision-memo.md), [commercial comparison](market/three-direction-screen.md), [current experiments](experiments/README.md) and [study designs](experiments/specifications/next-comparisons.md). The [coordination brief](COORDINATION.md) records what each session completed.
+**Current decision · 28 December 2026.** Research is paused. The first open question is whether a buyer or supplier repeatedly paid to correct the same missed requirement after routine review. The [evidence ledger](market/customer-evidence.md) documents returns and an audit offer. Costs on two comparable deliveries remain unverified. Read [the decision and independent challenge](reports/decision-memo.md), [commercial comparison](market/three-direction-screen.md), [current experiments](experiments/README.md) and [study designs](experiments/specifications/next-comparisons.md). The [coordination brief](COORDINATION.md) records what each session completed.
 
 The founder is a solo, part-time software and agent systems engineer in India with strengths in distributed systems, reliability, testing and tool integration. Interests include agent learning, RL, simulation and verifiable outcomes. Constraints are limited upfront capital, no assumed proprietary data or lab access, and a strong preference for research with lasting intellectual value. Prior internal outcomes are self-reported background, excluded from research evidence. A previous prototype revealed low enthusiasm for maintaining a product in an uninteresting domain. Repeated customer work must be an explicit fit test.
 

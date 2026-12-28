@@ -1,5 +1,21 @@
 # Start here when resuming research
 
+## Resume from the 28 December 2026 checkpoint
+
+Research paused at the owner's request after commit `c135234`. Start from the latest private `main` including the documentation follow-up. Read [AGENTS.md](AGENTS.md), [README](README.md), [status](STATUS.md), [decisions](DECISIONS.md) and [the queue](TODO.md). The [two-session assignment](COORDINATION.md) is complete. The lead owns shared trackers. All current research questions require fresh evidence.
+
+| Question | Where the work stopped | Evidence that would justify the next step |
+|---|---|---|
+| A · Did review prevent a costly acceptance error? | Snorkel returned previously cleared tasks. Delphik offered vendor audits. Zero of 30 visible listings had an audit badge. Payment and recurrence remain unknown. [Evidence ledger](market/customer-evidence.md) | Look for the same missed obligation on two comparable reviewed deliveries. Record one aggregate row per batch in `market/customer-evidence.md` with the original checks, changed decision, independent resolution, final disposition, payer, time and cost. |
+| H2 and N4 · Can a changed grade be trusted? | Terminal-Bench retained 134 of 162 changes and restored 28. The public dispute set selected cases on disagreement. [Archive review](research/benchmarks.md#screening-task-defects-against-acceptance-decisions) | Require a consequential decision and independent judgments covering changed and unchanged cases. Check whether the original grader reproduces its own scores on identical saved outputs. |
+| B · Which repair should ship? | B1 measured recovery on archived cases. [Repair evidence](research/repair-evidence.md) | Look for recurring expensive attempts, a direct repair baseline and independent fresh cases that can reveal regressions. |
+| C · Which training environment should come first? | In C1 the highest starting score always selected Sokoban. C2 screened 20 studies and checked 14 repository snapshots. [Release audit](research/c2-release-audit.md) | Screen a new release for a unique change of leader across checkpoints, complete arms and comparable costs including selection before viewing target outcomes. Follow the [eligibility rules](experiments/specifications/c2-evidence-screen.md). |
+| H9 · Does zonal failover warrant simulation? | The last check reached Harbor v0.31.0 release metadata and issue 4270. Runtime behavior remains unverified. [Status](STATUS.md) | Require a single documented workload meeting all three [D4 conditions](experiments/specifications/provisioning-screen.md). |
+
+If no qualifying evidence arrives, stop at the recorded decision. Keep exposed examples out of future holdouts. The [discovery guide](discovery/field-guide.md) is unsent. Outreach, spending, training, publication and live diagnostics require separate authorization. Record each milestone using the [project closeout instructions](AGENTS.md).
+
+## Repository and prior work
+
 **28 December · Private checkpoint.** [Supplier continuity](market/competitor-analysis.md#supplier-continuity) remains unverified for procurement. See [status](STATUS.md) for the Harbor metadata check. Follow the [conditional queue](TODO.md) on new evidence only. The saved offline batch passed.
 
 **28 December 2026 IST · Acceptance evidence screened.** Read the [decision memo](reports/decision-memo.md), [post-review returns](market/customer-evidence.md#tasks-returned-after-review), [vendor audit offer](market/customer-evidence.md#vendor-paid-audits) and [conditional queue](TODO.md). The two accounts do not establish a common payer. Preserve the earlier [commercial review](market/three-direction-screen.md). The [archive screen](research/benchmarks.md#screening-task-defects-against-acceptance-decisions) records overlapping sources, exposure and missing independent judgments. No A, H2 or N4 run is ready.
