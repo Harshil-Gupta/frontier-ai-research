@@ -4,6 +4,10 @@
 
 Each repository link freezes the public tree inspected on 28 December in India. Dates are commit dates in UTC. These identifiers establish what was available to inspect. They cannot establish which build produced the published runs. Checks used public file listings, documentation and selected recipe fields. No downloaded code was executed. The original audit reconstructed the earlier session's pins independently. See [reconciliation](#supplementary-releases).
 
+## AgentGym-RL overlap
+
+29 December 2026 IST. The [repository HEAD](https://github.com/WooooDyy/AgentGym-RL/commit/82402a99c62a293735a3f412fb8ac9a600673bc0) matched the full 15 February SHA in the Xi row below. Its [README](https://github.com/WooooDyy/AgentGym-RL/blob/82402a99c62a293735a3f412fb8ac9a600673bc0/README.md) cites [2509.08755](https://arxiv.org/abs/2509.08755), distinct from [Xi's 2603.12011](https://arxiv.org/abs/2603.12011). The duplicate is the code snapshot. Shared code cannot establish shared runs. The README names two model sizes and five scenarios but does not document a unique change in the leading source with denominators and uncertainty or measured selection costs. Stop at metadata. No target scores extracted or new panel counted.
+
 ## Games and agents
 
 Follow-up to the [first nine decisions](curriculum-evidence.md#game-and-agent-comparisons). Inspected paper links, repository file lists and the named guides. The purpose was to find recorded training by source and start, with repeated seeds and attributable costs. No matching ledger verified. These checks add no independent comparisons.

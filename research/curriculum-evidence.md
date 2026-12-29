@@ -32,7 +32,7 @@ for t in range(4):
 assert [round(mean(c), 2) for c in zip(*rows)] == [12.75,12.15,12.45]
 ```
 
-[AgentGym-RL](https://github.com/WooooDyy/AgentGym-RL) is a metadata lead. The authors list Qwen2.5-3B and 7B across five scenarios. The README alone does not establish a leader switch, full cross-training matrix or costs. Check overlap with Xi before counting it. No target scores recorded for this lead.
+29 December 2026. [AgentGym-RL overlap check](c2-release-audit.md#agentgym-rl-overlap) found the same framework revision already checked for Xi. The papers differ. The README leaves the initial leader switch and selection costs unverified. No new eligible panel or target scores recorded.
 
 ## C2 · Can the leading source change without looking at the target?
 

@@ -1,5 +1,21 @@
 # Status · updated 29 December 2026
 
+## 29 December 2026 IST - Full Terminal-Bench archive
+
+[Counted 32,803 trial result files](research/terminal-bench-checks.md#full-archive-count) across 75 submissions. Only Grok CLI had unequal counts across tasks. Its job summaries total 497 trials against 496 files. Stop pending the actual scoring manifest. No score or ranking impact established.
+
+Passed `python -B research/terminal_checks.py --tree` after handling alternate task spellings and API rate limits. Offline checks and a synthetic two-page listing with a job summary passed. Refreshed and checked the dashboard and local links. Docker daemon reachable but no BusyBox image available. No live probe. No new evidence of paid repeat deliveries found. Origin fetched, public visibility confirmed. Private publication remains blocked.
+
+## 29 December 2026 IST - Trial eligibility and framework overlap
+
+[Manifest audit](research/terminal-bench-checks.md#attempt-counts-in-the-issue-3114-sample) found five attempts in all 1,780 submission-task pairs. The validator sets a minimum. The selected sample cannot establish wider prevalence. Close this check pending unselected trial metadata. [AgentGym-RL](research/c2-release-audit.md#agentgym-rl-overlap) repeats the Xi framework snapshot. No target scores collected. Wait for a qualifying new release.
+
+Passed `python -B research/terminal_checks.py --manifest`, offline checks, dashboard build and consistency check. No reward replay or Docker run. Fetch succeeded with a command-local ownership exception. GitHub API still reports public visibility, so publication remains blocked.
+
+## 29 December 2026 IST - Terminal-Bench measurement checks
+
+[Terminal-Bench checks](research/terminal-bench-checks.md). Four synthetic examples matched upstream at 567c989. Unequal attempts can change the appropriate standard error. Check whether submission rules permit them. No public trial replay or live Docker measurement. Docker denied API access. Run `python -B research/terminal_checks.py` for arithmetic and parser checks, which passed. Dashboard build and consistency check passed. Local only. GitHub reported public visibility, Git metadata writes and shell DNS were blocked. No public contribution.
+
 ## 29 December 2026 IST · Gym-V verification and X drafts
 
 Checked the [Gym-V calculation](research/curriculum-evidence.md#gym-v-and-the-fallback-choice) against [Table 4(b)](https://arxiv.org/html/2603.15432v1#S4.SS3). The 0.30-point difference depends entirely on the fallback for Sokoban. A fixed second choice selected after inspection gives a tie. This example cannot establish a general advantage. The [next research action](TODO.md) remains conditional. The [publication checklist](AGENTS.md#publish-every-completed-analysis) now includes an X draft in chat after every verified push. No social post sent.

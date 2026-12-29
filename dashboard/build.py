@@ -53,11 +53,11 @@ def render_doc(path, source):
                 c.attrs.pop('href',None)
     return md.renderer.render(tokens,md.options,{})
 briefs = {
-    '2026-12-29': ('How much did the fallback matter?',
-        'In our four-game Gym-V comparison, the entire 0.30-point average advantage came from one case where the usual training game was unavailable.',
-        'A fixed backup chosen after seeing the results tied the adaptive rule. Only one starting model was compared.',
-        'Choose the backup before testing. Compare the rules again only on fresh, cost-matched evidence.',
-        'research/curriculum-evidence.md'),
+    '2026-12-29': ('Terminal-Bench trial counts and Gym-V fallback',
+        'Of 75 Terminal-Bench 2.0 submission folders, only Grok CLI had uneven counts. We found five results for 38 tasks and six for 51.',
+        'The three job summaries total 497 trials against 496 files. The scored set remains unknown. In Gym-V, one fallback decision explained the full 0.30-point edge.',
+        'Verify which trials counted before estimating score effects. Choose the backup game before testing.',
+        'research/terminal-bench-checks.md'),
     '2026-12-28': ('Can starting scores guide training?',
         'In CAST, choosing the game with the biggest training gain left the agent below its starting performance in 6 of 10 decisions. Choosing the strongest starting game always picked Sokoban.',
         'The original 20 studies and four supplementary checks leave the benefit unknown. In a separate four-game Gym-V check, the entire 0.30 point edge over fixed Sokoban came from the fallback on one game.',

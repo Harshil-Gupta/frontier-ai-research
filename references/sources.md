@@ -1,5 +1,7 @@
 # Source index · updated 28 December 2026
 
+29 December 2026 - [Full Terminal-Bench 2.0 archive and Grok CLI job counts](../research/terminal-bench-checks.md#full-archive-count), [issues 3114 and 3120, validator, Zenodo sample and swap documentation](../research/terminal-bench-checks.md) and [AgentGym-RL revision comparison](../research/c2-release-audit.md#agentgym-rl-overlap).
+
 28 December 2026 IST. [Gym-V v1 registry](../research/paper-registry.md#exposed-c2-example) and [comparison plus AgentGym-RL lead](../research/curriculum-evidence.md#gym-v-and-the-fallback-choice).
 
 28 December · [C2 supplement and exposure](../research/curriculum-evidence.md#supplementary-checks-on-training-choices), [four additional repository revisions](../research/c2-release-audit.md#supplementary-releases) and [manuscripts](../research/paper-registry.md#supplementary-material-for-c2). The original study count is unchanged.

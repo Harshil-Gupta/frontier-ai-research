@@ -1,6 +1,8 @@
 # Next actions - 28 December 2026
 
-On C2 resumption check [AgentGym-RL](research/curriculum-evidence.md#gym-v-and-the-fallback-choice) against Xi and record metadata in research/c2-release-audit.md. Stop before target outcomes if duplicate or missing any eligibility condition.
+**29 December 2026.** [Full archive checked](research/terminal-bench-checks.md#full-archive-count). Resume only with the final scored trial IDs for Grok CLI at 572b2614. Reconcile the 496 files and 497 summary trials in research/terminal-bench-checks.md. Report included counts by task. Stop if eligibility remains unknown or counts balance. The [AgentGym-RL check](research/c2-release-audit.md#agentgym-rl-overlap) is complete.
+
+**Blocked.** Docker is reachable but lacks a trusted local BusyBox image. Publication needs verified private visibility on origin or explicit public release approval. No visibility change authorized.
 
 **Paused at the owner's request.** On resumption, use the [handoff table](HANDOFF.md#resume-from-the-28-december-2026-checkpoint) to match new evidence to a question. Start with [post-review acceptance](#conditional-commercial-and-simulation-work) if a new account is available. C2 screening and offline verification are complete.
 

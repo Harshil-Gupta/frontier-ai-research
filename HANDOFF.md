@@ -1,5 +1,7 @@
 # Start here when resuming research
 
+29 December - [Terminal-Bench checks](research/terminal-bench-checks.md) are separate from the paused studies. See [next steps](TODO.md) before continuing. Do not push to a public destination.
+
 ## Resume from the 28 December 2026 checkpoint
 
 Research paused at the owner's request after commit `c135234`. Start from the latest private `main` including the documentation follow-up. Read [AGENTS.md](AGENTS.md), [README](README.md), [status](STATUS.md), [decisions](DECISIONS.md) and [the queue](TODO.md). The [two-session assignment](COORDINATION.md) is complete. The lead owns shared trackers. All current research questions require fresh evidence.
