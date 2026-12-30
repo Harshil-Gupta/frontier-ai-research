@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What does an agent cost? | Frontier AI Research</title>
+<style>
+body{max-width:860px;margin:auto;padding:4vw 5vw 10vw;color:#172d37;background:#fafbf9;font:17px/1.6 system-ui}
+header{color:#14645a;font-weight:bold;letter-spacing:.07em}h1,h2{line-height:1.15}
+h1{font:clamp(38px,6vw,65px)/1.06 Georgia}h2{margin-top:2em;border-top:1px solid #aac4bd;padding-top:1em}
+a{color:#00685e}table{border-collapse:collapse;font-size:.9em}td,th{padding:.6em;text-align:left;border-bottom:1px solid #ccdcd9;vertical-align:top}
+td:nth-child(2){text-align:right;font-variant-numeric:tabular-nums}th{background:#e3efea}
+pre{overflow:auto;background:#e3efea;padding:1em}code{overflow-wrap:anywhere}
+aside{display:flex;flex-wrap:wrap;gap:1em}aside div{flex:1;background:#123e40;color:white;padding:1em;min-width:130px}
+aside b{display:block;font-size:1.7em;color:#a8e7ce}
+@media(max-width:570px){table{font-size:.78em}td,th{padding:.35em}}
+</style>
+<header>FRONTIER AI RESEARCH &middot; 30 DEC 2026</header>
+<h1>What does an agent cost?</h1>
+<p>Terminal-Bench 4.1 reports a total cost. To compare agents, first check whether it measures recorded usage, a list-price estimate or an actual charge.</p>
+<aside><div><b>7</b>selected submissions</div><div><b>5 of 5</b>token estimates reproduced</div>
+<div><b>2</b>totals checked without full token breakdowns</div></aside>
+<h2>What does the cost field measure?</h2>
+<p>30 December 2026 IST. I selected seven Terminal-Bench 4.1 submissions with public explanations of inference cost, including two from the earlier four-file check. This selection favors corrections and detailed reporting. It cannot establish how common missing costs are.</p>
+<p><a href="https://github.com/harbor-framework/terminal-bench/tree/567c989ec147751f955f5e29f6c2d57a51f636f2/leaderboard/submissions">All seven summaries</a> contain 330 unique trial IDs each and an aggregate cost. None of these ID lists includes per-trial prices. The coverage statements below come from contributors. I checked the arithmetic and saved summaries. I could not independently verify request logs or invoices.</p>
+<table>
+<thead>
+<tr>
+<th>Submission and source</th>
+<th style="text-align:right">Saved USD</th>
+<th>What the contributor counted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/harbor-framework/terminal-bench/pull/2796#issuecomment-6840095733">Inkling</a></td>
+<td style="text-align:right">1,011.52</td>
+<td>Recorded API response costs for 325 rollouts. Five failed before inference.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/harbor-framework/terminal-bench/pull/2841#issuecomment-6904730336">Hy4 Preview</a></td>
+<td style="text-align:right">658.09</td>
+<td>Estimate for 329 attempts. One timeout with unknown usage. The <a href="https://github.com/harbor-framework/terminal-bench/pull/2837#issuecomment-6887297991">original 4.0 run</a> supplied the same inference attempts, so count it once.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/harbor-framework/terminal-bench/pull/2934#issuecomment-7329866950">Qwen4 Max</a></td>
+<td style="text-align:right">1,286.52</td>
+<td>List prices applied to gateway usage including 672 calls missing from two rollout summaries.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/harbor-framework/terminal-bench/pull/2942#issuecomment-7393624026">GLM 5.4</a></td>
+<td style="text-align:right">1,517.82</td>
+<td>Published token rates applied to aggregate usage. Actual routing charges unknown.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/harbor-framework/terminal-bench/pull/2945#issuecomment-7423683225">Amazon Ergo</a></td>
+<td style="text-align:right">1,708.88</td>
+<td>List-price estimate from 77,606 responses. Cache writes were not separately identified.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/harbor-framework/terminal-bench/pull/2977#issuecomment-7566890777">Muse Ember</a></td>
+<td style="text-align:right">33.55</td>
+<td>List-price estimate. Ten trials failed before inference. Contributor reports a promotional charge of $0.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/harbor-framework/terminal-bench/pull/3077#issuecomment-7877544715">Gemini Helium</a></td>
+<td style="text-align:right">742.02</td>
+<td>Original 257 priced trials plus estimates for 73 missing costs.</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="../research/terminal_cost_provenance.py">offline check</a> reproduced five of five available token breakdowns to the cent using the stated rates and rounding once. Inkling and Gemini allowed only a total comparison here. No full per-trial cost ledger was verified. Run <code>python -B research/terminal_cost_provenance.py ../terminal-bench/leaderboard/submissions</code> with the linked revision. The script uses the contributor rates as historical inputs, without assuming current prices.</p>
+<p><strong>Decision.</strong> Do not rank these agents by cost. A documented failure before inference, a promotional waiver and an unpriced timeout have different meanings. Separate usage at common rates from actual charges. Require each trial's usage source, cost basis, price date and missingness reason before comparing like-for-like costs. Preserve unknowns through aggregation.</p>
+<h2>Trial copies and cost coverage</h2>
+<p>30 December 2026 IST. <strong>Keep the two-read result synthetic.</strong> The <a href="https://github.com/harbor-framework/terminal-bench/blob/567c989/leaderboard/SUBMIT.md#L169-L206">submission guide</a> describes a snapshot owned by the leaderboard. <a href="https://github.com/harbor-framework/terminal-bench/blob/567c989/leaderboard/src/leaderboard/ci/clone_trials.py#L63-L94">Promotion</a> replaces the source jobs with copies. The <a href="https://github.com/harbor-framework/terminal-bench/blob/567c989/leaderboard/src/leaderboard/ci/apply.py#L113-L118">apply step</a> checks IDs and preserves resource fields. <a href="https://github.com/harbor-framework/terminal-bench/pull/2975#issuecomment-7565397295">PR 2975</a> shows a 9 December recheck before promotion. No trace here shows a changed set between two reads of a promoted job. A documented copy is not proof of transactional consistency.</p>
+<p><strong>A separate observed correction.</strong> On 20 December <a href="https://github.com/harbor-framework/terminal-bench/commit/f6476be0c030a7611a381da9224c2ded87cb8a1b">commit f6476be</a> changed only three cost fields for Gemini Helium with Antigravity CLI. The <a href="https://github.com/harbor-framework/terminal-bench/blob/567c989/leaderboard/submissions/2026-12-19-4-1-0-gemini-gemini-helium-xhigh-antigravity-cli.json">submission</a> retained 200 successes in 330 trials (60.61%). Estimated cost increased from $600.34 to $742.02, up $141.68 or 23.60% relative to the original. Cost per successful trial rose from $3.0017 to $3.7101.</p>
+<p>The <a href="https://github.com/harbor-framework/terminal-bench/pull/3077#issuecomment-7877544715">contributor</a> reports 73 missing costs (22.12%), including 72 estimated from tokens and one from gateway telemetry. The last estimate reproduces as $6.114819675 using the stated prices and counts. Rounded components sum to $742.01. The author reports rounding once. Individual records, unrounded total and billing were not independently verified. The <a href="https://github.com/harbor-framework/terminal-bench/pull/3077#issuecomment-7877552912">automated check</a> displayed $600.34 against the corrected commit. <a href="https://github.com/harbor-framework/terminal-bench/pull/3075">PR 3075</a> distinguishes full refresh from applying judgments. No evidence the correction was lost at merge.</p>
+<p><strong>Control.</strong> In a convenience sample of four <a href="https://github.com/harbor-framework/terminal-bench/tree/567c989/leaderboard/submissions">4.1 submissions at 567c989</a>, PRs 2977, 3077, 3089 and 3093 each had 330 unique IDs matching the recorded count. Successes of 156, 200, 232 and 229 respectively reproduce the reported percentages to two decimals. These checks cannot establish historical trial identity, reward correctness or the frequency of missing costs. No inference about the separate 2.0 archive.</p>
+<p>Run <a href="../research/terminal_cost_check.py">the offline audit</a> with <code>python -B research/terminal_cost_check.py ../terminal-bench/leaderboard/submissions</code> using that upstream revision. It reads four JSON files. The historical total, missing count and single-trial pricing inputs are transcribed from the linked sources. Report priced, estimated and unknown trial counts separately before comparing cost efficiency. A lower bound from incomplete pricing cannot establish the cheaper agent.</p>
+<p>29 December 2026. Independent contribution preparation. The existing research pause remains in place.</p>
+<h2>Can saved trial IDs reproduce the score?</h2>
+<p>30 December 2026 IST. Separate synthetic check of the <a href="https://github.com/harbor-framework/terminal-bench/blob/567c989/leaderboard/src/leaderboard/core/metrics.py#L193-L234">result writer at 567c989</a>. When the trials field already exists and is non-null, the writer reads trials for metrics and reads again for IDs. The <a href="https://github.com/harbor-framework/terminal-bench/blob/567c989/leaderboard/src/leaderboard/core/hub.py">Hub reader</a> requests latest attempts per job. I did not establish whether a real promotion permits the set to change between reads.</p>
+<p>I ran the upstream scoring module unchanged with a mock replacing Hub access. One invented task had two passes in five attempts on the first read. Replay used the records corresponding to the IDs saved from the second read. All saved scores were 40% with a reported count of five.</p>
+<table>
+<thead>
+<tr>
+<th>Second read</th>
+<th style="text-align:right">IDs saved</th>
+<th style="text-align:right">Replay accuracy</th>
+<th>Same ID set as scoring?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Same records</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">40%</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Reversed order</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">40%</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Replace a failure with another failure</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">40%</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Replace a failure with a success</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">60%</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Append a success</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">50%</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>Matching scores and counts alone cannot certify trial identity. Freezing both reads to the first set preserved agreement. A draft without a trials field read once and saved no IDs. A practical change would derive metrics and IDs from one materialized collection. That would still require consistent pagination and stable reward records for full replay.</p>
+<p>Reproduce with the <a href="../research/terminal_snapshot.py">test</a> from this project root, with a reviewed upstream checkout at 567c989 in the sibling terminal-bench directory. Only leaderboard/src/leaderboard/core/metrics.py is needed in an otherwise empty source tree. Git blob 42e01539e660fe8eea650cb44e029873ef0fe784. Python standard library only.</p>
+<pre><code class="language-powershell">python -B -c &quot;import sys,runpy; sys.path.insert(0,'../terminal-bench/leaderboard/src'); runpy.run_path('research/terminal_snapshot.py',run_name='__main__')&quot;
+</code></pre>
+<p>This tests one function with forced input changes. No live jobs, frequency estimate or historical impact. The 2.0 archive is a separate data source. I could not verify its final scored IDs. Do not attribute the Grok count difference to this mechanism. Require a documented change during a real refresh and corresponding saved outputs before claiming operational impact.</p>
+</html>
