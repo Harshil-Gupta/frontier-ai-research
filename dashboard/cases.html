@@ -1,0 +1,304 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent evaluation and reliability | Harshil Gupta</title>
+<style>
+body{background:#faf9f3;color:#142f34;margin:auto;padding:5vw;max-width:820px;font:17px/1.55 system-ui}
+h1{font:2.5rem/1.15 Georgia;border-top:1px solid #8eaaa4;padding-top:1em}
+a{color:#006459}td,th{padding:.5em;text-align:left;border-bottom:1px solid #bbcfc8}
+table,pre{display:block;overflow:auto}code{overflow-wrap:anywhere}pre{background:#e0efe6;padding:1rem}
+</style><main>
+<article id="index"><h1>Can you trust the winning agent?</h1>
+<p>Harshil Gupta · 30 December 2026 · Agent evaluation and reliability</p>
+<p>Open <a href="#index">cases.html</a> in a browser from a local checkout. The three interactive cases work offline.</p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Evidence</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../dashboard/regrade.html">01 · Would you switch agents?</a></td>
+<td>Reanalysis of published scores</td>
+<td>Pick single-attempt success or four consecutive successes. Only the first criterion changes the banking leader after regrading.</td>
+</tr>
+<tr>
+<td><a href="../dashboard/trial-audit.html">02 · Same count, same attempts?</a></td>
+<td>Eight synthetic checks</td>
+<td>Swap IDs between tasks. Counts still match, but a paired ranking is invalid.</td>
+</tr>
+<tr>
+<td><a href="../dashboard/booking.html">03 · The booking timed out</a></td>
+<td>Analytic model</td>
+<td>Set initial success to 25% and the check cost to 0.10. At a 60% read miss rate, checking ties retrying.</td>
+</tr>
+</tbody>
+</table>
+<h2>Evidence and reproduction</h2>
+<p>Start with the <a href="../experiments/handoff-audit/banking.md">banking scores</a>, <a href="../experiments/handoff-audit/results.md">retail sensitivity analysis</a> and <a href="#screen">follow-up screen</a>. No second matched regrade was verified. The <a href="#trials">trial checker</a> uses invented examples. The <a href="#booking">booking model</a> gives exact expectations under stated assumptions. Neither estimates production error rates.</p>
+<p>Run from the repository root with Python 3, markdown-it-py and Node.js installed. The HTML files are already built.</p>
+<pre><code class="language-console">python -B research/trial_audit.py
+python -B research/test_trial_audit.py
+python -B research/check_regrade_screen.py
+node dashboard/check_booking.cjs
+python -B dashboard/build_cases.py --check
+</code></pre>
+<p>Expect 10 unit tests, 110 commits in the screening log and 2,060,602 combinations of slider settings. To regenerate the reports, run <code>python -B dashboard/build_cases.py</code>.</p>
+</article>
+<article id="trials"><h1>Can a leaderboard change on the same attempts?</h1>
+<p>30 December 2026 IST · Week 3 · Offline engineering check with invented records</p>
+<h2>Coverage review before implementation</h2>
+<table>
+<thead>
+<tr>
+<th>Existing check</th>
+<th>What it establishes</th>
+<th>Remaining question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/harbor-framework/terminal-bench/pull/3075" target="_blank" rel="noopener noreferrer">Terminal-Bench PR 3075</a></td>
+<td>The merged apply path compares sorted live and saved trial IDs before updating a submission. Its regression tests include a replaced trial.</td>
+<td>How do two exported tables across multiple agents compare?</td>
+</tr>
+<tr>
+<td><a href="../research/terminal_snapshot.py">Two-read demonstration</a></td>
+<td>A mocked reader can return different attempts on two reads even when totals agree.</td>
+<td>Does the same ID still belong to the same agent, configuration and task?</td>
+</tr>
+<tr>
+<td><a href="../experiments/handoff-audit/audit.py">Retail audit</a></td>
+<td>Rejects duplicate task/trial slots in one archive, checks a fixed task grid and separates ties from reversals under different scoring assumptions.</td>
+<td>Can arbitrary paired exports distinguish changed judgments from changed membership?</td>
+</tr>
+<tr>
+<td><a href="../experiments/handoff-audit/check_regrade.py">Banking comparison</a></td>
+<td>Compares published scores inside retrieval groups.</td>
+<td>Aggregates cannot establish attempt identity.</td>
+</tr>
+</tbody>
+</table>
+<p>Build only the cross-export check. Keep the upstream scoring and archive readers unchanged. Retire the extra checker if an existing tool handles this contract. The <a href="#screen">follow-up screen</a> did not establish an independent matched regrade.</p>
+<h2>Fixed demonstration design</h2>
+<p>Use two invented agents with one configuration, two tasks and two attempts on each task. Compare counts within each agent, configuration and task against exact attempt matching. Reject repeated IDs within an agent and configuration. Require an unchanged set of keys, valid binary outcomes and equal per-task coverage across agents. Distinct version labels identify the two grading snapshots. Keep individual attempt IDs stable even if a grade changes.</p>
+<p>Eight fixed cases. Accept unchanged rows, reversed row order, a changed judgment creating a tie and two changed judgments swapping unique leaders. Reject an ID replacement, a duplicate replacing another row, a missing row and a swap of IDs between tasks. Report false alarms and misses on these authored examples. Do not infer real-world detection rates. No training, model calls, benchmark execution, hidden data or independent holdout.</p>
+<h2>What the checker caught</h2>
+<p><a href="../dashboard/trial-audit.html">Open the interactive comparison</a>. Counts caught one invalid comparison and missed three. Identity matching caught all four. Neither blocked any of the four valid pairs. The cases were constructed to exercise these branches. This is a software check, with no estimate of error rates in real data.</p>
+<table>
+<thead>
+<tr>
+<th>Only change between exports</th>
+<th>Count check</th>
+<th>Identity check</th>
+<th>Consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>None</td>
+<td>Accept</td>
+<td>Accept</td>
+<td>A remains ahead</td>
+</tr>
+<tr>
+<td>Row order reversed</td>
+<td>Accept</td>
+<td>Accept</td>
+<td>A remains ahead</td>
+</tr>
+<tr>
+<td>A's cancellation ID 4 replaced by 9</td>
+<td>Accept</td>
+<td>Block</td>
+<td>One missing, one added</td>
+</tr>
+<tr>
+<td>A's ID 4 replaced by a second 3</td>
+<td>Accept</td>
+<td>Block</td>
+<td>Duplicate and missing</td>
+</tr>
+<tr>
+<td>Last attempt removed</td>
+<td>Block</td>
+<td>Block</td>
+<td>One missing</td>
+</tr>
+<tr>
+<td>A's IDs 1 and 3 moved between tasks</td>
+<td>Accept</td>
+<td>Block</td>
+<td>Same ID list, different task membership</td>
+</tr>
+<tr>
+<td>One judgment changed</td>
+<td>Accept</td>
+<td>Accept</td>
+<td>B draws level with A at 3/4</td>
+</tr>
+<tr>
+<td>Two judgments changed</td>
+<td>Accept</td>
+<td>Accept</td>
+<td>A falls from 3/4 to 2/4, B rises from 2/4 to 3/4</td>
+</tr>
+</tbody>
+</table>
+<p>The most informative control is the cross-task swap. It preserves every outcome, each task count and even the sorted list of IDs. Matching on task as well as ID catches it. This invented example makes no claim of a live upstream defect.</p>
+<h2>Use the checker</h2>
+<p>Python 3, standard library only. Run from the project root.</p>
+<pre><code class="language-console">python -B research/trial_audit.py
+python -B research/trial_audit.py research/trials-before.csv research/trials-after.csv
+python -B research/test_trial_audit.py
+</code></pre>
+<p>The <a href="../research/trial_audit.py">checker</a> runs eight examples without arguments. With <a href="../research/trials-before.csv">before</a> and <a href="../research/trials-after.csv">after</a> it prints JSON identifying two changed judgments and a strict reversal. The <a href="../research/test_trial_audit.py">tests</a> also cover mixed configurations, ties in both directions, edits that cancel in aggregate, identical incomplete grids across versions with unequal agent coverage, malformed input and CLI exit codes.</p>
+<p>Use UTF-8 CSV with exactly these six headers. Column order is flexible. Keep identifiers as opaque strings. Use synthetic or approved public data. The report includes identifiers.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>version</td>
+<td>One unique snapshot label per file, different between files</td>
+</tr>
+<tr>
+<td>agent</td>
+<td>Stable agent or submission identifier</td>
+</tr>
+<tr>
+<td>config</td>
+<td>Comparison group. Encode benchmark, task version and shared test conditions here</td>
+</tr>
+<tr>
+<td>task</td>
+<td>Stable task identifier</td>
+</tr>
+<tr>
+<td>trial_id</td>
+<td>Unique attempt within agent and configuration. For task-local numbers, use a stable composite identifier from the original export</td>
+</tr>
+<tr>
+<td>outcome</td>
+<td>Binary 0 or 1. Do not fill unknown judgments with zero</td>
+</tr>
+</tbody>
+</table>
+<p>The key order in the JSON is agent, configuration, task, trial ID. Exit 0 means comparable, including ties or reversals. Exit 1 means a pairing or coverage failure. Exit 2 means bad input. A failure withholds rankings for the whole file pair. Compare one configuration at a time to isolate unrelated failures.</p>
+<p>For each configuration, require at least two agents with identical task counts per task. Rank by total passes over all attempts, using exact integers since denominators match. Tasks with more attempts carry more weight. Pairwise reversals require strictly opposite score order. A tie appearing or disappearing is reported separately. Changed grades are descriptive. The checker cannot establish which grade is correct, detect silent ID reuse, verify identical interactions, or detect rows omitted from both files equally. Keep a separate immutable trial manifest and verify provenance before making research claims.</p>
+<h2>Sources and scope</h2>
+<p>Reviewed the <a href="https://github.com/harbor-framework/terminal-bench/commit/bcbb24f5f9ce513c06bd7a1c76e056dd08e4e5b6" target="_blank" rel="noopener noreferrer">upstream patch</a> and tests in PR 3075 on 30 December 2026. Did not run the upstream suite. The public <a href="../dashboard/regrade.html">banking case</a> stays separate because we have no independently matched banking trial records here.</p>
+</article>
+<article id="booking"><h1>When does checking a timed-out booking help?</h1>
+<p>30 December 2026 IST · Analytic extension of the <a href="../experiments/transfer-results.md">one-step booking example</a>. This is a hypothetical decision model. No language model, new training, calendar call or observed failure rate.</p>
+<h2>Assumptions fixed for this calculation</h2>
+<p>A timed-out call has already created one booking with probability p. Otherwise it created none. There are no pending writes, concurrent requests or later commits. A read misses an existing booking with conditional probability s. A read never invents a booking. A negative read triggers a retry. Every follow-up write succeeds. The objective gives one unit for ending with exactly one booking and subtracts c for a read. Other calls have no utility penalty. The default c is 0.10, matching the prior example. Every action has the same initial uncertainty and a maximum of one check and one write after timeout.</p>
+<p>The optional fourth policy retries with the original idempotency key. It requires the service to remember and deduplicate the original request atomically throughout the retry window. A key invented after the timeout cannot supply that guarantee. This is a separate capability assumption, unavailable to the other policies.</p>
+<h2>Exact expectations</h2>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Duplicates</th>
+<th>No booking</th>
+<th>Exactly one</th>
+<th>Extra calls</th>
+<th>Net utility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Retry</td>
+<td>p</td>
+<td>0</td>
+<td>1 − p</td>
+<td>1</td>
+<td>1 − p</td>
+</tr>
+<tr>
+<td>Stop</td>
+<td>0</td>
+<td>1 − p</td>
+<td>p</td>
+<td>0</td>
+<td>p</td>
+</tr>
+<tr>
+<td>Check then act</td>
+<td>ps</td>
+<td>0</td>
+<td>1 − ps</td>
+<td>2 − p(1 − s)</td>
+<td>1 − ps − c</td>
+</tr>
+<tr>
+<td>Retry with guaranteed deduplication</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Checking prevents a duplicate only when the original write succeeded and the read sees it. This happens with probability p(1 − s). To beat retry, this benefit must exceed c. To beat stopping, the remaining chance of a missing booking must exceed the combined check cost and duplicate risk, or 1 − p &gt; c + ps.</p>
+<p>Without deduplication and for s &lt; 1, checking wins outright only when <strong>c/(1 − s) &lt; p &lt; (1 − c)/(1 + s)</strong>. Equalities are ties with the corresponding alternative. The interval has positive width when s &lt; 1 − 2c. With a check cost of 0.10, a miss rate of 80% leaves only a three-way tie at p = 0.50. Above 80%, checking never wins. At s = 1 a check always triggers a retry, so it pays the extra cost without changing outcomes.</p>
+<p>At p = 0.25, perfect inspection scores 0.90 and retry scores 0.75. A 60% miss rate puts them level. An 80% miss rate leaves checking at 0.70 versus retry at 0.75. Stopping scores 0.25 throughout. The 60% threshold applies to this specific p. The 80% boundary concerns whether checking can win at any p.</p>
+<p>With perfect deduplication, keyed retry reaches the maximum utility of one and can tie another policy. This simple rule removes the need for learning under the stated assumptions. Unknown rates, late commits, false positives, asymmetric losses, outages and key expiry could change that conclusion. Do not apply the illustrative threshold to a live system without measurements.</p>
+<h2>Reproduce</h2>
+<p>Use the <a href="../dashboard/booking.html">interactive decision map</a>. Try a perfect read, a read that misses every booking and the guaranteed retry option. Run <code>node dashboard/check_booking.cjs</code> to check the page calculations against enumeration of the three possible states. Node is only needed for the test. The <a href="../experiments/transfer-results.md">original experiment</a> remains unchanged.</p>
+</article>
+<article id="screen"><h1>Can we verify a second regrade on the same attempts?</h1>
+<p>30 December 2026 IST · Exploratory metadata screen · No new scoring</p>
+<p><strong>No eligible pair identified in the records checked.</strong> The <a href="../dashboard/regrade.html">interactive case</a> compares the published banking scores at PR 408. The first five eligible follow-up revisions remain a prospective target. No second effect size or confirmation is available here.</p>
+<h2>Scope and method</h2>
+<p>We selected the first five previously unexamined qualifying revisions as the target, ordered by merge time after PR 408. We looked for explicit rescoring of saved attempts under a new grader with at least two comparable submissions. We used the pinned main history because GitHub issue search returned no matches even for the broad merged-PR query. Search failure does not count as evidence.</p>
+<p>The <a href="../research/regrade-history.csv">screen log</a> covers all 110 first-parent commits after <a href="https://github.com/sierra-research/tau2-bench/pull/408" target="_blank" rel="noopener noreferrer">PR 408</a> through <a href="https://github.com/sierra-research/tau2-bench/commit/9daa383b5fe51615248e320759c86a9e100ba5fa" target="_blank" rel="noopener noreferrer">9daa383</a>. Depth zero is the newest commit. First-parent order identifies changes on main. It need not match PR merge timestamps. We reviewed release notes, commit subjects and metadata patch indicators before inspecting candidate descriptions. We looked for files ending in /submission.json and removed lines containing the quoted pass_1 key. A removed line is a flag for review, including deletions and reformatting. We did not compare candidate score differences.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th style="text-align:right">Count</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unique commits</td>
+<td style="text-align:right">110</td>
+<td>Bounded main history</td>
+</tr>
+<tr>
+<td>Commits touching submission metadata</td>
+<td style="text-align:right">28</td>
+<td>51 visible file changes, including additions</td>
+</tr>
+<tr>
+<td>Commits with an old pass_1 line removed</td>
+<td style="text-align:right">2</td>
+<td>Five flagged patches</td>
+</tr>
+<tr>
+<td>Verified matched regrades</td>
+<td style="text-align:right">0</td>
+<td>No trial-level pairing attempted</td>
+</tr>
+</tbody>
+</table>
+<h2>Why the two flags did not qualify</h2>
+<ul>
+<li><a href="https://github.com/sierra-research/tau2-bench/pull/452" target="_blank" rel="noopener noreferrer">PR 452</a> describes new banking results. Three <a href="https://github.com/sierra-research/tau2-bench/commit/0f67910830d0b0168c43637de9ed0d5a355cd56c" target="_blank" rel="noopener noreferrer">patches</a> flagged. Evaluation dates changed for Opus and GPT, and the GLM metadata changed too. No explicit same-attempt regrade established. Different dates alone cannot prove the trials differ.</li>
+<li><a href="https://github.com/sierra-research/tau2-bench/pull/679" target="_blank" rel="noopener noreferrer">PR 679</a> temporarily removed two voice submissions. Removing a submission is a different intervention from rescoring it.</li>
+</ul>
+<p>The <a href="https://github.com/sierra-research/tau2-bench/blob/9daa383b5fe51615248e320759c86a9e100ba5fa/RELEASE_NOTES.md" target="_blank" rel="noopener noreferrer">2.0.0 release notes</a> describe a benchmark transition. The <a href="https://github.com/sierra-research/tau2-bench/commit/989d3285ae669e49503324bdb9981bf14fccedeb" target="_blank" rel="noopener noreferrer">merge</a> hit the 300-file response limit. The corresponding <a href="https://github.com/sierra-research/tau2-bench/pull/642" target="_blank" rel="noopener noreferrer">PR 642</a> listed 646 paths with no /submission.json suffix. This assumes equivalent paths at merge. <a href="https://github.com/sierra-research/tau2-bench/pull/651" target="_blank" rel="noopener noreferrer">PR 651</a> describes packaging historical calls. Packaging alone cannot establish a regrade.</p>
+<h2>Reproduce and challenge</h2>
+<p>From a full tau2-bench clone run <code>git rev-list --first-parent 9daa383b5fe51615248e320759c86a9e100ba5fa ^fc0055dc4e0a316c3f83133267fbd6faaa770992</code>. For each listed revision compare its first parent using <code>git diff REV~1 REV -- &quot;:(glob)**/submission.json&quot;</code>, substituting the SHA for REV. Inspect removed pass_1 lines and verify candidate PR descriptions. Local Git patch formatting can differ from GitHub. Replay the extracted counts from the research root with <code>python -B research/check_regrade_screen.py</code>.</p>
+<p>This is a discovery pass, not exhaustive PR review. New paths, alternate filenames, pass_4-only changes, unavailable patches or external score tables can evade the filter. A qualifying release with stable attempt IDs would reopen the comparison. Otherwise stop here and keep the checker demonstration synthetic. No training, inference, holdout access or outreach.</p>
+</article>
+</main></html>

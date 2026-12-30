@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Should the agent retry? · Harshil Gupta</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f3;color:#142f34;font:17px/1.55 system-ui,sans-serif}
+main{width:min(92%,820px);margin:2rem auto 5rem}header,small{font:600 .78rem/1.5 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#006459}
+header{border-bottom:1px solid #497572;padding-bottom:1rem}
+h1,h2{font:400 clamp(2.4rem,6vw,4.1rem)/1.08 Georgia;letter-spacing:-.035em;text-wrap:balance;margin:1.8rem 0 .75rem}
+h2{font-size:2rem}p{max-width:68ch}fieldset{border:1px solid #b6ccc4;padding:1.2rem;border-radius:12px;background:white;margin:1rem 0;min-width:0}
+legend{padding:0 .5rem;font-weight:bold;background:#faf9f3}label{display:block}output{float:right;font-weight:700;color:#006459}
+input{accent-color:#006459}input[type=range]{width:100%;margin:.6rem 0 1.2rem}
+input:focus-visible,button:focus-visible{outline:3px solid #b56532}
+button{font:inherit;font-size:.88rem;color:#125352;border:1px solid #739899;background:#fff;padding:.45rem .75rem;border-radius:20px;cursor:pointer;margin:.6rem .25rem 0 0}
+button:hover{background:#dcf0e6}.verdict{background:#123c3f;color:white;padding:1.25rem;border-radius:12px;margin:1rem 0}
+.verdict h2{margin:0}.verdict p{margin:.5rem 0 0;color:#d3f4e8}
+table{border-collapse:collapse;font-size:1rem;font-variant-numeric:tabular-nums;width:100%;table-layout:fixed}
+td,th{text-align:right;padding:.75rem .3rem;border-bottom:1px solid #ccd8d4;overflow-wrap:anywhere}
+th:first-child{text-align:left;width:23%}thead,caption{font-size:.86em}caption{text-align:left;color:#476465;margin:.5em 0}
+.best{background:#daeee6;font-weight:bold}.best th{color:#005348}
+#map{display:flex;height:1.1rem;border-radius:6px;overflow:hidden;margin-top:.8rem}
+.key{background:#655ca4}.retry{background:#b65a2a}.check{background:#037765}.stop{background:#41608d}
+.axis{display:flex;justify-content:space-between;font-size:.8rem}#legend{display:flex;flex-wrap:wrap;gap:1rem;font-size:.88rem}
+#legend span:before{content:"";display:inline-block;border-radius:2px;width:10px;height:10px;background:var(--color);margin-right:.35em}
+#track{position:relative}#pointer{position:absolute;top:-4px;height:1.6rem;width:3px;background:#122a2d;box-shadow:0 0 0 2px white;transform:translateX(-50%)}
+details{border-top:1px solid #9ab9b3;margin-top:2rem;padding-top:1rem}summary{font-weight:bold;cursor:pointer}
+@media(max-width:550px){body{font-size:16px}table{font-size:12px}th,td{padding:.6rem .1rem}thead{font-size:11px}fieldset{padding:.8rem}}
+</style></head>
+<body><main>
+<header>Harshil Gupta / Agent reliability · Case 03 · 30 Dec 2026</header>
+<h1>The booking timed out. Should the agent retry?</h1>
+<p>The first call may have worked. Retrying could book twice. Checking first seems sensible, but a stale calendar can hide a real reservation.</p>
+<small>Hypothetical model · Exact expectations</small>
+<fieldset><legend>Set the conditions</legend>
+<label for="p"><output id="pv" for="p"></output>Chance the first call worked</label>
+<input id="p" type="range" min="0" max="100" value="25">
+<label for="s"><output id="sv" for="s"></output>Chance a check misses an existing booking</label>
+<input id="s" type="range" min="0" max="100" value="0">
+<label for="c"><output id="cv" for="c"></output>Cost of one check in utility units</label>
+<input id="c" type="range" min="0" max="100" value="10">
+<label><input id="key" type="checkbox"> The original request has a guaranteed deduplication key</label>
+<button data-case="25,0,10">Perfect read</button><button data-case="25,60,10">Break-even</button>
+<button data-case="50,80,10">Three-way tie</button><button data-case="25,100,10">Always misses</button>
+</fieldset>
+<noscript>Enable JavaScript to calculate the decision. The explanation below includes the exact formulas.</noscript>
+<div class="verdict" aria-live="polite"><h2 id="winner"></h2><p id="reason"></p></div>
+<table><caption>Expected outcomes per timeout · extra calls include checks and retries</caption>
+<thead><tr><th>Action</th><th>Exactly one</th><th>Two</th><th>None</th><th>Extra calls</th><th>Utility</th></tr></thead>
+<tbody id="rows"></tbody></table>
+<h2>Where does the decision change?</h2>
+<p>Move the chance of initial success from 0% to 100% while holding the other settings fixed. The marker shows your choice.</p>
+<div id="track"><div id="map"></div><div id="pointer"></div></div>
+<div class="axis"><span>0%</span><span>50%</span><span>100%</span></div>
+<div id="legend"></div><p id="interval"></p>
+<details open><summary>Assumptions and arithmetic</summary>
+<p>One booking earns 1. Zero or two earn 0. Subtract the check cost once. The first call has finished. A check never invents a booking, and every follow-up write succeeds. No other traffic or call costs are included.</p>
+<p>Let p be the chance of initial success, s the chance of missing an existing booking and c the check cost. Retrying scores 1 − p. Stopping scores p. Checking and retrying only on a negative read scores 1 − ps − c.</p>
+<p>Try “Break-even”. When the first call works 25% of the time and a check misses 60% of existing bookings, checking prevents 10 duplicates per 100 timeouts on average. That just offsets its cost. Checking and retrying both score 0.75.</p>
+<p>At a cost of 0.10, checking can only win outright if the miss rate is below 80%. This is a mathematical property of these assumptions. No production rates were measured.</p>
+<p>A keyed retry scores 1 only if the service reliably deduplicates the original request and retry. A new key after the timeout does not supply that protection.</p></details>
+<p><a href="cases.html#booking">Full calculation and checks</a> · <a href="trial-audit.html">Case 02 · Matching attempts</a></p>
+<script id="calculation">
+// Probabilities and cost enter as integer percentages. Utilities use ten-thousandths.
+function evaluate(p,s,c,key){
+  const actions=[
+    {name:'Retry',id:'retry',two:100*p,none:0,calls:10000,cost:0},
+    {name:'Stop',id:'stop',two:0,none:100*(100-p),calls:0,cost:0},
+    {name:'Check first',id:'check',two:p*s,none:0,calls:20000-p*(100-s),cost:c*100}
+  ];
+  if(key) actions.push({name:'Keyed retry',id:'key',two:0,none:0,calls:10000,cost:0});
+  for(const a of actions){a.one=10000-a.two-a.none;a.score=a.one-a.cost}
+  const best=Math.max(...actions.map(a=>a.score));
+  return {actions,best,winners:actions.filter(a=>a.score===best)};
+}
+function regions(s,c,key){
+  if(key) return [['key',0,100]];
+  if(s+2*c>=100) return [['retry',0,50],['stop',50,100]];
+  const lo=100*c/(100-s), hi=100*(100-c)/(100+s);
+  return [['retry',0,lo],['check',lo,hi],['stop',hi,100]].filter(r=>r[2]>r[1]);
+}
+</script>
+<script>
+const el=id=>document.getElementById(id);
+const fmt=n=>String(Number(n.toFixed(4)));
+function update(){
+  const [p,s,c]=['p','s','c'].map(id=>Number(el(id).value)), key=el('key').checked;
+  for(const [id,value] of [['p',p+'%'],['s',s+'%'],['c',(c/100).toFixed(2)]]){
+    el(id+'v').textContent=value;el(id).setAttribute('aria-valuetext',value);
+  }
+  const {actions,best,winners}=evaluate(p,s,c,key);
+  el('winner').textContent=(winners.length>1?'Tie · ':'')+winners.map(a=>a.name).join(' / ');
+  el('reason').textContent='Best expected utility is '+fmt(best/10000)+'. Checking prevents '+fmt(p*(100-s)/100)+' percentage points of duplicate risk compared with an ordinary retry.';
+  el('rows').innerHTML=actions.map(a=>'<tr class="'+(a.score===best?'best':'')+'"><th scope="row">'+a.name+'</th>'+
+    [a.one,a.two,a.none].map(n=>'<td>'+fmt(n/100)+'%</td>').join('')+'<td>'+fmt(a.calls/10000)+'</td><td>'+fmt(a.score/10000)+'</td></tr>').join('');
+  const bands=regions(s,c,key);
+  el('map').innerHTML=bands.map(([id,l,h])=>'<div class="'+id+'" style="width:'+(h-l)+'%"></div>').join('');
+  el('pointer').style.left=p+'%';
+  el('legend').replaceChildren();
+  bands.forEach(([id,l,h],i)=>{
+    const span=document.createElement('span');
+    span.style.setProperty('--color',getComputedStyle(el('map').children[i]).backgroundColor);
+    span.textContent=actions.find(a=>a.id===id).name+' '+fmt(l)+'–'+fmt(h)+'%';
+    el('legend').append(span);
+  });
+  el('interval').textContent=key?'With guaranteed deduplication, a keyed retry always achieves the maximum. Other actions may tie.':
+    'Bands show an optimal action. At a shared boundary the adjacent actions tie. The table shows all ties at your selected probability.';
+}
+document.querySelectorAll('input').forEach(input=>input.addEventListener('input',update));
+document.querySelectorAll('button').forEach(button=>button.onclick=()=>{
+  const values=button.dataset.case.split(',');
+  ['p','s','c'].forEach((id,i)=>el(id).value=values[i]);el('key').checked=false;update();
+});
+update();
+</script></main></body></html>

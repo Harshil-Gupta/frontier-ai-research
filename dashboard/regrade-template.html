@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Would you switch agents? · Harshil Gupta</title>
+<style>
+:root{--ink:#142f34;--accent:#006459;--line:#c9d3cf;--paper:#faf9f3;--tint:#dbefe6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main{width:min(90%,780px);margin:auto;padding:2rem 0 4rem}
+header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding-bottom:1rem}
+header,small,legend,.meta{font:600 .78rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.065em}
+small,.meta{color:var(--accent)}.meta{margin:2.7rem 0 .7rem}
+h1,h2{font-family:Georgia,serif;font-weight:400;text-wrap:balance;letter-spacing:-.035em;line-height:1.07}
+h1{font-size:clamp(2.3rem,6vw,4.3rem);margin:0 0 1.15rem}
+h2{font-size:clamp(1.75rem,4vw,2.6rem);margin:.6rem 0}
+p{max-width:69ch}fieldset{border:0;margin:2rem 0 0;padding:0;min-width:0}
+legend{padding:0 0 .7rem}
+input{position:absolute;opacity:0;width:1px;height:1px}
+label{display:inline-block;vertical-align:top;width:49%;border:1px solid #78918d;border-radius:10px;padding:1em;cursor:pointer;font-size:.92rem;background:white}
+label b{display:block;font-size:1.1rem;margin-bottom:.25em}label:hover{border-color:var(--accent);background:#eef8f3}
+input:focus-visible+label,summary:focus-visible{outline:3px solid #b24c04;outline-offset:3px}
+input:checked+label{color:white;background:var(--accent);border-color:var(--accent)}
+label b:before{content:"○ ";font-family:system-ui}input:checked+label b:before{content:"● "}
+.result{display:none}#single:checked~.r0,#repeat:checked~.r1{display:block}
+input:checked~.hint{display:none}
+.hint,caption,footer{color:#495e61;font-size:.9rem}
+.verdict{background:#103c40;color:white;padding:1.4rem;margin-top:1.3rem;border-radius:10px}
+.verdict small{color:#a4e4cb}.verdict p{margin-bottom:0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:1rem;table-layout:fixed}
+caption{text-align:left;margin:1.6rem 0 .4rem}
+th,td{padding:.75em .5em;border-bottom:1px solid var(--line);text-align:right;overflow-wrap:anywhere}
+th:first-child{width:37%;text-align:left;padding-left:0}
+thead{font-size:.87em}tbody th{font-weight:500}
+.best{color:#00483e;background:var(--tint);font-weight:750}
+i{display:block;background:#8c9eac;height:6px;margin-top:.35em;border-radius:4px}.best i{background:var(--accent)}
+.caution{border-left:3px solid #b56532;padding-left:1em;margin-top:1.5rem}
+.rule,details,footer{margin-top:2rem;border-top:1px solid var(--line);padding-top:1.25rem}
+summary{cursor:pointer;font-weight:650}a{color:var(--accent);text-underline-offset:3px}
+code{font-size:.86em;overflow-wrap:anywhere}li{margin:.75em 0}
+@media(max-width:560px){body{font-size:16px}label{width:100%;margin:.2rem 0;padding:.8em}table{font-size:.85rem}th,td{padding:.7em .3em}thead{font-size:.88em}.counts th:first-child{width:34%}}
+@media print{.result{display:block!important;break-before:page}label,.hint,legend{display:none}table{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header><span>Harshil Gupta / Agent evaluation</span><span>Case 01 · 27 Dec 2026</span></header>
+<div class="meta">01 / Banking · Public score reanalysis</div>
+<h1>Would you switch agents after a regrade?</h1>
+<p>Three agents handled banking tasks. The benchmark team scored the same saved interactions again under revised rules. Choose how you would measure success before you see the results.</p>
+<fieldset><legend>Which result matters for your use case?</legend>
+<input type="radio" id="single" name="criterion"><label for="single"><b>Single attempt</b>How often does one attempt succeed on average?</label>
+<input type="radio" id="repeat" name="criterion"><label for="repeat"><b>All four attempts</b>How often does the agent succeed every time on the same task?</label>
+<p class="hint">Choose a criterion to reveal both case studies. You can switch at any time.</p>
+<!--panels-->
+</fieldset>
+<details><summary>How to interpret the evidence</summary>
+<p>The banking comparison uses all three submissions with terminal retrieval among 17 changed submissions in τ²-bench PR 408. I compared archived percentages rounded to two decimal places. The maintainers reran the grader. I did not independently verify banking trace identities. Agent settings and seeds differed.</p>
+<p>The retail comparison uses five of eight submissions. Three had missing rewards. I compared the ten pairs of complete submissions under each rule. A tie followed by a lead counts as a broken tie. A strict reversal requires a lead in opposite directions.</p>
+<p>These examples were selected after the outcomes were known. They do not estimate how often rankings change. For an agent decision, keep the scoring version, success criterion and attempt IDs together.</p>
+</details>
+<details><summary>Reproduce the tables and inspect sources</summary>
+<p>From the project root, run <code>python -B dashboard/build_cases.py --check</code> to check the offline report against the local audit. For the original online score comparison run <code>python -B experiments/handoff-audit/check_regrade.py</code>. The online check reads public metadata.</p>
+<ul>
+<li>Banking · <a target="_blank" rel="noopener noreferrer" href="https://github.com/sierra-research/tau2-bench/tree/@before@/web/leaderboard/public/submissions">Original submissions ↗</a> and <a target="_blank" rel="noopener noreferrer" href="https://github.com/sierra-research/tau2-bench/commit/@after@">revised scores ↗</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://github.com/sierra-research/tau2-bench/blob/@after@/RELEASE_NOTES.md">Maintainers’ explanation of the changes ↗</a></li>
+<li>Retail · <a target="_blank" rel="noopener noreferrer" href="https://github.com/sierra-research/tau2-bench/tree/@retail@/web/leaderboard/public/submissions">Archived submission metadata ↗</a></li>
+</ul></details>
+<footer><a href="cases.html">Case index and methods</a> · Independent reanalysis · Two examples with different methods · All calculations and results are included in this page.</footer>
+</main></body></html>

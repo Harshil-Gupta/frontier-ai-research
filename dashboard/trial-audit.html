@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Same count, same attempts? · Harshil Gupta</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:2rem 5vw 4rem;max-width:940px;background:#faf9f3;color:#142f34;font:17px/1.55 system-ui,sans-serif}
+header,small,summary span{font:600 .78rem/1.5 ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase;color:#006459}
+header{padding-bottom:1rem;border-bottom:1px solid;display:flex;flex-wrap:wrap;justify-content:space-between}
+h1,h2{font:400 clamp(2.5rem,7vw,4.4rem)/1.04 Georgia;letter-spacing:-.04em;text-wrap:balance;margin:2.5rem 0 .8rem}
+h2{font-size:2rem;margin:2rem 0 .5rem}h3{margin:0;font-size:1.18rem}
+p{max-width:66ch}a{color:#006459;text-underline-offset:.2rem}
+.score{display:flex;gap:1rem;flex-wrap:wrap;background:#123c3f;color:white;border-radius:12px;padding:1.4rem;margin:1.8rem 0}
+.score div{flex:1 1 160px}.score b{display:block;color:#afe9ca;font:2.5rem Georgia}
+details{background:white;border:1px solid #bbcfc8;border-radius:10px;margin:.65rem 0;overflow:hidden}
+summary{padding:1rem;font-weight:600;cursor:pointer}summary span{float:right;margin-top:.3em}
+summary:hover,details[open] summary{background:#e0efe6}summary:focus-visible{outline:3px solid #b56532;outline-offset:-4px}
+details div{padding:1rem}table{border-collapse:collapse;width:100%;table-layout:fixed;font: .91rem/1.45 ui-monospace,monospace}
+caption,th{text-align:left;font:600 .85rem system-ui;color:#345856}caption{padding-bottom:.6rem}
+td,th{border-bottom:1px solid #dce4e1;padding:.45rem;overflow-wrap:anywhere}
+.diff{background:#fff0cf}pre{background:#e3eee8;padding:1em;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.9rem}
+footer{margin-top:2rem;border-top:1px solid #bbcfc8;padding-top:1rem}
+@media(max-width:560px){summary span{display:block;float:none;margin-left:1.1rem}table{font-size:.8rem}.score div{flex-basis:100%}}
+</style>
+<header><span>Harshil Gupta / Agent evaluation</span><span>Case 02 · 30 Dec 2026</span></header>
+<main>
+<h1>Eight attempts before. Eight after. Same trials?</h1>
+<p>Two invented agents each tried to book twice and cancel twice. You get another score sheet. Before you compare the winners, how would you check that it covers the same attempts?</p>
+<small>Synthetic demonstration · eight hand-built cases</small>
+<div class="score"><div><b>1 of 4</b>invalid pairs caught by counting</div><div><b>4 of 4</b>caught by matching IDs</div><div><b>0 of 4</b>valid pairs blocked by either check</div></div>
+<h2>Inspect the records</h2>
+<p>Try <strong>Shuffled</strong> and <strong>IDs moved between tasks</strong>. Both keep the counts. Only one preserves the same attempts. Each table shows the original row order. Gold marks a difference at that row position. A different position alone is harmless.</p>
+<p>1 means pass and 0 means fail. Each agent has its own IDs. The configuration stays fixed.</p>
+<details><summary>Unchanged <span>Counts agree</span></summary>
+        <div><h3>A 3/4 · B 2/4 → A 3/4 · B 2/4</h3><p>0 of 8 judgments changed. Leader status — unchanged.</p>
+        <table><caption>Agent / task / trial ID / outcome</caption>
+        <thead><tr><th>Before · v1</th><th>After · v2</th></tr></thead>
+        <tbody><tr><td>A / book / 1 / 1</td><td class="">A / book / 1 / 1</td></tr><tr><td>A / book / 2 / 1</td><td class="">A / book / 2 / 1</td></tr><tr><td>A / cancel / 3 / 1</td><td class="">A / cancel / 3 / 1</td></tr><tr><td>A / cancel / 4 / 0</td><td class="">A / cancel / 4 / 0</td></tr><tr><td>B / book / 1 / 1</td><td class="">B / book / 1 / 1</td></tr><tr><td>B / book / 2 / 0</td><td class="">B / book / 2 / 0</td></tr><tr><td>B / cancel / 3 / 1</td><td class="">B / cancel / 3 / 1</td></tr><tr><td>B / cancel / 4 / 0</td><td class="">B / cancel / 4 / 0</td></tr></tbody></table></div></details><details><summary>Shuffled <span>Counts agree</span></summary>
+        <div><h3>A 3/4 · B 2/4 → A 3/4 · B 2/4</h3><p>0 of 8 judgments changed. Leader status — unchanged.</p>
+        <table><caption>Agent / task / trial ID / outcome</caption>
+        <thead><tr><th>Before · v1</th><th>After · v2</th></tr></thead>
+        <tbody><tr><td>A / book / 1 / 1</td><td class="diff">B / cancel / 4 / 0</td></tr><tr><td>A / book / 2 / 1</td><td class="diff">B / cancel / 3 / 1</td></tr><tr><td>A / cancel / 3 / 1</td><td class="diff">B / book / 2 / 0</td></tr><tr><td>A / cancel / 4 / 0</td><td class="diff">B / book / 1 / 1</td></tr><tr><td>B / book / 1 / 1</td><td class="diff">A / cancel / 4 / 0</td></tr><tr><td>B / book / 2 / 0</td><td class="diff">A / cancel / 3 / 1</td></tr><tr><td>B / cancel / 3 / 1</td><td class="diff">A / book / 2 / 1</td></tr><tr><td>B / cancel / 4 / 0</td><td class="diff">A / book / 1 / 1</td></tr></tbody></table></div></details><details><summary>Replaced ID <span>Counts agree</span></summary>
+        <div><h3>Ranking withheld</h3><p>Missing — A, cancel, ID 4. New key — A, cancel, ID 9.</p>
+        <table><caption>Agent / task / trial ID / outcome</caption>
+        <thead><tr><th>Before · v1</th><th>After · v2</th></tr></thead>
+        <tbody><tr><td>A / book / 1 / 1</td><td class="">A / book / 1 / 1</td></tr><tr><td>A / book / 2 / 1</td><td class="">A / book / 2 / 1</td></tr><tr><td>A / cancel / 3 / 1</td><td class="">A / cancel / 3 / 1</td></tr><tr><td>A / cancel / 4 / 0</td><td class="diff">A / cancel / 9 / 0</td></tr><tr><td>B / book / 1 / 1</td><td class="">B / book / 1 / 1</td></tr><tr><td>B / book / 2 / 0</td><td class="">B / book / 2 / 0</td></tr><tr><td>B / cancel / 3 / 1</td><td class="">B / cancel / 3 / 1</td></tr><tr><td>B / cancel / 4 / 0</td><td class="">B / cancel / 4 / 0</td></tr></tbody></table></div></details><details><summary>Duplicate ID <span>Counts agree</span></summary>
+        <div><h3>Ranking withheld</h3><p>Duplicate — A, cancel, ID 3. Missing — A, cancel, ID 4.</p>
+        <table><caption>Agent / task / trial ID / outcome</caption>
+        <thead><tr><th>Before · v1</th><th>After · v2</th></tr></thead>
+        <tbody><tr><td>A / book / 1 / 1</td><td class="">A / book / 1 / 1</td></tr><tr><td>A / book / 2 / 1</td><td class="">A / book / 2 / 1</td></tr><tr><td>A / cancel / 3 / 1</td><td class="">A / cancel / 3 / 1</td></tr><tr><td>A / cancel / 4 / 0</td><td class="diff">A / cancel / 3 / 0</td></tr><tr><td>B / book / 1 / 1</td><td class="">B / book / 1 / 1</td></tr><tr><td>B / book / 2 / 0</td><td class="">B / book / 2 / 0</td></tr><tr><td>B / cancel / 3 / 1</td><td class="">B / cancel / 3 / 1</td></tr><tr><td>B / cancel / 4 / 0</td><td class="">B / cancel / 4 / 0</td></tr></tbody></table></div></details><details><summary>Missing row <span>Counts differ</span></summary>
+        <div><h3>Ranking withheld</h3><p>Missing — B, cancel, ID 4.</p>
+        <table><caption>Agent / task / trial ID / outcome</caption>
+        <thead><tr><th>Before · v1</th><th>After · v2</th></tr></thead>
+        <tbody><tr><td>A / book / 1 / 1</td><td class="">A / book / 1 / 1</td></tr><tr><td>A / book / 2 / 1</td><td class="">A / book / 2 / 1</td></tr><tr><td>A / cancel / 3 / 1</td><td class="">A / cancel / 3 / 1</td></tr><tr><td>A / cancel / 4 / 0</td><td class="">A / cancel / 4 / 0</td></tr><tr><td>B / book / 1 / 1</td><td class="">B / book / 1 / 1</td></tr><tr><td>B / book / 2 / 0</td><td class="">B / book / 2 / 0</td></tr><tr><td>B / cancel / 3 / 1</td><td class="">B / cancel / 3 / 1</td></tr><tr><td>B / cancel / 4 / 0</td><td class="diff">Absent</td></tr></tbody></table></div></details><details><summary>IDs moved between tasks <span>Counts agree</span></summary>
+        <div><h3>Ranking withheld</h3><p>Missing — A, book, ID 1. Missing — A, cancel, ID 3. New key — A, book, ID 3. New key — A, cancel, ID 1.</p>
+        <table><caption>Agent / task / trial ID / outcome</caption>
+        <thead><tr><th>Before · v1</th><th>After · v2</th></tr></thead>
+        <tbody><tr><td>A / book / 1 / 1</td><td class="diff">A / book / 3 / 1</td></tr><tr><td>A / book / 2 / 1</td><td class="">A / book / 2 / 1</td></tr><tr><td>A / cancel / 3 / 1</td><td class="diff">A / cancel / 1 / 1</td></tr><tr><td>A / cancel / 4 / 0</td><td class="">A / cancel / 4 / 0</td></tr><tr><td>B / book / 1 / 1</td><td class="">B / book / 1 / 1</td></tr><tr><td>B / book / 2 / 0</td><td class="">B / book / 2 / 0</td></tr><tr><td>B / cancel / 3 / 1</td><td class="">B / cancel / 3 / 1</td></tr><tr><td>B / cancel / 4 / 0</td><td class="">B / cancel / 4 / 0</td></tr></tbody></table></div></details><details><summary>Tie created <span>Counts agree</span></summary>
+        <div><h3>A 3/4 · B 2/4 → A 3/4 · B 3/4</h3><p>1 of 8 judgments changed. Leader status — tie changed.</p>
+        <table><caption>Agent / task / trial ID / outcome</caption>
+        <thead><tr><th>Before · v1</th><th>After · v2</th></tr></thead>
+        <tbody><tr><td>A / book / 1 / 1</td><td class="">A / book / 1 / 1</td></tr><tr><td>A / book / 2 / 1</td><td class="">A / book / 2 / 1</td></tr><tr><td>A / cancel / 3 / 1</td><td class="">A / cancel / 3 / 1</td></tr><tr><td>A / cancel / 4 / 0</td><td class="">A / cancel / 4 / 0</td></tr><tr><td>B / book / 1 / 1</td><td class="">B / book / 1 / 1</td></tr><tr><td>B / book / 2 / 0</td><td class="diff">B / book / 2 / 1</td></tr><tr><td>B / cancel / 3 / 1</td><td class="">B / cancel / 3 / 1</td></tr><tr><td>B / cancel / 4 / 0</td><td class="">B / cancel / 4 / 0</td></tr></tbody></table></div></details><details><summary>Leader reversed <span>Counts agree</span></summary>
+        <div><h3>A 3/4 · B 2/4 → A 2/4 · B 3/4</h3><p>2 of 8 judgments changed. Leader status — strict reversal.</p>
+        <table><caption>Agent / task / trial ID / outcome</caption>
+        <thead><tr><th>Before · v1</th><th>After · v2</th></tr></thead>
+        <tbody><tr><td>A / book / 1 / 1</td><td class="">A / book / 1 / 1</td></tr><tr><td>A / book / 2 / 1</td><td class="">A / book / 2 / 1</td></tr><tr><td>A / cancel / 3 / 1</td><td class="diff">A / cancel / 3 / 0</td></tr><tr><td>A / cancel / 4 / 0</td><td class="">A / cancel / 4 / 0</td></tr><tr><td>B / book / 1 / 1</td><td class="">B / book / 1 / 1</td></tr><tr><td>B / book / 2 / 0</td><td class="diff">B / book / 2 / 1</td></tr><tr><td>B / cancel / 3 / 1</td><td class="">B / cancel / 3 / 1</td></tr><tr><td>B / cancel / 4 / 0</td><td class="">B / cancel / 4 / 0</td></tr></tbody></table></div></details>
+<h2>What can we conclude?</h2>
+<p>Match the attempts before comparing scores. A judgment can legitimately change on an existing attempt. If IDs are reused for new interactions, this check cannot tell them apart. Keep the underlying records and versions.</p>
+<p>These invented cases test the implementation. They cannot estimate how often real benchmarks have this problem or how many errors a checker would catch in practice.</p>
+<h2>Reproduce the eight cases</h2>
+<pre>python -B research/trial_audit.py</pre>
+<p>To compare the example exports and inspect the changed judgments, run this in the research project.</p>
+<pre>python -B research/trial_audit.py research/trials-before.csv research/trials-after.csv</pre>
+</main>
+<footer><a href="cases.html#trials">Method and input format</a> · <a href="regrade.html">Case 01 · A public regrade</a></footer>
+</html>
