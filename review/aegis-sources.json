@@ -1,0 +1,47 @@
+{
+  "auditor": "/root/source_auditor",
+  "checked": "2026-12-31",
+  "search": "When Wrong Answers Look Right AEGIS-D competition mathematics, ACL Anthology and OpenReview. Original forum inaccessible. Published version governs these claims.",
+  "baseline": "Table 1 MajVote-Verify and section 5 ablation. No extrapolation to a research auditor.",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "The published AEGIS-D paper reports an 8.2-fold reduction in mean false positives per run versus Single-Judge.",
+      "numerical": true,
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.890.pdf",
+          "locator": "Section 4 Table 1, p. 18863",
+          "status": "confirmed",
+          "observation": "195 variants from 58 math problems, correct is positive. Three-run mean FP counts for Single-Judge and AEGIS-D are 24.7 and 3.0. Authors report 8.2-fold."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "claim": "MajVote-Verify has higher recall than AEGIS-D in that comparison.",
+      "numerical": true,
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.890.pdf",
+          "locator": "Section 4 Table 1, p. 18863",
+          "status": "confirmed",
+          "observation": "Three-run mean recall is 81.6% for MajVote-Verify and 63.8% for AEGIS-D on this set."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "claim": "The full-system comparison cannot isolate the gate alone.",
+      "numerical": false,
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.890.pdf",
+          "locator": "Section 5 Table 2 and section 4 Table 1",
+          "status": "confirmed",
+          "observation": "Full system combines role prompts and gating. Separate factorial examines these components. Same-model role prompts, no proof of independent errors."
+        }
+      ]
+    }
+  ]
+}

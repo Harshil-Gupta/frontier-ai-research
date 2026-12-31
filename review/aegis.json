@@ -1,0 +1,94 @@
+{
+  "version": 2,
+  "packet": "review/aegis-sources.json",
+  "report": "review/aegis.md",
+  "reviewer": "/root/logic_auditor",
+  "verdict": "accept",
+  "rigor": 9,
+  "confidence": 8,
+  "fix": "Name both comparators explicitly. Implemented before closure.",
+  "questions": [
+    {
+      "ids": [
+        "C1"
+      ],
+      "question": "Is the reduction a mean count or rate?",
+      "needed": "FP column and averaging convention",
+      "answer": "Table 1 labels three-run means. Single-Judge 24.7 versus AEGIS-D 3.0 false positives per run.",
+      "response": "Mean count ratio confirmed.",
+      "status": "closed"
+    },
+    {
+      "ids": [
+        "C2"
+      ],
+      "question": "Which baseline and class define recall?",
+      "needed": "Recall rows and positive class",
+      "answer": "Table 1 defines correct as positive. MajVote-Verify 81.6%, AEGIS-D 63.8%.",
+      "response": "Different comparator explicit. Underlying counts unavailable in packet.",
+      "status": "closed"
+    },
+    {
+      "ids": [
+        "C3"
+      ],
+      "question": "Does the gate alone explain the difference?",
+      "needed": "Factorial versus full comparison",
+      "answer": "Tables 1 and 2 distinguish the bundled system and the separate factorial.",
+      "response": "Full comparison cannot isolate the gate.",
+      "status": "closed"
+    }
+  ],
+  "files": {
+    "review/aegis.md": "a15248261f38250c28c13e0af4be26bf0d960c804b657bc50c6382a72ad87496",
+    "review/aegis-sources.json": "ec11cc3340b5ef67c0c19bf84ec86698c4f5a3fd4537bc2c16bda2242f84a880"
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "The published AEGIS-D paper reports an 8.2-fold reduction in mean false positives per run versus Single-Judge.",
+      "challenge": "Is the reduction a mean count or rate?",
+      "alternative": "A stricter acceptance threshold could reduce false positives.",
+      "test": "Python division of displayed means",
+      "recomputation": "24.7 / 3.0 = 8.2333, or 8.2 to one decimal",
+      "answer": "Table 1 labels three-run means. Single-Judge 24.7 versus AEGIS-D 3.0 false positives per run.",
+      "evidence": {
+        "review/aegis-sources.json": "C1 sources[0]"
+      },
+      "resolution": "defended",
+      "reviewer_response": "Mean count ratio confirmed.",
+      "status": "closed"
+    },
+    {
+      "id": "C2",
+      "claim": "MajVote-Verify has higher recall than AEGIS-D in that comparison.",
+      "challenge": "Which baseline and class define recall?",
+      "alternative": "Different baselines preclude a paired trade-off inference.",
+      "test": "Python difference in percentage points",
+      "recomputation": "81.6 - 63.8 = 17.8 percentage points",
+      "answer": "Table 1 defines correct as positive. MajVote-Verify 81.6%, AEGIS-D 63.8%.",
+      "evidence": {
+        "review/aegis-sources.json": "C2 sources[0]"
+      },
+      "resolution": "corrected",
+      "reviewer_response": "Different comparator explicit. Underlying counts unavailable in packet.",
+      "status": "closed"
+    },
+    {
+      "id": "C3",
+      "claim": "The full-system comparison cannot isolate the gate alone.",
+      "challenge": "Does the gate alone explain the difference?",
+      "alternative": "Role prompting or its interaction with the gate may contribute.",
+      "test": "Compare conditions varied in Tables 1 and 2",
+      "recomputation": "",
+      "answer": "Tables 1 and 2 distinguish the bundled system and the separate factorial.",
+      "evidence": {
+        "review/aegis-sources.json": "C3 sources[0]"
+      },
+      "resolution": "defended",
+      "reviewer_response": "Full comparison cannot isolate the gate.",
+      "status": "closed"
+    }
+  ],
+  "limits": "Reviewer saw the supplied observations, not the PDF. No claim of cross-family review. Recall was compared, not reconstructed from raw predictions."
+}
