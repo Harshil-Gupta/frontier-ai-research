@@ -1,0 +1,174 @@
+{
+  "auditor": "/root/companion_sources",
+  "checked": "2027-01-01",
+  "search": "GitHub pinned schema and runner. site:github.com/sierra-research/tau2-bench evaluation_type simulation_index leaderboard retail scorer corrections. Issue 213 concerned another path. Web fetch unavailable for S3. Round two verified saved public copies against manifest. No live authenticity claim.",
+  "baseline": "Compare exact IDs against previous checksum screen. Rejected blanket absence of scoring settings because pinned Info can store two. Contrast linked invocation with derived index.",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "The five saved retail indexes each contain 456 rows, including 12 for tasks 30, 31 and 32.",
+      "numerical": true,
+      "sources": [
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "claim": "I matched all 60 selected simulation IDs to the original archives by submission, task and trial. Each pair had the same recorded revision string, including Qwen's unknown value.",
+      "numerical": true,
+      "sources": [
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://github.com/sierra-research/tau2-bench/blob/eb922f20204e3ed2e639699c87c6844f294d48e2/src/tau2/data_model/simulation.py#L1292-L1305",
+          "locator": "1292-1305",
+          "observation": "Builder copies id, task_id and trial from simulations.",
+          "status": "confirmed"
+        }
+      ],
+      "local_comparison": {
+        "inputs": "research/retail-inventory.json, original and original_sha256 paired with companion and companion_sha256 for each model",
+        "method": "Local comparison, independently recomputed offline by /root/companion_critic from both sides. The external auditor checked the saved companion side and field definitions only.",
+        "scope": "Tasks 30-32, trials 0-3 per task per model. 60 distinct IDs matched. Five equal revision strings include one unknown."
+      }
+    },
+    {
+      "id": "C3",
+      "claim": "I checked for five exact keys directly in each index's info object and simulation_index rows. None contained evaluation_type, eval_type, communicate_scoring, semantic_communicate or elicitation_scoring_version. This check does not cover nested settings or aliases.",
+      "numerical": true,
+      "sources": [
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/retail/results.json",
+          "locator": "Saved copy, SHA-256 in retail-inventory.json, simulation_index",
+          "observation": "456 rows and four per focus task. Revision matches manifest. No named keys directly on info or rows.",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "claim": "The pinned framework can record communicate_scoring and elicitation_scoring_version in Info. Its batch runner passes evaluation_type separately.",
+      "numerical": false,
+      "sources": [
+        {
+          "url": "https://github.com/sierra-research/tau2-bench/blob/eb922f20204e3ed2e639699c87c6844f294d48e2/src/tau2/runner/helpers.py#L264-L281",
+          "locator": "264-281",
+          "observation": "Both settings passed into Info.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://github.com/sierra-research/tau2-bench/blob/eb922f20204e3ed2e639699c87c6844f294d48e2/src/tau2/runner/batch.py#L369-L449",
+          "locator": "369 and 449",
+          "observation": "Separate evaluation_type argument.",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "claim": "The index builder copies identifiers from simulations. A regenerated index could therefore agree even if a later regrade changed the scoring configuration. I cannot identify the historical evaluation mode from this match. I will keep consent grading paused until a verified revision and invocation or regrade record covers every selected trial.",
+      "numerical": false,
+      "sources": [
+        {
+          "url": "https://github.com/sierra-research/tau2-bench/blob/eb922f20204e3ed2e639699c87c6844f294d48e2/src/tau2/data_model/simulation.py#L1292-L1305",
+          "locator": "1292-1305",
+          "observation": "Builder copies id, task_id and trial from simulations.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://github.com/sierra-research/tau2-bench/blob/eb922f20204e3ed2e639699c87c6844f294d48e2/src/tau2/runner/helpers.py#L264-L281",
+          "locator": "264-281",
+          "observation": "Both settings passed into Info.",
+          "status": "confirmed"
+        },
+        {
+          "url": "https://github.com/sierra-research/tau2-bench/blob/eb922f20204e3ed2e639699c87c6844f294d48e2/src/tau2/runner/batch.py#L369-L449",
+          "locator": "369 and 449",
+          "observation": "Separate evaluation_type argument.",
+          "status": "confirmed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "version": 2,
+  "packet": "review/companions-final-sources.json",
+  "report": "research/retail-companions.md",
+  "reviewer": "/root/companion_critic",
+  "verdict": "accept",
+  "rigor": 9,
+  "confidence": 9,
+  "fix": "Original-side evidence added to C2. Historical scorer provenance remains missing.",
+  "questions": [
+    {
+      "ids": [
+        "C1",
+        "C2"
+      ],
+      "question": "Could duplicate slots or shared identifiers hide missing trials?",
+      "needed": "Trial sets, distinct IDs and original-side evidence",
+      "answer": "The manifest pins both sides. Independent tuple comparison found trials 0-3 per focus task per submission and 60 distinct matched IDs. Synthetic changed ID, trial, task and repeated ID were rejected.",
+      "response": "Complete trials 0-3, 60 distinct matching IDs and five matching revision strings, including unknown. Both inputs documented.",
+      "status": "closed"
+    },
+    {
+      "ids": [
+        "C3",
+        "C4"
+      ],
+      "question": "Could omitted defaults, aliases or another revision explain missing fields?",
+      "needed": "Direct-key coverage and reference source scope",
+      "answer": "Yes. The check covers only five exact keys directly under info or on index rows. Reference Info accepts some scoring settings, and the reference runner passes evaluation_type separately. Neither identifies historical settings.",
+      "response": "No direct hits. Pinned source supports only snapshot capabilities. Defaults, aliases and historical settings remain unresolved.",
+      "status": "closed"
+    },
+    {
+      "ids": [
+        "C5"
+      ],
+      "question": "What distinguishes regenerated metadata from contemporaneous provenance?",
+      "needed": "Evidence binding each final score to execution",
+      "answer": "Require an invocation or final regrade record that links each selected ID to the effective code revision, evaluation_type and overrides, including Qwen. A synthetic change to evaluation_type preserved the ID comparison.",
+      "response": "Copied IDs cannot identify the final scorer. Require effective revision, evaluation mode and overrides for each ID including Qwen. Consent grading paused.",
+      "status": "closed"
+    }
+  ],
+  "files": {
+    "research/retail-companions.md": "43a962fc1f3b218364f47f0fa8984b977f2b5f59de76f6d2ee7bbc2075cd8074",
+    "review/companions-final-sources.json": "201f2da32c7b91cc35df99f0a1960c93d93f346d6514b76b86ce80399a3929fa",
+    "research/retail-inventory.json": "c403966bc3770d74c7803b57346afdfe9a718822bcaf8f53a45475d6df7e5b46",
+    "research/retail_inventory.py": "adce521ff4b96cf0d0b75e6d4673c41a379b6f1a0f02ca0d6880226d9d1567ac",
+    "research/retail_companions.py": "0926c739251751b42f8257741c824c9f0ce7857edba2348f498e53f17ac46c73",
+    "research/retail_scores.csv": "7c2a581cb0bec6912456e2d909185ed8b4fe1ff74fb37f2cb9eef058176de55f",
+    "experiments/handoff-audit/aggregate.json": "dc3301163f9dc599dbc0bb3674671e59bba4da2f2ca03fb138391e217d36ee51"
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "The five saved retail indexes each contain 456 rows, including 12 for tasks 30, 31 and 32.",
+      "challenge": "Could duplicate slots or shared identifiers hide missing trials?",
+      "alternative": "Duplicate slots",
+      "test": "Five 456-row indexes. Four trials per focus task per model.",
+      "recomputation": "Five 456-row indexes. Four trials per focus task per model.",
+      "answer": "The manifest pins both sides. Independent tuple comparison found trials 0-3 per focus task per submission and 60 distinct matched IDs. Synthetic changed ID, trial, task and repeated ID were rejected.",
+      "evidence": {
+        "review/companions-final-sources.json": "C1 sources",
+        "research/retail-inventory.json": "All five paired file digests, row counts, revision and key inventories"
+      },
+      "resolution": "defended",
+      "reviewer_response": "Complete trials 0-3, 60 distinct matching IDs and five matching revision strings, including unknown. Both inputs documented.",
+      "status": "closed"
+    },
+    {
+      "id": "C2",
+      "claim": "I matched all 60 selected simulation IDs to the original archives by submission, task and trial. Each pair had the same recorded revision string, including Qwen's unknown value.",
+      "challenge": "Could duplicate slots or shared identifiers hide missing trials?",
+      "alternative": "Reused IDs",
+      "test": "Independent sorted tuple comparison gave 60 distinct matched IDs. All ten SHA-256 digests and five paired revision strings checked, one revision unknown.",
+      "recomputation": "Independent sorted tuple comparison gave 60 distinct matched IDs. All ten SHA-256 digests and five paired revision strings checked, one revision unknown.",
+      "answer": "The manifest pins both sides. Independent tuple comparison found trials 0-3 per focus task per submission and 60 distinct matched IDs. Synthetic changed ID, trial, task and repeated ID were rejected.",
+      "evidence": {
+        "review/companions-final-sources.json": "C2 sources",
+        "research/retail-inventory.json": "All five paired file digests, row counts, revision and key inventories"
+      },
+      "resolution": "defended",
+      "reviewer_response": "Complete trials 0-3, 60 distinct matching IDs and five matching revision strings, including unknown. Both inputs documented.",
+      "status": "closed"
+    },
+    {
+      "id": "C3",
+      "claim": "I checked for five exact keys directly in each index's info object and simulation_index rows. None contained evaluation_type, eval_type, communicate_scoring, semantic_communicate or elicitation_scoring_version. This check does not cover nested settings or aliases.",
+      "challenge": "Could omitted defaults, aliases or another revision explain missing fields?",
+      "alternative": "Aliases or defaults",
+      "test": "Zero direct hits for five named keys in 2,280 rows and five info objects.",
+      "recomputation": "Zero direct hits for five named keys in 2,280 rows and five info objects.",
+      "answer": "Yes. The check covers only five exact keys directly under info or on index rows. Reference Info accepts some scoring settings, and the reference runner passes evaluation_type separately. Neither identifies historical settings.",
+      "evidence": {
+        "review/companions-final-sources.json": "C3 sources",
+        "research/retail-inventory.json": "All five paired file digests, row counts, revision and key inventories"
+      },
+      "resolution": "defended",
+      "reviewer_response": "No direct hits. Pinned source supports only snapshot capabilities. Defaults, aliases and historical settings remain unresolved.",
+      "status": "closed"
+    },
+    {
+      "id": "C4",
+      "claim": "The pinned framework can record communicate_scoring and elicitation_scoring_version in Info. Its batch runner passes evaluation_type separately.",
+      "challenge": "Could omitted defaults, aliases or another revision explain missing fields?",
+      "alternative": "Different historical writer",
+      "test": "Reviewed helpers lines 264-281 and batch lines 369 and 449.",
+      "recomputation": "",
+      "answer": "Yes. The check covers only five exact keys directly under info or on index rows. Reference Info accepts some scoring settings, and the reference runner passes evaluation_type separately. Neither identifies historical settings.",
+      "evidence": {
+        "review/companions-final-sources.json": "C4 sources",
+        "research/retail-inventory.json": "All five paired file digests, row counts, revision and key inventories"
+      },
+      "resolution": "defended",
+      "reviewer_response": "No direct hits. Pinned source supports only snapshot capabilities. Defaults, aliases and historical settings remain unresolved.",
+      "status": "closed"
+    },
+    {
+      "id": "C5",
+      "claim": "The index builder copies identifiers from simulations. A regenerated index could therefore agree even if a later regrade changed the scoring configuration. I cannot identify the historical evaluation mode from this match. I will keep consent grading paused until a verified revision and invocation or regrade record covers every selected trial.",
+      "challenge": "What distinguishes regenerated metadata from contemporaneous provenance?",
+      "alternative": "Later regrade retaining IDs",
+      "test": "Index builder lines 1292-1305 copies identifiers. Both histories remain compatible.",
+      "recomputation": "",
+      "answer": "Require an invocation or final regrade record that links each selected ID to the effective code revision, evaluation_type and overrides, including Qwen. A synthetic change to evaluation_type preserved the ID comparison.",
+      "evidence": {
+        "review/companions-final-sources.json": "C5 sources",
+        "research/retail-inventory.json": "All five paired file digests, row counts, revision and key inventories"
+      },
+      "resolution": "defended",
+      "reviewer_response": "Copied IDs cannot identify the final scorer. Require effective revision, evaluation mode and overrides for each ID including Qwen. Consent grading paused.",
+      "status": "closed"
+    }
+  ]
+}
