@@ -1,0 +1,282 @@
+[
+  {
+    "ref": "17e07b1da2bbc0cadfddeea36412686e0604127b",
+    "records": [
+      {
+        "path": "web/leaderboard/public/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "version": "0.2.1-dev",
+        "retail": {
+          "pass_1": 79.61,
+          "pass_2": 67.4,
+          "pass_3": 58.77,
+          "pass_4": 51.75,
+          "cost": 0.38695
+        },
+        "file": "claude-opus-4-5_high_retail_gpt-5.2_4trials.json",
+        "banking_note": null
+      },
+      {
+        "path": "web/leaderboard/public/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "version": "0.2.1-dev",
+        "retail": {
+          "pass_1": 72.37,
+          "pass_2": 57.46,
+          "pass_3": 47.37,
+          "pass_4": 39.47,
+          "cost": 0.25494
+        },
+        "file": "claude-sonnet-4-5_enabled_retail_gpt-5.2_4trials.json",
+        "banking_note": null
+      },
+      {
+        "path": "web/leaderboard/public/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "version": "0.2.1-dev",
+        "retail": {
+          "pass_1": 76.75,
+          "pass_2": 65.94,
+          "pass_3": 57.89,
+          "pass_4": 51.75,
+          "cost": null
+        },
+        "file": "geminiflash-retail.json",
+        "banking_note": null
+      },
+      {
+        "path": "web/leaderboard/public/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "version": "0.2.1-dev",
+        "retail": {
+          "pass_1": 81.58,
+          "pass_2": 69.59,
+          "pass_3": 59.87,
+          "pass_4": 51.75,
+          "cost": 0.07156
+        },
+        "file": "gpt-5.2_high_retail_gpt-5.2_4trials.json",
+        "banking_note": null
+      },
+      {
+        "path": "web/leaderboard/public/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "version": "0.2.1-dev",
+        "retail": {
+          "pass_1": 84.43,
+          "pass_2": 74.42,
+          "pass_3": 66.45,
+          "pass_4": 59.65,
+          "cost": null
+        },
+        "file": "qwen3.5-397b-a17b_enabled_retail_gpt-5.2_4trials.json",
+        "banking_note": null
+      }
+    ]
+  },
+  {
+    "ref": "a1e85084a3960281cb06997594133e8f39ea42a7",
+    "records": [
+      {
+        "path": "web/leaderboard/public/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "version": "0.2.1-dev",
+        "retail": {
+          "pass_1": 79.61,
+          "pass_2": 67.4,
+          "pass_3": 58.77,
+          "pass_4": 51.75,
+          "cost": 0.38695
+        },
+        "file": "claude-opus-4-5_high_retail_gpt-5.2_4trials.json",
+        "banking_note": null
+      },
+      {
+        "path": "web/leaderboard/public/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "version": "0.2.1-dev",
+        "retail": {
+          "pass_1": 72.37,
+          "pass_2": 57.46,
+          "pass_3": 47.37,
+          "pass_4": 39.47,
+          "cost": 0.25494
+        },
+        "file": "claude-sonnet-4-5_enabled_retail_gpt-5.2_4trials.json",
+        "banking_note": null
+      },
+      {
+        "path": "web/leaderboard/public/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "version": "0.2.1-dev",
+        "retail": {
+          "pass_1": 76.75,
+          "pass_2": 65.94,
+          "pass_3": 57.89,
+          "pass_4": 51.75,
+          "cost": null
+        },
+        "file": "geminiflash-retail.json",
+        "banking_note": null
+      },
+      {
+        "path": "web/leaderboard/public/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "version": "0.2.1-dev",
+        "retail": {
+          "pass_1": 81.58,
+          "pass_2": 69.59,
+          "pass_3": 59.87,
+          "pass_4": 51.75,
+          "cost": 0.07156
+        },
+        "file": "gpt-5.2_high_retail_gpt-5.2_4trials.json",
+        "banking_note": null
+      },
+      {
+        "path": "web/leaderboard/public/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "version": "0.2.1-dev",
+        "retail": {
+          "pass_1": 84.43,
+          "pass_2": 74.42,
+          "pass_3": 66.45,
+          "pass_4": 59.65,
+          "cost": null
+        },
+        "file": "qwen3.5-397b-a17b_enabled_retail_gpt-5.2_4trials.json",
+        "banking_note": null
+      }
+    ]
+  },
+  {
+    "ref": "fc0055dc4e0a316c3f83133267fbd6faaa770992",
+    "records": [
+      {
+        "path": "web/leaderboard/public/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "version": "1.0.1",
+        "retail": {
+          "pass_1": 79.61,
+          "pass_2": 67.4,
+          "pass_3": 58.77,
+          "pass_4": 51.75,
+          "cost": 0.38695
+        },
+        "file": "claude-opus-4-5_high_retail_gpt-5.2_4trials.json",
+        "banking_note": "banking_knowledge re-graded under tau2-bench v1.0.1 grading fixes on 2026-07-15 (extra-read logging #329, numeric-argument normalization #397, T077-T086 gold trajectories #402); scores prior to v1.0.1 are not comparable."
+      },
+      {
+        "path": "web/leaderboard/public/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "version": "1.0.1",
+        "retail": {
+          "pass_1": 72.37,
+          "pass_2": 57.46,
+          "pass_3": 47.37,
+          "pass_4": 39.47,
+          "cost": 0.25494
+        },
+        "file": "claude-sonnet-4-5_enabled_retail_gpt-5.2_4trials.json",
+        "banking_note": "banking_knowledge re-graded under tau2-bench v1.0.1 grading fixes on 2026-07-15 (extra-read logging #329, numeric-argument normalization #397, T077-T086 gold trajectories #402); scores prior to v1.0.1 are not comparable."
+      },
+      {
+        "path": "web/leaderboard/public/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "version": "1.0.1",
+        "retail": {
+          "pass_1": 76.75,
+          "pass_2": 65.94,
+          "pass_3": 57.89,
+          "pass_4": 51.75,
+          "cost": null
+        },
+        "file": "geminiflash-retail.json",
+        "banking_note": "banking_knowledge re-graded under tau2-bench v1.0.1 grading fixes on 2026-07-15 (extra-read logging #329, numeric-argument normalization #397, T077-T086 gold trajectories #402); scores prior to v1.0.1 are not comparable."
+      },
+      {
+        "path": "web/leaderboard/public/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "version": "1.0.1",
+        "retail": {
+          "pass_1": 81.58,
+          "pass_2": 69.59,
+          "pass_3": 59.87,
+          "pass_4": 51.75,
+          "cost": 0.07156
+        },
+        "file": "gpt-5.2_high_retail_gpt-5.2_4trials.json",
+        "banking_note": "banking_knowledge re-graded under tau2-bench v1.0.1 grading fixes on 2026-07-15 (extra-read logging #329, numeric-argument normalization #397, T077-T086 gold trajectories #402); scores prior to v1.0.1 are not comparable."
+      },
+      {
+        "path": "web/leaderboard/public/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "version": "1.0.1",
+        "retail": {
+          "pass_1": 84.43,
+          "pass_2": 74.42,
+          "pass_3": 66.45,
+          "pass_4": 59.65,
+          "cost": null
+        },
+        "file": "qwen3.5-397b-a17b_enabled_retail_gpt-5.2_4trials.json",
+        "banking_note": "banking_knowledge re-graded under tau2-bench v1.0.1 grading fixes on 2026-07-15 (extra-read logging #329, numeric-argument normalization #397, T077-T086 gold trajectories #402); scores prior to v1.0.1 are not comparable."
+      }
+    ]
+  },
+  {
+    "ref": "eb922f20204e3ed2e639699c87c6844f294d48e2",
+    "records": [
+      {
+        "path": "web/leaderboard/public/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "version": "1.0.1",
+        "retail": {
+          "pass_1": 79.61,
+          "pass_2": 67.4,
+          "pass_3": 58.77,
+          "pass_4": 51.75,
+          "cost": 0.38695
+        },
+        "file": "claude-opus-4-5_high_retail_gpt-5.2_4trials.json",
+        "banking_note": "banking_knowledge re-graded under tau2-bench v1.0.1 grading fixes on 2026-07-15 (extra-read logging #329, numeric-argument normalization #397, T077-T086 gold trajectories #402); scores prior to v1.0.1 are not comparable."
+      },
+      {
+        "path": "web/leaderboard/public/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "version": "1.0.1",
+        "retail": {
+          "pass_1": 72.37,
+          "pass_2": 57.46,
+          "pass_3": 47.37,
+          "pass_4": 39.47,
+          "cost": 0.25494
+        },
+        "file": "claude-sonnet-4-5_enabled_retail_gpt-5.2_4trials.json",
+        "banking_note": "banking_knowledge re-graded under tau2-bench v1.0.1 grading fixes on 2026-07-15 (extra-read logging #329, numeric-argument normalization #397, T077-T086 gold trajectories #402); scores prior to v1.0.1 are not comparable."
+      },
+      {
+        "path": "web/leaderboard/public/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "version": "1.0.1",
+        "retail": {
+          "pass_1": 76.75,
+          "pass_2": 65.94,
+          "pass_3": 57.89,
+          "pass_4": 51.75,
+          "cost": null
+        },
+        "file": "geminiflash-retail.json",
+        "banking_note": "banking_knowledge re-graded under tau2-bench v1.0.1 grading fixes on 2026-07-15 (extra-read logging #329, numeric-argument normalization #397, T077-T086 gold trajectories #402); scores prior to v1.0.1 are not comparable."
+      },
+      {
+        "path": "web/leaderboard/public/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "version": "1.0.1",
+        "retail": {
+          "pass_1": 81.58,
+          "pass_2": 69.59,
+          "pass_3": 59.87,
+          "pass_4": 51.75,
+          "cost": 0.07156
+        },
+        "file": "gpt-5.2_high_retail_gpt-5.2_4trials.json",
+        "banking_note": "banking_knowledge re-graded under tau2-bench v1.0.1 grading fixes on 2026-07-15 (extra-read logging #329, numeric-argument normalization #397, T077-T086 gold trajectories #402); scores prior to v1.0.1 are not comparable."
+      },
+      {
+        "path": "web/leaderboard/public/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "version": "1.0.1",
+        "retail": {
+          "pass_1": 84.43,
+          "pass_2": 74.42,
+          "pass_3": 66.45,
+          "pass_4": 59.65,
+          "cost": null
+        },
+        "file": "qwen3.5-397b-a17b_enabled_retail_gpt-5.2_4trials.json",
+        "banking_note": "banking_knowledge re-graded under tau2-bench v1.0.1 grading fixes on 2026-07-15 (extra-read logging #329, numeric-argument normalization #397, T077-T086 gold trajectories #402); scores prior to v1.0.1 are not comparable."
+      }
+    ]
+  }
+]
