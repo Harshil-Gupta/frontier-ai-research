@@ -1,0 +1,62 @@
+[
+  {
+    "model": "claude-opus-4-5",
+    "original": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/trajectories/claude-opus-4-5_high_retail_gpt-5.2_4trials.json",
+    "original_sha256": "7c6dd82999786546c57605ac4b3becfc9d11ac5c86a65e460983c8efc55de343",
+    "companion": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/trajectories/retail/results.json",
+    "companion_sha256": "35d1b9c16e644790dfd39461469cadfbf16f88e6a4979d8b785ae0fe3d84242e",
+    "rows": 456,
+    "matched": 12,
+    "revision": "7324fb57cb6819e77937c79964db916f5b068e31",
+    "info_fields": [],
+    "row_fields": []
+  },
+  {
+    "model": "claude-sonnet-4-5",
+    "original": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/trajectories/claude-sonnet-4-5_enabled_retail_gpt-5.2_4trials.json",
+    "original_sha256": "f344a3a63783018b693f2a1a60b80b9d4f86fce6d5df74c0fcba647baacbea00",
+    "companion": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/trajectories/retail/results.json",
+    "companion_sha256": "4b1880e13a4d5a3980e317db9f0245bb3120dd611c18c23364e0f22200a9dc27",
+    "rows": 456,
+    "matched": 12,
+    "revision": "7324fb57cb6819e77937c79964db916f5b068e31",
+    "info_fields": [],
+    "row_fields": []
+  },
+  {
+    "model": "gemini-3-flash",
+    "original": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/trajectories/geminiflash-retail.json",
+    "original_sha256": "36c53332fa252d410b99c62379d01c8c98e73f411479753261ffb8df381208db",
+    "companion": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/trajectories/retail/results.json",
+    "companion_sha256": "32d430bd26591e1e1eb7e583c99a3bbc2e85d32b3315cb32bdd76b8d426c438c",
+    "rows": 456,
+    "matched": 12,
+    "revision": "ef9454a8dae83fbcedea47f2eb9955f95c2bcf5b",
+    "info_fields": [],
+    "row_fields": []
+  },
+  {
+    "model": "gpt-5-2",
+    "original": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/trajectories/gpt-5.2_high_retail_gpt-5.2_4trials.json",
+    "original_sha256": "76ad0d0a0c9b7f96cd07e8ab7efda68a266ef6d9fda74620abdad57de64e0449",
+    "companion": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/trajectories/retail/results.json",
+    "companion_sha256": "2319107cfdb702a2bdd642bc987e5a55bf6dfc3b24553d73488c35aad73f762f",
+    "rows": 456,
+    "matched": 12,
+    "revision": "7324fb57cb6819e77937c79964db916f5b068e31",
+    "info_fields": [],
+    "row_fields": []
+  },
+  {
+    "model": "qwen3.5-397b-a17b-think",
+    "original": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/qwen3.5-397b-a17b_enabled_retail_gpt-5.2_4trials.json",
+    "original_sha256": "1588f0835fe03a1bfb7addbe676d03b73a995fcbd544c50256f9b20e0bf5790b",
+    "companion": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/retail/results.json",
+    "companion_sha256": "14dd95fc85f02b213faac41bd26507308835da0778e0b8bce3303341bc7e1ef5",
+    "rows": 456,
+    "matched": 12,
+    "revision": "unknown",
+    "info_fields": [],
+    "row_fields": []
+  }
+]
